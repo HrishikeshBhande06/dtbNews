@@ -1,105 +1,95 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "articles": [
     {
-      "id": "art-1795838592509-0",
-      "title": "The 50+ Best Apple Black Friday Deals on AirPods, iPads, MacBooks, and More - MacRumors",
+      "id": "art-1795921679259-0",
+      "title": "Black Friday PS5 deals you can still snag — save on DualSense controllers and games - Tom's Guide",
+      "source": "Tom's Guide",
+      "url": "https://www.tomsguide.com/gaming/playstation/black-friday-ps5-deals-you-can-still-snag-save-on-dualsense-controllers-and-games",
+      "summary": "Black Friday offers on PS5 consoles, DualSense controllers, and games are still available, providing savings for gamers across all budgets. Tom's Guide highlights the best deals, including bundles and discounted accessories, to help shoppers make the most of the holiday season.",
+      "whyItMatters": "The price reductions are likely to increase PS5 sales, giving developers a larger audience and potentially higher revenue for new and existing titles.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-28T02:26:22Z"
+    },
+    {
+      "id": "art-1795921679693-1",
+      "title": "Switch 2 Black Friday deals LIVE! Get $50 off console bundles, top Nintendo games from $9 and 50% off accessories with these last-minute deals - Tom's Guide",
+      "source": "Tom's Guide",
+      "url": "https://www.tomsguide.com/live/news/best-nintendo-switch-2-black-friday-deals-live-november-27-2026",
+      "summary": "Nintendo Switch 2 Black Friday deals are live, offering $50 off console bundles, top games from $9, and 50% off accessories. Tom's Guide is curating the best last‑minute offers for gamers.",
+      "whyItMatters": "The price cuts could spur a surge in Switch sales, prompting developers to prioritize new releases and updates for the platform.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-28T00:43:29Z"
+    },
+    {
+      "id": "art-1795921680415-2",
+      "title": "The 25 best gaming deals we’ve found so far for Black Friday - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
+      "summary": "The Verge has compiled a list of the top 25 gaming deals available for Black Friday, covering consoles, games, controllers, and headsets across multiple platforms. These discounts aim to boost consumer spending and keep the gaming market competitive during the holiday season.",
+      "whyItMatters": "These price reductions can influence developers to adjust pricing strategies and encourage the adoption of new hardware, impacting revenue streams and platform ecosystems.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-27T21:50:00Z"
+    },
+    {
+      "id": "art-1795921680792-3",
+      "title": "The Best Black Friday iPhone Deals Still Available - MacRumors",
       "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/26/50-best-apple-black-friday-deals/",
-      "summary": "Apple is offering significant discounts on its flagship products, including AirPods, iPads, and MacBooks, during Black Friday. The deals aim to boost consumer sales and attract new users to the Apple ecosystem.",
-      "whyItMatters": "Software developers may see increased demand for app updates and optimizations to run on newer, cheaper hardware, potentially expanding their user base.",
+      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-iphone-deals-2026/",
+      "summary": "The article lists the most attractive Black Friday deals on the latest iPhone models, highlighting discounts from major carriers and retailers. It also notes that these offers remain available even after the holiday rush, giving consumers a chance to upgrade at lower prices.",
+      "whyItMatters": "For mobile developers, lower device costs can increase adoption of newer iPhone hardware, enabling broader testing and feature rollout on the latest iOS.",
       "category": "Mobile",
-      "publishedAt": "2026-11-26T21:19:53Z"
+      "publishedAt": "2026-11-27T21:42:34Z"
     },
     {
-      "id": "art-1795838593164-1",
-      "title": "GTA 6 Frame Rate Unlock Arrives on Jailbroken PS5 Consoles - TechPowerUp",
-      "source": "Techpowerup.com",
-      "url": "https://www.techpowerup.com/355245/gta-6-frame-rate-unlock-arrives-on-jailbroken-ps5-consoles",
-      "summary": "Rockstar has capped GTA 6 at 30 FPS on consoles, but a jailbreak patch on PS5 allows higher frame rates. The modding community shared the patch on Reddit, highlighting ongoing demand for performance tweaks.",
-      "whyItMatters": "It demonstrates how security exploits can enable performance enhancements, prompting developers to consider stricter anti-tamper measures.",
-      "category": "Security",
-      "publishedAt": "2026-11-26T20:29:06Z"
-    },
-    {
-      "id": "art-1795838593678-2",
-      "title": "'GTA 6': How to get more than $15,000 early on with almost no effort - Mashable",
-      "source": "Mashable",
-      "url": "https://mashable.com/entertainment/gta-6-easy-money-early-game-no-effort",
-      "summary": "A guide claims players can earn over $15,000 in GTA 6 with minimal effort, using a method that doesn't involve in‑game killing. The article highlights how exploiting game mechanics can provide quick in‑game wealth.",
-      "whyItMatters": "Such exploits expose vulnerabilities in game security, prompting developers to strengthen anti‑cheat measures and protect player experience.",
-      "category": "Security",
-      "publishedAt": "2026-11-26T18:17:10Z"
-    },
-    {
-      "id": "art-1795838594390-3",
-      "title": "Ford unveils the GT41 as it hopes to win Le Mans again - Ars Technica",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-      "summary": "Ford has introduced the GT41 prototype, aiming to secure a victory at the 2027 World Endurance Championship and Le Mans. The new car features cutting‑edge aerodynamics and powertrain technology designed to outperform rivals.",
-      "whyItMatters": "The GT41’s advanced telemetry and real‑time data analytics showcase the growing importance of embedded software and DevOps practices in high‑performance automotive engineering.",
+      "id": "art-1795921681343-4",
+      "title": "‘GTA VI’ release has swept PlayStation 5 off the shelves worldwide - The Washington Post",
+      "source": "The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/11/27/gta-vi-release-has-swept-playstation-5-off-shelves-worldwide/",
+      "summary": "The release of GTA VI has caused a global sell‑out of PlayStation 5 consoles, with retailers reporting empty shelves worldwide. This surge in demand occurs amid a strained market where memory chip shortages are limiting console production, exacerbating supply chain pressures.",
+      "whyItMatters": "Software developers face tighter release windows and higher inventory costs, as limited console availability can delay game launches and increase the risk of unmet consumer demand.",
       "category": "DevOps",
-      "publishedAt": "2026-11-26T18:00:29Z"
+      "publishedAt": "2026-11-27T19:50:41Z"
     },
     {
-      "id": "art-1795838594843-4",
-      "title": "I found the 21 best Black Friday laptop computer deals after 13 years of testing - CNN",
+      "id": "art-1795921681794-5",
+      "title": "I’ve tested most Dyson products. These are the best Dyson Black Friday deals to grab - CNN",
       "source": "CNN",
-      "url": "https://www.cnn.com/cnn-underscored/deals/black-friday-laptop-computer-deals-2026-11-26",
-      "summary": "CNN reports that a seasoned PC expert has identified the 21 best Black Friday laptop and desktop deals after 13 years of testing, aiming to bring high-end computers back to a reasonable price point. The article highlights specific models and price reductions that could help consumers save money during the holiday shopping season.",
-      "whyItMatters": "For software developers, affordable laptops and desktops mean better access to powerful hardware for coding, testing, and running development environments without breaking the budget.",
-      "category": "DevOps",
-      "publishedAt": "2026-11-26T17:20:00Z"
+      "url": "https://www.cnn.com/cnn-underscored/deals/dyson-black-friday-deals-2026-11-27",
+      "summary": "CNN reports on Black Friday deals for Dyson products, ranging from hair tools to cordless vacuums, and highlights which offers provide the best value for consumers. The article lists specific discounts and recommends the most worthwhile purchases for shoppers looking to upgrade their home appliances.",
+      "whyItMatters": "E‑commerce platforms and web developers can use this information to optimize product listings, pricing strategies, and promotional campaigns for high‑end consumer electronics.",
+      "category": "Web Dev",
+      "publishedAt": "2026-11-27T19:30:00Z"
     },
     {
-      "id": "art-1795838595269-5",
-      "title": "'Happy GTA VImas!' — Microsoft-Owned GitHub Stuns Followers as It Celebrates AnyPS5 Repo in Now-Deleted Tweet - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/github-tweet-gta-6-anyps5-repo-microsoft",
-      "summary": "Microsoft-owned GitHub celebrated the AnyPS5 repository’s 58,000 stars with a deleted tweet that read \"Happy GTA VImas!\", tying the repo’s popularity to the launch of GTA 6. The post highlighted how a major gaming release can spur community engagement on open‑source platforms.",
-      "whyItMatters": "It demonstrates how high‑profile entertainment events can rapidly boost open‑source project visibility, encouraging developers to contribute and adopt shared tools.",
+      "id": "art-1795921682454-6",
+      "title": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans - Eurogamer.net",
+      "source": "Eurogamer.net",
+      "url": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
+      "summary": "Yooka-Laylee studio explains that the Definitive Edition will not be released on Xbox Series X/S due to high development costs for the port. Fans are frustrated, but the studio cites budget constraints as the reason for the platform exclusion.",
+      "whyItMatters": "It highlights how platform-specific porting costs can force developers to prioritize certain consoles, underscoring the financial pressures in multi-platform game releases.",
       "category": "DevOps",
-      "publishedAt": "2026-11-26T16:59:39Z"
+      "publishedAt": "2026-11-27T19:08:10Z"
     },
     {
-      "id": "art-1795838595787-6",
-      "title": "I test headphones for a living. These are the 12 best Black Friday AirPods deals - CNN",
-      "source": "CNN",
-      "url": "https://www.cnn.com/cnn-underscored/deals/apple-airpods-black-friday-deals-2026-11-26",
-      "summary": "CNN’s tech writer curates the top 12 Black Friday deals for Apple AirPods and related accessories, highlighting significant savings for consumers. The article lists specific models, price reductions, and bundle offers to help shoppers make informed purchasing decisions during the holiday sales event.",
-      "whyItMatters": "The availability of discounted AirPods can boost user adoption of Apple’s ecosystem, influencing iOS app developers to prioritize AirPods integration and related features.",
+      "id": "art-1795921682813-7",
+      "title": "Anker’s 100W universal travel charger is down to $60, its lowest price yet - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1041006/anker-100w-universal-travel-charger-black-friday-deal-sale",
+      "summary": "Anker has slashed the price of its 100W universal travel charger to $60, its lowest price yet. The compact charger features both USB‑A and USB‑C ports, delivering up to 100W to keep devices powered on the go.",
+      "whyItMatters": "Lower-cost, high‑power chargers enable developers and users to maintain device uptime during remote work or travel, reducing downtime and improving productivity.",
       "category": "Mobile",
-      "publishedAt": "2026-11-26T16:59:00Z"
+      "publishedAt": "2026-11-27T18:30:00Z"
     },
     {
-      "id": "art-1795838596486-7",
-      "title": "Staff at Grand Theft Auto VI developer vote against union recognition - BBC",
-      "source": "BBC News",
-      "url": "https://www.bbc.com/news/articles/cq4gnze58gx6o",
-      "summary": "Rockstar Games employees voted against formally recognizing the IWGB union, rejecting a move that would have granted them collective bargaining rights. The decision reflects ongoing tensions between large game studios and their workforce over labor organization.",
-      "whyItMatters": "Union recognition could influence labor practices and employee benefits across the gaming and broader software development industry.",
+      "id": "art-1795921683176-8",
+      "title": "GTA 6 PC Port Takes a Massive Leap Forward in Just Days - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-pc-port-update-progress-unofficial-cyberleek-leak/",
+      "summary": "Rockstar’s GTA 6 PC port has made dramatic progress in just a few days, with recent builds now featuring functional multiplayer. The rapid leap demonstrates a highly efficient development pipeline and showcases the power of modern build and deployment tools.",
+      "whyItMatters": "It highlights how continuous integration and automated testing can accelerate game development, setting a new benchmark for cross-platform releases.",
       "category": "DevOps",
-      "publishedAt": "2026-11-26T16:49:09Z"
-    },
-    {
-      "id": "art-1795838597102-8",
-      "title": "GTA 6 on Xbox One is a ‘remarkable feat’, according to analysis - Video Games Chronicle",
-      "source": "Video Games Chronicle",
-      "url": "https://www.videogameschronicle.com/news/gta-6-on-xbox-one-is-a-remarkable-feat-according-to-analysis/",
-      "summary": "The analysis shows that GTA 6 can run on an Xbox One, streaming the Series S port and demonstrating impressive performance on older hardware. This highlights the feasibility of optimizing modern games for legacy consoles.",
-      "whyItMatters": "It proves that sophisticated game engines can be efficiently ported to older systems, informing developers about performance tuning and backward‑compatibility strategies.",
-      "category": "DevOps",
-      "publishedAt": "2026-11-26T16:34:00Z"
-    },
-    {
-      "id": "art-1795838597701-9",
-      "title": "Free Play Days: Try These Xbox Games For Free (November 26-29) - Pure Xbox",
-      "source": "Pure Xbox",
-      "url": "https://www.purexbox.com/news/2026/11/free-play-days-try-these-xbox-games-for-free-november-26-29",
-      "summary": "Xbox is offering a weekend of free play days, allowing users to download and try selected games from November 26 to 29. The promotion aims to boost engagement and showcase new titles to a broad audience.",
-      "whyItMatters": "It demonstrates how digital distribution and promotional events can drive user acquisition and retention, informing developers about effective marketing strategies for game releases.",
-      "category": "Cloud",
-      "publishedAt": "2026-11-26T16:16:00Z"
+      "publishedAt": "2026-11-27T17:44:33Z"
     }
   ]
 }
