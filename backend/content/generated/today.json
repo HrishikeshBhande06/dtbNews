@@ -1,95 +1,105 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "articles": [
     {
-      "id": "art-1795921679259-0",
-      "title": "Black Friday PS5 deals you can still snag — save on DualSense controllers and games - Tom's Guide",
-      "source": "Tom's Guide",
-      "url": "https://www.tomsguide.com/gaming/playstation/black-friday-ps5-deals-you-can-still-snag-save-on-dualsense-controllers-and-games",
-      "summary": "Black Friday offers on PS5 consoles, DualSense controllers, and games are still available, providing savings for gamers across all budgets. Tom's Guide highlights the best deals, including bundles and discounted accessories, to help shoppers make the most of the holiday season.",
-      "whyItMatters": "The price reductions are likely to increase PS5 sales, giving developers a larger audience and potentially higher revenue for new and existing titles.",
+      "id": "art-1796009803247-0",
+      "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for - GSMArena.com news - GSMArena.com",
+      "source": "GSMArena.com",
+      "url": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
+      "summary": "Apple’s upcoming iPhone Air 2 is expected to deliver only modest upgrades, falling short of the major enhancements many users anticipate. While it will introduce some notable improvements, the device largely maintains the status quo of its predecessor.",
+      "whyItMatters": "Developers can expect minimal changes to the iOS ecosystem, meaning existing apps and frameworks will remain largely compatible without significant refactoring.",
       "category": "Mobile",
-      "publishedAt": "2026-11-28T02:26:22Z"
+      "publishedAt": "2026-11-29T00:09:02Z"
     },
     {
-      "id": "art-1795921679693-1",
-      "title": "Switch 2 Black Friday deals LIVE! Get $50 off console bundles, top Nintendo games from $9 and 50% off accessories with these last-minute deals - Tom's Guide",
-      "source": "Tom's Guide",
-      "url": "https://www.tomsguide.com/live/news/best-nintendo-switch-2-black-friday-deals-live-november-27-2026",
-      "summary": "Nintendo Switch 2 Black Friday deals are live, offering $50 off console bundles, top games from $9, and 50% off accessories. Tom's Guide is curating the best last‑minute offers for gamers.",
-      "whyItMatters": "The price cuts could spur a surge in Switch sales, prompting developers to prioritize new releases and updates for the platform.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-28T00:43:29Z"
-    },
-    {
-      "id": "art-1795921680415-2",
-      "title": "The 25 best gaming deals we’ve found so far for Black Friday - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale",
-      "summary": "The Verge has compiled a list of the top 25 gaming deals available for Black Friday, covering consoles, games, controllers, and headsets across multiple platforms. These discounts aim to boost consumer spending and keep the gaming market competitive during the holiday season.",
-      "whyItMatters": "These price reductions can influence developers to adjust pricing strategies and encourage the adoption of new hardware, impacting revenue streams and platform ecosystems.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-27T21:50:00Z"
-    },
-    {
-      "id": "art-1795921680792-3",
-      "title": "The Best Black Friday iPhone Deals Still Available - MacRumors",
+      "id": "art-1796009803639-1",
+      "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens - MacRumors",
       "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/27/best-black-friday-iphone-deals-2026/",
-      "summary": "The article lists the most attractive Black Friday deals on the latest iPhone models, highlighting discounts from major carriers and retailers. It also notes that these offers remain available even after the holiday rush, giving consumers a chance to upgrade at lower prices.",
-      "whyItMatters": "For mobile developers, lower device costs can increase adoption of newer iPhone hardware, enabling broader testing and feature rollout on the latest iOS.",
+      "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
+      "summary": "Apple announced that it will repair iPhone Duo devices with cracked inner displays instead of replacing them entirely, offering a more cost‑effective solution for users. The company’s new repair policy aims to reduce waste and lower repair costs for customers.",
+      "whyItMatters": "Developers and the tech industry will see a shift toward longer device lifespans, potentially reducing the need for frequent hardware updates and influencing app compatibility strategies.",
       "category": "Mobile",
-      "publishedAt": "2026-11-27T21:42:34Z"
+      "publishedAt": "2026-11-28T23:50:03Z"
     },
     {
-      "id": "art-1795921681343-4",
-      "title": "‘GTA VI’ release has swept PlayStation 5 off the shelves worldwide - The Washington Post",
-      "source": "The Washington Post",
-      "url": "https://www.washingtonpost.com/world/2026/11/27/gta-vi-release-has-swept-playstation-5-off-shelves-worldwide/",
-      "summary": "The release of GTA VI has caused a global sell‑out of PlayStation 5 consoles, with retailers reporting empty shelves worldwide. This surge in demand occurs amid a strained market where memory chip shortages are limiting console production, exacerbating supply chain pressures.",
-      "whyItMatters": "Software developers face tighter release windows and higher inventory costs, as limited console availability can delay game launches and increase the risk of unmet consumer demand.",
+      "id": "art-1796009804019-2",
+      "title": "In the Future, You Might Star in Several TV Shows - Newser",
+      "source": "Newser",
+      "url": "https://www.newser.com/story/400517/in-the-future-you-might-star-in-your-favorite-tv-shows.html",
+      "summary": "Google has filed a patent to develop AI-generated television shows tailored to individual users, leveraging personal data to create customized content. The proposal envisions a future where viewers could star in multiple shows that adapt to their preferences and behaviors in real time.",
+      "whyItMatters": "Software developers must anticipate new frameworks for data-driven content creation, privacy compliance, and real-time personalization, reshaping how media and AI services are built.",
+      "category": "AI",
+      "publishedAt": "2026-11-28T21:46:00Z"
+    },
+    {
+      "id": "art-1796009804583-3",
+      "title": "5 Workout Headphones To Buy Instead Of AirPods - BGR",
+      "source": "BGR",
+      "url": "https://www.bgr.com/2327137/workout-headphones-should-buy-instead-airpods/",
+      "summary": "The article lists five workout headphones as alternatives to AirPods, highlighting options from Beats, Sony, and JLab. It emphasizes that AirPods may not suit everyone and offers more affordable or feature‑rich choices for fitness enthusiasts.",
+      "whyItMatters": "Developers building mobile audio or fitness apps can leverage these alternatives to target a broader user base and integrate with diverse hardware ecosystems.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-28T21:17:00Z"
+    },
+    {
+      "id": "art-1796009805205-4",
+      "title": "9 Days After Release, One Player Has 100% Completed GTA 6’s Mythic Achievement - Insider Gaming",
+      "source": "Insider-gaming.com",
+      "url": "https://insider-gaming.com/gta-6-mythic-achievement-unlocked/",
+      "summary": "Nine days after its release, a single player has completed GTA 6’s Mythic Achievement on Xbox, marking a 100% completion of the game. This milestone highlights the rapid engagement and dedication of the player community following the title’s launch.",
+      "whyItMatters": "The achievement demonstrates how quickly a game can capture player attention, encouraging developers to focus on early post-launch content and community engagement strategies.",
       "category": "DevOps",
-      "publishedAt": "2026-11-27T19:50:41Z"
+      "publishedAt": "2026-11-28T20:23:48Z"
     },
     {
-      "id": "art-1795921681794-5",
-      "title": "I’ve tested most Dyson products. These are the best Dyson Black Friday deals to grab - CNN",
-      "source": "CNN",
-      "url": "https://www.cnn.com/cnn-underscored/deals/dyson-black-friday-deals-2026-11-27",
-      "summary": "CNN reports on Black Friday deals for Dyson products, ranging from hair tools to cordless vacuums, and highlights which offers provide the best value for consumers. The article lists specific discounts and recommends the most worthwhile purchases for shoppers looking to upgrade their home appliances.",
-      "whyItMatters": "E‑commerce platforms and web developers can use this information to optimize product listings, pricing strategies, and promotional campaigns for high‑end consumer electronics.",
-      "category": "Web Dev",
-      "publishedAt": "2026-11-27T19:30:00Z"
-    },
-    {
-      "id": "art-1795921682454-6",
-      "title": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans - Eurogamer.net",
-      "source": "Eurogamer.net",
-      "url": "https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs",
-      "summary": "Yooka-Laylee studio explains that the Definitive Edition will not be released on Xbox Series X/S due to high development costs for the port. Fans are frustrated, but the studio cites budget constraints as the reason for the platform exclusion.",
-      "whyItMatters": "It highlights how platform-specific porting costs can force developers to prioritize certain consoles, underscoring the financial pressures in multi-platform game releases.",
+      "id": "art-1796009805801-5",
+      "title": "Unofficial 'GTA 6' PC port makes rapid progress - Mashable",
+      "source": "Mashable",
+      "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
+      "summary": "Modders have announced that an unofficial PC port of GTA 6 can now run at 180 fps and supports ultrawide displays, marking a significant performance milestone for the community. The update showcases the rapid progress of community-driven development and the potential for high-end gaming experiences on standard hardware.",
+      "whyItMatters": "The achievement demonstrates how community-driven modding can push performance boundaries, encouraging developers to optimize for higher frame rates and broader display support in future releases.",
       "category": "DevOps",
-      "publishedAt": "2026-11-27T19:08:10Z"
+      "publishedAt": "2026-11-28T19:29:31Z"
     },
     {
-      "id": "art-1795921682813-7",
-      "title": "Anker’s 100W universal travel charger is down to $60, its lowest price yet - The Verge",
+      "id": "art-1796009806407-6",
+      "title": "Apple's Latest, Greatest Laptop Is The Lowest Price In History For Cyber Week - HuffPost",
+      "source": "HuffPost",
+      "url": "https://www.huffpost.com/entry/apple-macbook-air-13-cyber-monday-sale-deal_l_6b0b168de4b084fa2e18538a",
+      "summary": "Apple unveiled its newest laptop at an unprecedented low price during Cyber Week, earning rave reviews as a 'gold standard' device. The launch marks the most affordable entry into Apple’s high-performance lineup in history.",
+      "whyItMatters": "The price drop makes powerful Mac hardware accessible to a broader base of developers, potentially accelerating adoption of macOS for app and web development.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-28T19:05:36Z"
+    },
+    {
+      "id": "art-1796009806891-7",
+      "title": "This TV is $2,500 off for Cyber Week, and it may be the best deal of the season - Fox News",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/deals/hisense-tv-black-friday-cyber-monay-deal",
+      "summary": "Best Buy is offering a $2,500 discount on a 100‑inch Hisense UR8 TV with MiniLED technology as part of its Cyber Week deals, and the promotion extends savings across all TV sizes until November 30. The offer highlights the continued push for high‑end display tech in consumer electronics and could influence purchasing decisions for households upgrading their home entertainment systems.",
+      "whyItMatters": "The discount may shift consumer expectations for TV performance, prompting developers of TV apps and streaming services to optimize for higher resolution and MiniLED displays.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-28T18:07:02Z"
+    },
+    {
+      "id": "art-1796009807243-8",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost - The Verge",
       "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1041006/anker-100w-universal-travel-charger-black-friday-deal-sale",
-      "summary": "Anker has slashed the price of its 100W universal travel charger to $60, its lowest price yet. The compact charger features both USB‑A and USB‑C ports, delivering up to 100W to keep devices powered on the go.",
-      "whyItMatters": "Lower-cost, high‑power chargers enable developers and users to maintain device uptime during remote work or travel, reducing downtime and improving productivity.",
+      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "summary": "Google’s Pixel 11 Pro is now priced at a level comparable to older flagship phones, thanks to a Black Friday discount that makes it an attractive purchase for consumers. The deal highlights a shift in the smartphone market toward more affordable high-end devices.",
+      "whyItMatters": "Lower entry costs for flagship Android devices expand the user base, giving developers a larger audience for app testing and monetization.",
       "category": "Mobile",
-      "publishedAt": "2026-11-27T18:30:00Z"
+      "publishedAt": "2026-11-28T17:15:00Z"
     },
     {
-      "id": "art-1795921683176-8",
-      "title": "GTA 6 PC Port Takes a Massive Leap Forward in Just Days - Polygon.com",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-pc-port-update-progress-unofficial-cyberleek-leak/",
-      "summary": "Rockstar’s GTA 6 PC port has made dramatic progress in just a few days, with recent builds now featuring functional multiplayer. The rapid leap demonstrates a highly efficient development pipeline and showcases the power of modern build and deployment tools.",
-      "whyItMatters": "It highlights how continuous integration and automated testing can accelerate game development, setting a new benchmark for cross-platform releases.",
-      "category": "DevOps",
-      "publishedAt": "2026-11-27T17:44:33Z"
+      "id": "art-1796009807816-9",
+      "title": "Wordle today: The answer and hints for November 28, 2026 - Mashable",
+      "source": "Mashable",
+      "url": "https://mashable.com/entertainment/wordle-today-answer-november-28-2026",
+      "summary": "Wordle releases its daily puzzle for November 28, 2026, with the answer and hints for the 1988th game. The article offers tips and tricks to help players solve the puzzle quickly.",
+      "whyItMatters": "The popularity of Wordle demonstrates the continued demand for engaging web-based microgames, encouraging developers to create lightweight, interactive experiences.",
+      "category": "Web Dev",
+      "publishedAt": "2026-11-28T15:55:40Z"
     }
   ]
 }
