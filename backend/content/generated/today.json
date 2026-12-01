@@ -1,105 +1,95 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "articles": [
     {
-      "id": "art-1796009803247-0",
-      "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for - GSMArena.com news - GSMArena.com",
-      "source": "GSMArena.com",
-      "url": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php",
-      "summary": "Apple’s upcoming iPhone Air 2 is expected to deliver only modest upgrades, falling short of the major enhancements many users anticipate. While it will introduce some notable improvements, the device largely maintains the status quo of its predecessor.",
-      "whyItMatters": "Developers can expect minimal changes to the iOS ecosystem, meaning existing apps and frameworks will remain largely compatible without significant refactoring.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-29T00:09:02Z"
-    },
-    {
-      "id": "art-1796009803639-1",
-      "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens - MacRumors",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/",
-      "summary": "Apple announced that it will repair iPhone Duo devices with cracked inner displays instead of replacing them entirely, offering a more cost‑effective solution for users. The company’s new repair policy aims to reduce waste and lower repair costs for customers.",
-      "whyItMatters": "Developers and the tech industry will see a shift toward longer device lifespans, potentially reducing the need for frequent hardware updates and influencing app compatibility strategies.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-28T23:50:03Z"
-    },
-    {
-      "id": "art-1796009804019-2",
-      "title": "In the Future, You Might Star in Several TV Shows - Newser",
-      "source": "Newser",
-      "url": "https://www.newser.com/story/400517/in-the-future-you-might-star-in-your-favorite-tv-shows.html",
-      "summary": "Google has filed a patent to develop AI-generated television shows tailored to individual users, leveraging personal data to create customized content. The proposal envisions a future where viewers could star in multiple shows that adapt to their preferences and behaviors in real time.",
-      "whyItMatters": "Software developers must anticipate new frameworks for data-driven content creation, privacy compliance, and real-time personalization, reshaping how media and AI services are built.",
-      "category": "AI",
-      "publishedAt": "2026-11-28T21:46:00Z"
-    },
-    {
-      "id": "art-1796009804583-3",
-      "title": "5 Workout Headphones To Buy Instead Of AirPods - BGR",
-      "source": "BGR",
-      "url": "https://www.bgr.com/2327137/workout-headphones-should-buy-instead-airpods/",
-      "summary": "The article lists five workout headphones as alternatives to AirPods, highlighting options from Beats, Sony, and JLab. It emphasizes that AirPods may not suit everyone and offers more affordable or feature‑rich choices for fitness enthusiasts.",
-      "whyItMatters": "Developers building mobile audio or fitness apps can leverage these alternatives to target a broader user base and integrate with diverse hardware ecosystems.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-28T21:17:00Z"
-    },
-    {
-      "id": "art-1796009805205-4",
-      "title": "9 Days After Release, One Player Has 100% Completed GTA 6’s Mythic Achievement - Insider Gaming",
-      "source": "Insider-gaming.com",
-      "url": "https://insider-gaming.com/gta-6-mythic-achievement-unlocked/",
-      "summary": "Nine days after its release, a single player has completed GTA 6’s Mythic Achievement on Xbox, marking a 100% completion of the game. This milestone highlights the rapid engagement and dedication of the player community following the title’s launch.",
-      "whyItMatters": "The achievement demonstrates how quickly a game can capture player attention, encouraging developers to focus on early post-launch content and community engagement strategies.",
-      "category": "DevOps",
-      "publishedAt": "2026-11-28T20:23:48Z"
-    },
-    {
-      "id": "art-1796009805801-5",
-      "title": "Unofficial 'GTA 6' PC port makes rapid progress - Mashable",
-      "source": "Mashable",
-      "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
-      "summary": "Modders have announced that an unofficial PC port of GTA 6 can now run at 180 fps and supports ultrawide displays, marking a significant performance milestone for the community. The update showcases the rapid progress of community-driven development and the potential for high-end gaming experiences on standard hardware.",
-      "whyItMatters": "The achievement demonstrates how community-driven modding can push performance boundaries, encouraging developers to optimize for higher frame rates and broader display support in future releases.",
-      "category": "DevOps",
-      "publishedAt": "2026-11-28T19:29:31Z"
-    },
-    {
-      "id": "art-1796009806407-6",
-      "title": "Apple's Latest, Greatest Laptop Is The Lowest Price In History For Cyber Week - HuffPost",
-      "source": "HuffPost",
-      "url": "https://www.huffpost.com/entry/apple-macbook-air-13-cyber-monday-sale-deal_l_6b0b168de4b084fa2e18538a",
-      "summary": "Apple unveiled its newest laptop at an unprecedented low price during Cyber Week, earning rave reviews as a 'gold standard' device. The launch marks the most affordable entry into Apple’s high-performance lineup in history.",
-      "whyItMatters": "The price drop makes powerful Mac hardware accessible to a broader base of developers, potentially accelerating adoption of macOS for app and web development.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-28T19:05:36Z"
-    },
-    {
-      "id": "art-1796009806891-7",
-      "title": "This TV is $2,500 off for Cyber Week, and it may be the best deal of the season - Fox News",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/deals/hisense-tv-black-friday-cyber-monay-deal",
-      "summary": "Best Buy is offering a $2,500 discount on a 100‑inch Hisense UR8 TV with MiniLED technology as part of its Cyber Week deals, and the promotion extends savings across all TV sizes until November 30. The offer highlights the continued push for high‑end display tech in consumer electronics and could influence purchasing decisions for households upgrading their home entertainment systems.",
-      "whyItMatters": "The discount may shift consumer expectations for TV performance, prompting developers of TV apps and streaming services to optimize for higher resolution and MiniLED displays.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-28T18:07:02Z"
-    },
-    {
-      "id": "art-1796009807243-8",
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "summary": "Google’s Pixel 11 Pro is now priced at a level comparable to older flagship phones, thanks to a Black Friday discount that makes it an attractive purchase for consumers. The deal highlights a shift in the smartphone market toward more affordable high-end devices.",
-      "whyItMatters": "Lower entry costs for flagship Android devices expand the user base, giving developers a larger audience for app testing and monetization.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-28T17:15:00Z"
-    },
-    {
-      "id": "art-1796009807816-9",
-      "title": "Wordle today: The answer and hints for November 28, 2026 - Mashable",
-      "source": "Mashable",
-      "url": "https://mashable.com/entertainment/wordle-today-answer-november-28-2026",
-      "summary": "Wordle releases its daily puzzle for November 28, 2026, with the answer and hints for the 1988th game. The article offers tips and tricks to help players solve the puzzle quickly.",
-      "whyItMatters": "The popularity of Wordle demonstrates the continued demand for engaging web-based microgames, encouraging developers to create lightweight, interactive experiences.",
+      "id": "art-1796122916950-0",
+      "title": "I am obsessed with TVs. These are the 25 best Cyber Monday TV deals - CNN",
+      "source": "CNN",
+      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-tv-deals-2026-11-30",
+      "summary": "CNN's tech reviewer curates 25 top Cyber Monday TV deals, highlighting models that offer the best value for consumers. The list focuses on high-performance TVs with features like 4K, HDR, and smart connectivity, aiming to guide shoppers toward worthwhile purchases.",
+      "whyItMatters": "Software developers can leverage these insights to optimize e-commerce platforms and recommendation engines for consumer electronics, ensuring better user experiences during high-traffic sales events.",
       "category": "Web Dev",
-      "publishedAt": "2026-11-28T15:55:40Z"
+      "publishedAt": "2026-11-30T10:40:00Z"
+    },
+    {
+      "id": "art-1796122917526-1",
+      "title": "Best Buy Cyber Monday deals are officially here. Here’s the tech we recommend - CNN",
+      "source": "CNN",
+      "url": "https://www.cnn.com/cnn-underscored/deals/best-buy-cyber-monday-deals-2026-11-30",
+      "summary": "Best Buy’s Cyber Monday sales feature deep discounts on top-rated Sony noise‑canceling headphones, cameras, Samsung’s The Frame TV, and other tech gear. The promotion aims to entice consumers to upgrade their home entertainment and audio setups during the holiday shopping rush.",
+      "whyItMatters": "Lower prices on premium hardware give software developers and hobbyists easier access to high‑quality devices for testing, prototyping, and building new applications.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-30T08:07:00Z"
+    },
+    {
+      "id": "art-1796122918146-2",
+      "title": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours - CNN",
+      "source": "CNN",
+      "url": "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-30",
+      "summary": "CNN's gaming expert curates 31 top Cyber Monday deals for the Nintendo Switch, highlighting console bundles, discounted games, and accessories. These offers aim to help gamers maximize savings during the holiday shopping event.",
+      "whyItMatters": "These deals can boost Nintendo Switch sales, expanding the user base and encouraging developers to target the platform with new titles.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-30T08:05:00Z"
+    },
+    {
+      "id": "art-1796122918799-3",
+      "title": "Get a Head Start on the New Year With the Best Smartwatches and Fitness Trackers on Sale for Early Cyber Monday - Lifehacker",
+      "source": "Lifehacker.com",
+      "url": "https://lifehacker.com/health/best-smartwatch-fitness-trackers-cyber-monday-2026-early-sale",
+      "summary": "Early Cyber Monday offers significant discounts on smartwatches and fitness trackers from major brands like Apple, Oura, and Garmin, with savings up to $200. This promotion provides consumers a chance to upgrade wearable tech at a lower cost, potentially boosting adoption of health monitoring devices.",
+      "whyItMatters": "The price reductions could accelerate the adoption of wearable health data, increasing the volume of sensor data developers need to process and integrate into mobile health apps.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-30T05:23:41Z"
+    },
+    {
+      "id": "art-1796122919300-4",
+      "title": "Exclusive: Qualcomm's next flagship Snapdragon takes a disappointing step backward - Notebookcheck",
+      "source": "Notebookcheck.net",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-s-next-flagship-Snapdragon-takes-a-disappointing-step-backward.1463076.0.html",
+      "summary": "Qualcomm's upcoming flagship Snapdragon is rumored to regress, losing a feature that debuted in the Snapdragon 8 Elite Extreme Gen 6. An anonymous tipster claims the new chip will forgo this capability, raising concerns about the company's direction.",
+      "whyItMatters": "Developers may need to adjust performance expectations and optimization strategies for apps targeting the new Snapdragon, potentially affecting device performance and feature support.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-30T02:29:00Z"
+    },
+    {
+      "id": "art-1796122919864-5",
+      "title": "Steam Temporarily Delists Cult Shooter After Original Designer Demands It Be Made Free Of Charge - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716",
+      "summary": "Steam has temporarily delisted the cult shooter You Are Empty after its original designer demanded the game be offered for free. The move has sparked a public dispute between the publisher and creator over ownership rights, highlighting tensions in digital distribution agreements.",
+      "whyItMatters": "The incident underscores how licensing disputes can disrupt release pipelines and revenue models for indie developers, forcing them to navigate platform policies and creator expectations.",
+      "category": "DevOps",
+      "publishedAt": "2026-11-30T01:16:19Z"
+    },
+    {
+      "id": "art-1796122920289-6",
+      "title": "Xbox Elite Series 3 Controller Leaks Again - TechPowerUp",
+      "source": "Techpowerup.com",
+      "url": "https://www.techpowerup.com/355305/xbox-elite-series-3-controller-leaks-again",
+      "summary": "Xbox has once again leaked details of its upcoming Elite Series 3 controller, with a Reddit user sharing photos and a video of a unit reportedly acquired on Black Friday. The leak confirms the new controller’s design and features, fueling speculation ahead of an official announcement.",
+      "whyItMatters": "Game developers and accessory manufacturers can anticipate new compatibility requirements and design opportunities for enhanced controller support in upcoming titles.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-29T22:38:14Z"
+    },
+    {
+      "id": "art-1796122921091-7",
+      "title": "I put my ISP's router in bridge mode, and it was the best free network upgrade I've made - How-To Geek",
+      "source": "How-To Geek",
+      "url": "https://www.howtogeek.com/i-put-my-isps-router-in-bridge-mode-and-it-was-the-best-free-network-upgrade-ive-made/",
+      "summary": "By setting my ISP's router to bridge mode, I unlocked the full potential of my existing hardware without buying new equipment. This simple tweak eliminated the router's NAT and firewall, giving me a direct connection that improved speed and reduced latency.",
+      "whyItMatters": "For developers, a bridged connection reduces network bottlenecks, enabling faster local testing and more reliable remote deployments.",
+      "category": "DevOps",
+      "publishedAt": "2026-11-29T22:30:15Z"
+    },
+    {
+      "id": "art-1796122921954-8",
+      "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry - Fox Business",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
+      "summary": "Grand Theft Auto VI generated nearly $4 billion in its first 24 hours, surpassing the earnings of many movies and highlighting the growing dominance of video games in the entertainment sector. The game's success underscores a shift in consumer spending and the importance of gaming as a major revenue driver in the U.S. market.",
+      "whyItMatters": "This demonstrates that software developers can achieve blockbuster revenue, encouraging investment in high-quality game development and monetization strategies.",
+      "category": "Mobile",
+      "publishedAt": "2026-11-29T22:23:00Z"
     }
   ]
 }
