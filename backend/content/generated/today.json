@@ -1,95 +1,85 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "articles": [
     {
-      "id": "art-1796122916950-0",
-      "title": "I am obsessed with TVs. These are the 25 best Cyber Monday TV deals - CNN",
+      "id": "art-1796233233900-0",
+      "title": "Why a US aerospace company needs Canada to succeed - CNN",
       "source": "CNN",
-      "url": "https://www.cnn.com/cnn-underscored/deals/cyber-monday-tv-deals-2026-11-30",
-      "summary": "CNN's tech reviewer curates 25 top Cyber Monday TV deals, highlighting models that offer the best value for consumers. The list focuses on high-performance TVs with features like 4K, HDR, and smart connectivity, aiming to guide shoppers toward worthwhile purchases.",
-      "whyItMatters": "Software developers can leverage these insights to optimize e-commerce platforms and recommendation engines for consumer electronics, ensuring better user experiences during high-traffic sales events.",
-      "category": "Web Dev",
-      "publishedAt": "2026-11-30T10:40:00Z"
-    },
-    {
-      "id": "art-1796122917526-1",
-      "title": "Best Buy Cyber Monday deals are officially here. Here’s the tech we recommend - CNN",
-      "source": "CNN",
-      "url": "https://www.cnn.com/cnn-underscored/deals/best-buy-cyber-monday-deals-2026-11-30",
-      "summary": "Best Buy’s Cyber Monday sales feature deep discounts on top-rated Sony noise‑canceling headphones, cameras, Samsung’s The Frame TV, and other tech gear. The promotion aims to entice consumers to upgrade their home entertainment and audio setups during the holiday shopping rush.",
-      "whyItMatters": "Lower prices on premium hardware give software developers and hobbyists easier access to high‑quality devices for testing, prototyping, and building new applications.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-30T08:07:00Z"
-    },
-    {
-      "id": "art-1796122918146-2",
-      "title": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours - CNN",
-      "source": "CNN",
-      "url": "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-30",
-      "summary": "CNN's gaming expert curates 31 top Cyber Monday deals for the Nintendo Switch, highlighting console bundles, discounted games, and accessories. These offers aim to help gamers maximize savings during the holiday shopping event.",
-      "whyItMatters": "These deals can boost Nintendo Switch sales, expanding the user base and encouraging developers to target the platform with new titles.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-30T08:05:00Z"
-    },
-    {
-      "id": "art-1796122918799-3",
-      "title": "Get a Head Start on the New Year With the Best Smartwatches and Fitness Trackers on Sale for Early Cyber Monday - Lifehacker",
-      "source": "Lifehacker.com",
-      "url": "https://lifehacker.com/health/best-smartwatch-fitness-trackers-cyber-monday-2026-early-sale",
-      "summary": "Early Cyber Monday offers significant discounts on smartwatches and fitness trackers from major brands like Apple, Oura, and Garmin, with savings up to $200. This promotion provides consumers a chance to upgrade wearable tech at a lower cost, potentially boosting adoption of health monitoring devices.",
-      "whyItMatters": "The price reductions could accelerate the adoption of wearable health data, increasing the volume of sensor data developers need to process and integrate into mobile health apps.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-30T05:23:41Z"
-    },
-    {
-      "id": "art-1796122919300-4",
-      "title": "Exclusive: Qualcomm's next flagship Snapdragon takes a disappointing step backward - Notebookcheck",
-      "source": "Notebookcheck.net",
-      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-s-next-flagship-Snapdragon-takes-a-disappointing-step-backward.1463076.0.html",
-      "summary": "Qualcomm's upcoming flagship Snapdragon is rumored to regress, losing a feature that debuted in the Snapdragon 8 Elite Extreme Gen 6. An anonymous tipster claims the new chip will forgo this capability, raising concerns about the company's direction.",
-      "whyItMatters": "Developers may need to adjust performance expectations and optimization strategies for apps targeting the new Snapdragon, potentially affecting device performance and feature support.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-30T02:29:00Z"
-    },
-    {
-      "id": "art-1796122919864-5",
-      "title": "Steam Temporarily Delists Cult Shooter After Original Designer Demands It Be Made Free Of Charge - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716",
-      "summary": "Steam has temporarily delisted the cult shooter You Are Empty after its original designer demanded the game be offered for free. The move has sparked a public dispute between the publisher and creator over ownership rights, highlighting tensions in digital distribution agreements.",
-      "whyItMatters": "The incident underscores how licensing disputes can disrupt release pipelines and revenue models for indie developers, forcing them to navigate platform policies and creator expectations.",
+      "url": "https://www.cnn.com/2026/12/01/science/zero-gravity-parabolic-flight-nasa-space-race",
+      "summary": "American aerospace firms are turning to Canada to conduct zero-gravity tests as the US and China race to the moon. The Canadian facilities provide the necessary environment for critical space travel simulations.",
+      "whyItMatters": "Software developers must adapt their simulation and testing pipelines to support zero-gravity environments, driving new DevOps practices for aerospace applications.",
       "category": "DevOps",
-      "publishedAt": "2026-11-30T01:16:19Z"
+      "publishedAt": "2026-12-01T15:02:39Z"
     },
     {
-      "id": "art-1796122920289-6",
-      "title": "Xbox Elite Series 3 Controller Leaks Again - TechPowerUp",
-      "source": "Techpowerup.com",
-      "url": "https://www.techpowerup.com/355305/xbox-elite-series-3-controller-leaks-again",
-      "summary": "Xbox has once again leaked details of its upcoming Elite Series 3 controller, with a Reddit user sharing photos and a video of a unit reportedly acquired on Black Friday. The leak confirms the new controller’s design and features, fueling speculation ahead of an official announcement.",
-      "whyItMatters": "Game developers and accessory manufacturers can anticipate new compatibility requirements and design opportunities for enhanced controller support in upcoming titles.",
-      "category": "Mobile",
-      "publishedAt": "2026-11-29T22:38:14Z"
-    },
-    {
-      "id": "art-1796122921091-7",
-      "title": "I put my ISP's router in bridge mode, and it was the best free network upgrade I've made - How-To Geek",
-      "source": "How-To Geek",
-      "url": "https://www.howtogeek.com/i-put-my-isps-router-in-bridge-mode-and-it-was-the-best-free-network-upgrade-ive-made/",
-      "summary": "By setting my ISP's router to bridge mode, I unlocked the full potential of my existing hardware without buying new equipment. This simple tweak eliminated the router's NAT and firewall, giving me a direct connection that improved speed and reduced latency.",
-      "whyItMatters": "For developers, a bridged connection reduces network bottlenecks, enabling faster local testing and more reliable remote deployments.",
+      "id": "art-1796233234518-2",
+      "title": "FuRyu announces Soulslike action game ASTERCORD for PC - Gematsu",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/furyu-announces-soulslike-action-game-astercord-for-pc",
+      "summary": "FuRyu has announced ASTERCORD, a Soulslike action game set to launch on PC via Steam in 2027. The game promises intense combat with a narrative twist, where each fight brings a farewell closer.",
+      "whyItMatters": "The release highlights the growing trend of indie studios adopting modern DevOps pipelines to streamline game development and deployment, offering a case study for software teams.",
       "category": "DevOps",
-      "publishedAt": "2026-11-29T22:30:15Z"
+      "publishedAt": "2026-12-01T12:43:16Z"
     },
     {
-      "id": "art-1796122921954-8",
-      "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry - Fox Business",
-      "source": "Fox Business",
-      "url": "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
-      "summary": "Grand Theft Auto VI generated nearly $4 billion in its first 24 hours, surpassing the earnings of many movies and highlighting the growing dominance of video games in the entertainment sector. The game's success underscores a shift in consumer spending and the importance of gaming as a major revenue driver in the U.S. market.",
-      "whyItMatters": "This demonstrates that software developers can achieve blockbuster revenue, encouraging investment in high-quality game development and monetization strategies.",
+      "id": "art-1796233235207-3",
+      "title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history - Eurogamer.net",
+      "source": "Eurogamer.net",
+      "url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
+      "summary": "Warhammer 40,000: Dawn of War 4 has achieved record-breaking sales during its advance access launch, becoming the biggest real‑time strategy release on Steam to date. The game's success demonstrates the power of early access and community engagement in driving sales for established franchises.",
+      "whyItMatters": "The launch shows that a well‑executed early‑access strategy can generate significant revenue and community buzz, encouraging developers to adopt similar release models for future titles.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-01T11:56:50Z"
+    },
+    {
+      "id": "art-1796233235823-4",
+      "title": "The Rumour Engine – 1st of December - Warhammer Community",
+      "source": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/zwneiwb2/the-rumour-engine-1st-of-december",
+      "summary": "Warhammer Community unveiled 'The Rumour Engine', a new tool that uses AI to generate and share speculative content about upcoming releases and lore. The engine aims to engage fans by providing dynamic, community-driven rumors that can be shared across forums and social media.",
+      "whyItMatters": "For software developers, it showcases how AI can be leveraged to create interactive fan engagement tools, highlighting opportunities for integrating generative models into community platforms.",
+      "category": "AI",
+      "publishedAt": "2026-12-01T11:55:47Z"
+    },
+    {
+      "id": "art-1796233236816-5",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "summary": "Valve has canceled the Steam Next Fest event scheduled for February 2027, citing a substantial increase in games and related content that overwhelmed its platform. The decision reflects the growing challenge of managing AI-generated game assets and the need for better curation tools.",
+      "whyItMatters": "The cancellation limits indie developers' exposure and forces Valve to rethink its content moderation and platform scalability, impacting the broader gaming ecosystem.",
+      "category": "AI",
+      "publishedAt": "2026-12-01T11:48:41Z"
+    },
+    {
+      "id": "art-1796233237698-6",
+      "title": "Intel confirms CES 2027 flagship event for January 5, Nova Lake announcement expected - VideoCardz.com",
+      "source": "Videocardz.com",
+      "url": "https://videocardz.com/newz/intel-confirms-ces-2027-flagship-event-for-january-5-nova-lake-announcement-expected",
+      "summary": "Intel has confirmed that its CES 2027 keynote will take place on January 5, with the Nova Lake desktop platform slated for a late February launch. Motherboard manufacturers are already teasing 900‑series products, signaling a shift toward higher‑performance CPUs for upcoming PCs.",
+      "whyItMatters": "The new Nova Lake CPUs will enable developers to build more powerful applications and improve performance for both consumer and enterprise workloads.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-01T11:27:23Z"
+    },
+    {
+      "id": "art-1796233238783-7",
+      "title": "Forget Elden Ring, This Fashion Game Will Crush You - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/dressmaker-impressions/",
+      "summary": "The Steam hit Dressmaker has taken the gaming world by storm, proving that unconventional concepts can spark unexpected design breakthroughs. Its success showcases how a niche fashion game can captivate audiences and inspire fresh creative approaches.",
+      "whyItMatters": "It demonstrates that embracing unique, cross-disciplinary ideas can lead to innovative software solutions, encouraging developers to experiment beyond traditional genres.",
       "category": "Mobile",
-      "publishedAt": "2026-11-29T22:23:00Z"
+      "publishedAt": "2026-12-01T10:44:43Z"
+    },
+    {
+      "id": "art-1796233239354-9",
+      "title": "Microsoft AI chief reveals when AI development should stop - Axios",
+      "source": "Axios",
+      "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+      "summary": "Microsoft's AI chief emphasized that AI development should halt if alignment cannot be achieved. He warned that building unaligned AI poses significant risks.",
+      "whyItMatters": "Software developers must prioritize alignment to avoid deploying unsafe AI systems that could harm users or violate regulations.",
+      "category": "AI",
+      "publishedAt": "2026-12-01T10:00:09Z"
     }
   ]
 }
