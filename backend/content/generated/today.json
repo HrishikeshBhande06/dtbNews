@@ -1,85 +1,105 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "articles": [
     {
-      "id": "art-1796233233900-0",
-      "title": "Why a US aerospace company needs Canada to succeed - CNN",
-      "source": "CNN",
-      "url": "https://www.cnn.com/2026/12/01/science/zero-gravity-parabolic-flight-nasa-space-race",
-      "summary": "American aerospace firms are turning to Canada to conduct zero-gravity tests as the US and China race to the moon. The Canadian facilities provide the necessary environment for critical space travel simulations.",
-      "whyItMatters": "Software developers must adapt their simulation and testing pipelines to support zero-gravity environments, driving new DevOps practices for aerospace applications.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-01T15:02:39Z"
-    },
-    {
-      "id": "art-1796233234518-2",
-      "title": "FuRyu announces Soulslike action game ASTERCORD for PC - Gematsu",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/furyu-announces-soulslike-action-game-astercord-for-pc",
-      "summary": "FuRyu has announced ASTERCORD, a Soulslike action game set to launch on PC via Steam in 2027. The game promises intense combat with a narrative twist, where each fight brings a farewell closer.",
-      "whyItMatters": "The release highlights the growing trend of indie studios adopting modern DevOps pipelines to streamline game development and deployment, offering a case study for software teams.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-01T12:43:16Z"
-    },
-    {
-      "id": "art-1796233235207-3",
-      "title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history - Eurogamer.net",
-      "source": "Eurogamer.net",
-      "url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
-      "summary": "Warhammer 40,000: Dawn of War 4 has achieved record-breaking sales during its advance access launch, becoming the biggest real‑time strategy release on Steam to date. The game's success demonstrates the power of early access and community engagement in driving sales for established franchises.",
-      "whyItMatters": "The launch shows that a well‑executed early‑access strategy can generate significant revenue and community buzz, encouraging developers to adopt similar release models for future titles.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-01T11:56:50Z"
-    },
-    {
-      "id": "art-1796233235823-4",
-      "title": "The Rumour Engine – 1st of December - Warhammer Community",
-      "source": "Warhammer-community.com",
-      "url": "https://www.warhammer-community.com/articles/zwneiwb2/the-rumour-engine-1st-of-december",
-      "summary": "Warhammer Community unveiled 'The Rumour Engine', a new tool that uses AI to generate and share speculative content about upcoming releases and lore. The engine aims to engage fans by providing dynamic, community-driven rumors that can be shared across forums and social media.",
-      "whyItMatters": "For software developers, it showcases how AI can be leveraged to create interactive fan engagement tools, highlighting opportunities for integrating generative models into community platforms.",
+      "id": "art-1796333987660-0",
+      "title": "Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan - Motor1.com",
+      "source": "Motor1 ",
+      "url": "https://www.motor1.com/news/817396/nissan-skyline-engine-teaser/",
+      "summary": "The new Nissan Skyline, slated for a December debut, features a teaser that hints at a V6-like engine paired with a manual transmission. The sound suggests advanced engine management software that could influence automotive software development.",
+      "whyItMatters": "It highlights the growing role of software in automotive performance, prompting developers to focus on real‑time engine control systems.",
       "category": "AI",
-      "publishedAt": "2026-12-01T11:55:47Z"
+      "publishedAt": "2026-12-02T21:12:28Z"
     },
     {
-      "id": "art-1796233236816-5",
-      "title": "Valve cancels indie game showcase amid a deluge of AI slop - The Verge",
+      "id": "art-1796333988338-1",
+      "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing - Bloomberg.com",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
+      "summary": "Rockstar Games voted overwhelmingly against recognizing a union that sought to negotiate better bonuses for Grand Theft Auto VI staff. The decision, amid tensions with organizers and concerns over timing, highlights ongoing labor disputes in the gaming industry.",
+      "whyItMatters": "It signals that even high-profile game studios may resist unionization, affecting developers' bargaining power and potentially influencing labor practices across the tech sector.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-02T20:20:53Z"
+    },
+    {
+      "id": "art-1796333988669-2",
+      "title": "Google rolling out free access to Gemini Tasks around the world - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/02/gemini-tasks-free-world/",
+      "summary": "Google has announced that Gemini Tasks will be available for free in 190 countries and territories, expanding its AI productivity tool beyond the six countries it launched in last month. The rollout makes the AI-powered task management feature accessible to a global user base, potentially boosting adoption of Google’s AI ecosystem.",
+      "whyItMatters": "Developers can now integrate Gemini Tasks into their applications worldwide without cost barriers, enabling broader AI-driven productivity solutions across diverse markets.",
+      "category": "AI",
+      "publishedAt": "2026-12-02T19:50:00Z"
+    },
+    {
+      "id": "art-1796333989266-3",
+      "title": "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685",
+      "summary": "GTA 6 players are urged to adjust their settings before playing, as a key visual effect—vignetting—cannot be disabled. The article highlights that this limitation may affect gameplay experience and visual clarity for users.",
+      "whyItMatters": "Game developers must account for mandatory visual effects in their optimization and user‑experience pipelines, impacting performance tuning and feature flag management.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-02T19:30:38Z"
+    },
+    {
+      "id": "art-1796333990046-4",
+      "title": "Android 17 December update rolling out with eight Pixel fixes - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/02/android-17-december-pixel-update/",
+      "summary": "Google is rolling out the December 2026 security patch for Android 17, addressing eight fixes on Pixel 10, Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold. The update enhances device security and stability across the Pixel lineup.",
+      "whyItMatters": "Developers must update and test their apps to ensure compatibility with the new security features and avoid potential disruptions on Pixel devices.",
+      "category": "Security",
+      "publishedAt": "2026-12-02T19:23:00Z"
+    },
+    {
+      "id": "art-1796333990435-5",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do - The Verge",
       "source": "The Verge",
-      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "summary": "Valve has canceled the Steam Next Fest event scheduled for February 2027, citing a substantial increase in games and related content that overwhelmed its platform. The decision reflects the growing challenge of managing AI-generated game assets and the need for better curation tools.",
-      "whyItMatters": "The cancellation limits indie developers' exposure and forces Valve to rethink its content moderation and platform scalability, impacting the broader gaming ecosystem.",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "summary": "Google’s Gemini 4 Live voice model can respond three times faster than its predecessor and even start speaking before the user finishes typing, enabling near real‑time conversational AI. The company is rolling it out to developers and consumers as a new, more responsive voice assistant platform.",
+      "whyItMatters": "Faster, pre‑emptive voice responses reduce latency in user interactions, allowing developers to build more natural, real‑time conversational experiences and giving Google a competitive edge in the AI assistant market.",
       "category": "AI",
-      "publishedAt": "2026-12-01T11:48:41Z"
+      "publishedAt": "2026-12-02T19:01:43Z"
     },
     {
-      "id": "art-1796233237698-6",
-      "title": "Intel confirms CES 2027 flagship event for January 5, Nova Lake announcement expected - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/intel-confirms-ces-2027-flagship-event-for-january-5-nova-lake-announcement-expected",
-      "summary": "Intel has confirmed that its CES 2027 keynote will take place on January 5, with the Nova Lake desktop platform slated for a late February launch. Motherboard manufacturers are already teasing 900‑series products, signaling a shift toward higher‑performance CPUs for upcoming PCs.",
-      "whyItMatters": "The new Nova Lake CPUs will enable developers to build more powerful applications and improve performance for both consumer and enterprise workloads.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-01T11:27:23Z"
+      "id": "art-1796333991000-6",
+      "title": "Xbox is cracking down on achievement stacking - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "summary": "Xbox announced changes to curb achievement stacking, targeting duplicate achievements from different game versions. The update mainly affects developers, requiring them to adjust achievement implementation to comply with new platform rules.",
+      "whyItMatters": "Developers must modify achievement logic to avoid duplication, impacting game code and release pipelines.",
+      "category": "Security",
+      "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
-      "id": "art-1796233238783-7",
-      "title": "Forget Elden Ring, This Fashion Game Will Crush You - Polygon.com",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/dressmaker-impressions/",
-      "summary": "The Steam hit Dressmaker has taken the gaming world by storm, proving that unconventional concepts can spark unexpected design breakthroughs. Its success showcases how a niche fashion game can captivate audiences and inspire fresh creative approaches.",
-      "whyItMatters": "It demonstrates that embracing unique, cross-disciplinary ideas can lead to innovative software solutions, encouraging developers to experiment beyond traditional genres.",
+      "id": "art-1796333991540-7",
+      "title": "Google confirms list of Android phones with Tap to Share, no Samsung devices yet - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/02/android-tap-to-share-list/",
+      "summary": "Google has released a list of Android devices that support the new Tap to Share feature, which uses NFC to quickly exchange contact information, photos, and other data. The list currently excludes Samsung phones, indicating that the feature is still limited to a subset of manufacturers.",
+      "whyItMatters": "Developers can now target Tap to Share for quick data exchange, but must account for limited device support, affecting app compatibility and user experience.",
       "category": "Mobile",
-      "publishedAt": "2026-12-01T10:44:43Z"
+      "publishedAt": "2026-12-02T17:55:00Z"
     },
     {
-      "id": "art-1796233239354-9",
-      "title": "Microsoft AI chief reveals when AI development should stop - Axios",
-      "source": "Axios",
-      "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
-      "summary": "Microsoft's AI chief emphasized that AI development should halt if alignment cannot be achieved. He warned that building unaligned AI poses significant risks.",
-      "whyItMatters": "Software developers must prioritize alignment to avoid deploying unsafe AI systems that could harm users or violate regulations.",
-      "category": "AI",
-      "publishedAt": "2026-12-01T10:00:09Z"
+      "id": "art-1796333992230-8",
+      "title": "Is ‘jelqing’ the secret to a bigger penis? Doc warns pain and bruising are the least of your worries - New York Post",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/02/health/is-jelqing-the-secret-to-a-bigger-penis/",
+      "summary": "The New York Post article examines the controversial practice of jelqing, a manual technique purported to enlarge the penis, and reports that doctors warn of pain, bruising, and other serious risks. It emphasizes that the practice lacks medical evidence and can lead to significant complications.",
+      "whyItMatters": "Understanding how misinformation about health practices spreads helps developers design safer, more reliable health-related applications and content moderation systems.",
+      "category": "Security",
+      "publishedAt": "2026-12-02T17:46:00Z"
+    },
+    {
+      "id": "art-1796333992699-9",
+      "title": "Rockstar Games Co-Founder Dan Houser Is Working On Triple-A 'Open-World Satirical Action-Adventure' Game - Game Informer",
+      "source": "Gameinformer.com",
+      "url": "https://gameinformer.com/2026/12/02/rockstar-games-co-founder-dan-houser-is-working-on-triple-a-open-world-satirical-action",
+      "summary": "Rockstar Games co‑founder Dan Houser has launched a new studio, Absurd Ventures, and is developing a triple‑A open‑world satirical action‑adventure game. The project signals a fresh creative direction from a veteran in the industry, aiming to blend humor with expansive gameplay.",
+      "whyItMatters": "It showcases how seasoned developers are leveraging modern DevOps pipelines to accelerate AAA game production, offering a model for efficient cross‑functional collaboration in large‑scale software projects.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-02T17:43:00Z"
     }
   ]
 }
