@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "articles": [
     {
-      "id": "art-1796333987660-0",
-      "title": "Listen: New Nissan Skyline Sounds Like A Proper Sports Sedan - Motor1.com",
-      "source": "Motor1 ",
-      "url": "https://www.motor1.com/news/817396/nissan-skyline-engine-teaser/",
-      "summary": "The new Nissan Skyline, slated for a December debut, features a teaser that hints at a V6-like engine paired with a manual transmission. The sound suggests advanced engine management software that could influence automotive software development.",
-      "whyItMatters": "It highlights the growing role of software in automotive performance, prompting developers to focus on real‑time engine control systems.",
-      "category": "AI",
-      "publishedAt": "2026-12-02T21:12:28Z"
+      "id": "art-1796382540936-0",
+      "title": "T-Mobile Cyber Week Deal: How to get the Apple iPhone Duo for free - Mashable",
+      "source": "Mashable",
+      "url": "https://mashable.com/tech/free-apple-iphone-duo-cyber-week-deal-2026",
+      "summary": "T-Mobile is promoting a Cyber Week promotion that lets customers lease the Apple iPhone Duo, a $1,999.99 foldable smartphone, for $0 per month. The offer is part of a broader strategy to attract users to its network and compete with other carriers.",
+      "whyItMatters": "The deal could influence mobile app developers to optimize for foldable displays and push more dynamic UI features to capture the growing foldable market.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-03T09:50:30Z"
     },
     {
-      "id": "art-1796333988338-1",
+      "id": "art-1796382541504-1",
+      "title": "World Championships of Warhammer 2026: LIVE UPDATES - Warhammer Community",
+      "source": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates",
+      "summary": "The World Championships of Warhammer 2026 in Barcelona are live‑streamed with real‑time updates for fans worldwide. The event showcases advanced streaming and interactive features that keep audiences engaged throughout the tournament.",
+      "whyItMatters": "It demonstrates the growing demand for robust real‑time web applications and streaming infrastructure, prompting developers to adopt more efficient event‑driven architectures.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-03T07:06:05Z"
+    },
+    {
+      "id": "art-1796382542032-2",
+      "title": "The Nikon Z70 Brings High-Resolution and High-Speed to APS-C Photographers - PetaPixel",
+      "source": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/02/the-nikon-z70-brings-high-resolution-and-high-speed-to-aps-c-photographers/",
+      "summary": "Nikon has unveiled the Z70, an APS‑C mirrorless camera featuring a 41‑megapixel BSI CMOS sensor, up to 120 fps burst shooting, 7.5‑stop in‑body image stabilization, and 8K/60p video capability. The new model positions Nikon as a strong competitor in the high‑resolution, high‑speed photography market, offering professionals and enthusiasts a versatile tool for both stills and video.",
+      "whyItMatters": "The Z70’s advanced sensor and high‑speed performance set new benchmarks for image quality and real‑time processing, prompting software developers to optimize camera‑control APIs, image‑processing pipelines, and mobile‑app integrations for next‑generation photography workflows.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-03T04:06:43Z"
+    },
+    {
+      "id": "art-1796382542552-3",
+      "title": "Apple's HomeView is Backordered Into February - MacRumors",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/",
+      "summary": "Apple's HomeView home hub is backordered until February due to unexpectedly high demand. The shortage means customers and developers will face delays in deploying HomeView-based automation solutions.",
+      "whyItMatters": "Developers relying on HomeView for home automation and integration with Apple services will experience deployment delays, impacting app release schedules and user experience.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-02T23:57:03Z"
+    },
+    {
+      "id": "art-1796382543212-4",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’ - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "summary": "GameStop is auctioning the ‘Game Informer Vault,’ a collection of over 14,000 cataloged items that span generations of video games and gaming culture. The auction will allow collectors and researchers to acquire rare titles, memorabilia, and historical artifacts from the industry’s past.",
+      "whyItMatters": "For software developers, the vault offers a rich archive of design evolution and cultural context that can inspire new game concepts, inform preservation efforts, and provide licensing opportunities for classic IPs.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-02T23:27:44Z"
+    },
+    {
+      "id": "art-1796382543612-5",
+      "title": "Some key info about Nintendo’s controversial game-key cards - Game File | Stephen Totilo",
+      "source": "Gamefile.news",
+      "url": "https://www.gamefile.news/p/nintendo-game-key-cards-economics",
+      "summary": "Nintendo’s new game-key cards blur the line between physical and digital distribution, offering a hybrid format that can be purchased in stores or online and redeemed for digital copies. The move has sparked debate over consumer rights, resale value, and the future of game ownership models.",
+      "whyItMatters": "It forces developers and publishers to rethink distribution strategies, licensing agreements, and revenue models in a market increasingly dominated by digital storefronts.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-02T22:23:12Z"
+    },
+    {
+      "id": "art-1796382544249-6",
+      "title": "Sebastian Mallaby’s The Infinity Machine named FT Business Book of the Year - Financial Times",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/fbdcffbf-70cf-4491-993a-93e8ee00f5d3?syn-25a6b1a6=1",
+      "summary": "Sebastian Mallaby’s book The Infinity Machine has been named the Financial Times Business Book of the Year, marking the author’s second win. This award underscores the growing influence of AI-focused literature, as it is the third consecutive year a book on artificial intelligence has topped the list.",
+      "whyItMatters": "The recognition highlights AI’s central role in shaping business strategy, encouraging developers to prioritize AI integration and innovation in their projects.",
+      "category": "AI",
+      "publishedAt": "2026-12-02T21:49:52Z"
+    },
+    {
+      "id": "art-1796382544747-7",
+      "title": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks - Bloomberg.com",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
+      "summary": "Apple retail stores are running short on replacement screens and other parts for the new iPhone Duo, making it harder for customers to get repairs. The shortage adds to the device’s existing problems with cracked displays and limited availability since launch.",
+      "whyItMatters": "Hardware shortages can delay software updates and reduce user satisfaction, affecting developers who rely on stable device ecosystems.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-02T20:23:59Z"
+    },
+    {
+      "id": "art-1796382545155-8",
       "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing - Bloomberg.com",
       "source": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-      "summary": "Rockstar Games voted overwhelmingly against recognizing a union that sought to negotiate better bonuses for Grand Theft Auto VI staff. The decision, amid tensions with organizers and concerns over timing, highlights ongoing labor disputes in the gaming industry.",
-      "whyItMatters": "It signals that even high-profile game studios may resist unionization, affecting developers' bargaining power and potentially influencing labor practices across the tech sector.",
+      "summary": "Rockstar Games’ employees voted overwhelmingly against union recognition, citing concerns over GTA VI bonuses and timing of negotiations. The decision highlights tensions between the studio and labor organizers amid a broader debate over worker rights in the gaming industry.",
+      "whyItMatters": "It signals a shift in how major game studios manage labor relations, potentially influencing developer morale, retention, and the broader tech workforce’s expectations for fair compensation and workplace advocacy.",
       "category": "DevOps",
       "publishedAt": "2026-12-02T20:20:53Z"
     },
     {
-      "id": "art-1796333988669-2",
-      "title": "Google rolling out free access to Gemini Tasks around the world - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/02/gemini-tasks-free-world/",
-      "summary": "Google has announced that Gemini Tasks will be available for free in 190 countries and territories, expanding its AI productivity tool beyond the six countries it launched in last month. The rollout makes the AI-powered task management feature accessible to a global user base, potentially boosting adoption of Google’s AI ecosystem.",
-      "whyItMatters": "Developers can now integrate Gemini Tasks into their applications worldwide without cost barriers, enabling broader AI-driven productivity solutions across diverse markets.",
-      "category": "AI",
-      "publishedAt": "2026-12-02T19:50:00Z"
-    },
-    {
-      "id": "art-1796333989266-3",
-      "title": "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/stop-playing-now-and-change-these-gta-6-settings-before-you-do-anything-else-2001002685",
-      "summary": "GTA 6 players are urged to adjust their settings before playing, as a key visual effect—vignetting—cannot be disabled. The article highlights that this limitation may affect gameplay experience and visual clarity for users.",
-      "whyItMatters": "Game developers must account for mandatory visual effects in their optimization and user‑experience pipelines, impacting performance tuning and feature flag management.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-02T19:30:38Z"
-    },
-    {
-      "id": "art-1796333990046-4",
+      "id": "art-1796382545621-9",
       "title": "Android 17 December update rolling out with eight Pixel fixes - 9to5Google",
       "source": "9to5google.com",
       "url": "http://9to5google.com/2026/12/02/android-17-december-pixel-update/",
-      "summary": "Google is rolling out the December 2026 security patch for Android 17, addressing eight fixes on Pixel 10, Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold. The update enhances device security and stability across the Pixel lineup.",
-      "whyItMatters": "Developers must update and test their apps to ensure compatibility with the new security features and avoid potential disruptions on Pixel devices.",
+      "summary": "Google has released the December 2026 security patch for Android 17, rolling out eight fixes to the Pixel 10, Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold devices.",
+      "whyItMatters": "Developers must update and test their apps against the new patch to maintain security compliance and ensure smooth operation on the latest Pixel hardware.",
       "category": "Security",
       "publishedAt": "2026-12-02T19:23:00Z"
-    },
-    {
-      "id": "art-1796333990435-5",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "summary": "Google’s Gemini 4 Live voice model can respond three times faster than its predecessor and even start speaking before the user finishes typing, enabling near real‑time conversational AI. The company is rolling it out to developers and consumers as a new, more responsive voice assistant platform.",
-      "whyItMatters": "Faster, pre‑emptive voice responses reduce latency in user interactions, allowing developers to build more natural, real‑time conversational experiences and giving Google a competitive edge in the AI assistant market.",
-      "category": "AI",
-      "publishedAt": "2026-12-02T19:01:43Z"
-    },
-    {
-      "id": "art-1796333991000-6",
-      "title": "Xbox is cracking down on achievement stacking - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
-      "summary": "Xbox announced changes to curb achievement stacking, targeting duplicate achievements from different game versions. The update mainly affects developers, requiring them to adjust achievement implementation to comply with new platform rules.",
-      "whyItMatters": "Developers must modify achievement logic to avoid duplication, impacting game code and release pipelines.",
-      "category": "Security",
-      "publishedAt": "2026-12-02T19:00:00Z"
-    },
-    {
-      "id": "art-1796333991540-7",
-      "title": "Google confirms list of Android phones with Tap to Share, no Samsung devices yet - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/02/android-tap-to-share-list/",
-      "summary": "Google has released a list of Android devices that support the new Tap to Share feature, which uses NFC to quickly exchange contact information, photos, and other data. The list currently excludes Samsung phones, indicating that the feature is still limited to a subset of manufacturers.",
-      "whyItMatters": "Developers can now target Tap to Share for quick data exchange, but must account for limited device support, affecting app compatibility and user experience.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-02T17:55:00Z"
-    },
-    {
-      "id": "art-1796333992230-8",
-      "title": "Is ‘jelqing’ the secret to a bigger penis? Doc warns pain and bruising are the least of your worries - New York Post",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/02/health/is-jelqing-the-secret-to-a-bigger-penis/",
-      "summary": "The New York Post article examines the controversial practice of jelqing, a manual technique purported to enlarge the penis, and reports that doctors warn of pain, bruising, and other serious risks. It emphasizes that the practice lacks medical evidence and can lead to significant complications.",
-      "whyItMatters": "Understanding how misinformation about health practices spreads helps developers design safer, more reliable health-related applications and content moderation systems.",
-      "category": "Security",
-      "publishedAt": "2026-12-02T17:46:00Z"
-    },
-    {
-      "id": "art-1796333992699-9",
-      "title": "Rockstar Games Co-Founder Dan Houser Is Working On Triple-A 'Open-World Satirical Action-Adventure' Game - Game Informer",
-      "source": "Gameinformer.com",
-      "url": "https://gameinformer.com/2026/12/02/rockstar-games-co-founder-dan-houser-is-working-on-triple-a-open-world-satirical-action",
-      "summary": "Rockstar Games co‑founder Dan Houser has launched a new studio, Absurd Ventures, and is developing a triple‑A open‑world satirical action‑adventure game. The project signals a fresh creative direction from a veteran in the industry, aiming to blend humor with expansive gameplay.",
-      "whyItMatters": "It showcases how seasoned developers are leveraging modern DevOps pipelines to accelerate AAA game production, offering a model for efficient cross‑functional collaboration in large‑scale software projects.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-02T17:43:00Z"
     }
   ]
 }
