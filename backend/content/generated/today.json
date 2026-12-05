@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "articles": [
     {
-      "id": "art-1796382540936-0",
-      "title": "T-Mobile Cyber Week Deal: How to get the Apple iPhone Duo for free - Mashable",
-      "source": "Mashable",
-      "url": "https://mashable.com/tech/free-apple-iphone-duo-cyber-week-deal-2026",
-      "summary": "T-Mobile is promoting a Cyber Week promotion that lets customers lease the Apple iPhone Duo, a $1,999.99 foldable smartphone, for $0 per month. The offer is part of a broader strategy to attract users to its network and compete with other carriers.",
-      "whyItMatters": "The deal could influence mobile app developers to optimize for foldable displays and push more dynamic UI features to capture the growing foldable market.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-03T09:50:30Z"
-    },
-    {
-      "id": "art-1796382541504-1",
-      "title": "World Championships of Warhammer 2026: LIVE UPDATES - Warhammer Community",
-      "source": "Warhammer-community.com",
-      "url": "https://www.warhammer-community.com/articles/ctf4bmro/world-championships-of-warhammer-2026-live-updates",
-      "summary": "The World Championships of Warhammer 2026 in Barcelona are live‑streamed with real‑time updates for fans worldwide. The event showcases advanced streaming and interactive features that keep audiences engaged throughout the tournament.",
-      "whyItMatters": "It demonstrates the growing demand for robust real‑time web applications and streaming infrastructure, prompting developers to adopt more efficient event‑driven architectures.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-03T07:06:05Z"
-    },
-    {
-      "id": "art-1796382542032-2",
-      "title": "The Nikon Z70 Brings High-Resolution and High-Speed to APS-C Photographers - PetaPixel",
-      "source": "PetaPixel",
-      "url": "https://petapixel.com/2026/12/02/the-nikon-z70-brings-high-resolution-and-high-speed-to-aps-c-photographers/",
-      "summary": "Nikon has unveiled the Z70, an APS‑C mirrorless camera featuring a 41‑megapixel BSI CMOS sensor, up to 120 fps burst shooting, 7.5‑stop in‑body image stabilization, and 8K/60p video capability. The new model positions Nikon as a strong competitor in the high‑resolution, high‑speed photography market, offering professionals and enthusiasts a versatile tool for both stills and video.",
-      "whyItMatters": "The Z70’s advanced sensor and high‑speed performance set new benchmarks for image quality and real‑time processing, prompting software developers to optimize camera‑control APIs, image‑processing pipelines, and mobile‑app integrations for next‑generation photography workflows.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-03T04:06:43Z"
-    },
-    {
-      "id": "art-1796382542552-3",
-      "title": "Apple's HomeView is Backordered Into February - MacRumors",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/",
-      "summary": "Apple's HomeView home hub is backordered until February due to unexpectedly high demand. The shortage means customers and developers will face delays in deploying HomeView-based automation solutions.",
-      "whyItMatters": "Developers relying on HomeView for home automation and integration with Apple services will experience deployment delays, impacting app release schedules and user experience.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-02T23:57:03Z"
-    },
-    {
-      "id": "art-1796382543212-4",
-      "title": "GameStop is auctioning off the ‘Game Informer Vault’ - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-      "summary": "GameStop is auctioning the ‘Game Informer Vault,’ a collection of over 14,000 cataloged items that span generations of video games and gaming culture. The auction will allow collectors and researchers to acquire rare titles, memorabilia, and historical artifacts from the industry’s past.",
-      "whyItMatters": "For software developers, the vault offers a rich archive of design evolution and cultural context that can inspire new game concepts, inform preservation efforts, and provide licensing opportunities for classic IPs.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-02T23:27:44Z"
-    },
-    {
-      "id": "art-1796382543612-5",
-      "title": "Some key info about Nintendo’s controversial game-key cards - Game File | Stephen Totilo",
-      "source": "Gamefile.news",
-      "url": "https://www.gamefile.news/p/nintendo-game-key-cards-economics",
-      "summary": "Nintendo’s new game-key cards blur the line between physical and digital distribution, offering a hybrid format that can be purchased in stores or online and redeemed for digital copies. The move has sparked debate over consumer rights, resale value, and the future of game ownership models.",
-      "whyItMatters": "It forces developers and publishers to rethink distribution strategies, licensing agreements, and revenue models in a market increasingly dominated by digital storefronts.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-02T22:23:12Z"
-    },
-    {
-      "id": "art-1796382544249-6",
-      "title": "Sebastian Mallaby’s The Infinity Machine named FT Business Book of the Year - Financial Times",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/fbdcffbf-70cf-4491-993a-93e8ee00f5d3?syn-25a6b1a6=1",
-      "summary": "Sebastian Mallaby’s book The Infinity Machine has been named the Financial Times Business Book of the Year, marking the author’s second win. This award underscores the growing influence of AI-focused literature, as it is the third consecutive year a book on artificial intelligence has topped the list.",
-      "whyItMatters": "The recognition highlights AI’s central role in shaping business strategy, encouraging developers to prioritize AI integration and innovation in their projects.",
+      "id": "art-1796442207622-0",
+      "title": "Fujifilm Manager Talks X-T6 Autofocus Development, Future Firmware, the Future of White Pixels and New AF Motors - Fuji Rumors",
+      "source": "Fujirumors.com",
+      "url": "https://www.fujirumors.com/fujifilm-manager-talks-x-t6-autofocus-development-future-firmware-the-future-of-white-pixels-and-new-af-motors/",
+      "summary": "Fujifilm’s manager Jun Watanabe discussed the X‑T6’s autofocus improvements, upcoming firmware updates, the role of white pixels, and new AF motors. The interview highlights how the camera’s hardware and software are evolving to deliver sharper, faster focus and better image quality.",
+      "whyItMatters": "The advances in autofocus and firmware signal a shift toward more AI‑driven image processing, offering developers new opportunities to optimize camera software and improve user experience.",
       "category": "AI",
-      "publishedAt": "2026-12-02T21:49:52Z"
+      "publishedAt": "2026-12-04T00:47:05Z"
     },
     {
-      "id": "art-1796382544747-7",
-      "title": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks - Bloomberg.com",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-faces-shortages-of-iphone-duo-screens-and-other-repair-parts-amid-cracks",
-      "summary": "Apple retail stores are running short on replacement screens and other parts for the new iPhone Duo, making it harder for customers to get repairs. The shortage adds to the device’s existing problems with cracked displays and limited availability since launch.",
-      "whyItMatters": "Hardware shortages can delay software updates and reduce user satisfaction, affecting developers who rely on stable device ecosystems.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-02T20:23:59Z"
+      "id": "art-1796442208527-1",
+      "title": "'We've Never Done Something Like This Before' — Larian Studios Promises Divinity Will Be Even Bigger and More Interactive Than Baldur's Gate 3 - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+      "summary": "Larian Studios announced that their upcoming Divinity title will surpass Baldur's Gate 3 in scale and interactivity, promising a more expansive and immersive experience. While no release date has been set, the studio highlighted several new features and design ambitions that hint at a significant evolution in their game engine and storytelling approach.",
+      "whyItMatters": "The announcement signals a push toward more complex, AI-driven game worlds, encouraging developers to adopt advanced procedural generation and real-time interaction techniques to meet player expectations.",
+      "category": "AI",
+      "publishedAt": "2026-12-03T22:33:46Z"
     },
     {
-      "id": "art-1796382545155-8",
-      "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing - Bloomberg.com",
-      "source": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-      "summary": "Rockstar Games’ employees voted overwhelmingly against union recognition, citing concerns over GTA VI bonuses and timing of negotiations. The decision highlights tensions between the studio and labor organizers amid a broader debate over worker rights in the gaming industry.",
-      "whyItMatters": "It signals a shift in how major game studios manage labor relations, potentially influencing developer morale, retention, and the broader tech workforce’s expectations for fair compensation and workplace advocacy.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-02T20:20:53Z"
-    },
-    {
-      "id": "art-1796382545621-9",
-      "title": "Android 17 December update rolling out with eight Pixel fixes - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/02/android-17-december-pixel-update/",
-      "summary": "Google has released the December 2026 security patch for Android 17, rolling out eight fixes to the Pixel 10, Pixel 11 Pro, Pixel 11 Pro XL, and Pixel 11 Pro Fold devices.",
-      "whyItMatters": "Developers must update and test their apps against the new patch to maintain security compliance and ensure smooth operation on the latest Pixel hardware.",
+      "id": "art-1796442208967-2",
+      "title": "Crime in one city has been cut in half since ‘Grand Theft Auto 6’ release: cops - New York Post",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/03/entertainment/crime-in-one-city-has-been-cut-in-half-since-grand-theft-auto-6-release-cops/",
+      "summary": "Police in a North Carolina city report crime has dropped by half since the release of Grand Theft Auto 6, citing that gamers have swapped crowbars for controllers. The local authorities claim the game's popularity has diverted potential offenders away from real-world criminal activity.",
+      "whyItMatters": "It shows that entertainment software can have measurable social effects, urging developers to consider the broader impact of their products and the importance of responsible content design.",
       "category": "Security",
-      "publishedAt": "2026-12-02T19:23:00Z"
+      "publishedAt": "2026-12-03T21:15:00Z"
+    },
+    {
+      "id": "art-1796442209574-3",
+      "title": "Alien Trilogy: Definitive Edition announced for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC - Gematsu",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+      "summary": "Atari and Nightdive Studios have announced the release of Alien Trilogy: Definitive Edition across a wide range of platforms, including PlayStation 5, Xbox Series, Switch 2, PlayStation 4, Xbox One, Switch, and PC. The edition promises updated graphics, performance improvements, and new features for both legacy and next‑gen consoles.",
+      "whyItMatters": "The multi‑platform launch showcases the growing importance of cross‑platform development pipelines and the need for robust DevOps practices to manage simultaneous releases.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-03T20:16:28Z"
+    },
+    {
+      "id": "art-1796442210150-4",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "summary": "Sony is now accepting preorders for refurbished PlayStation 5 consoles, offering a more affordable option for gamers ahead of the holiday season. The move aims to boost sales and address supply shortages while giving players a chance to get a PS5 before new releases like GTA VI launch.",
+      "whyItMatters": "It gives developers a larger, more cost‑effective user base for testing and marketing, and signals Sony’s willingness to support the ecosystem with refurbished hardware.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-03T20:13:23Z"
+    },
+    {
+      "id": "art-1796442210755-5",
+      "title": "Cyber Week iPhone Deals: Get an iPhone Duo at No Cost for the Holidays - MacRumors",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/03/cyber-week-iphone-deals/",
+      "summary": "T-Mobile is offering a range of Black Friday and Cyber Week promotions, including a free iPhone Duo bundle and discounts on the latest iPhone 18 Pro and Pro Max models. These deals aim to boost holiday sales and attract new customers to the carrier’s network.",
+      "whyItMatters": "The availability of discounted iPhone models can influence app developers’ target device demographics and encourage the adoption of newer hardware features in upcoming releases.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-03T19:14:33Z"
+    },
+    {
+      "id": "art-1796442211291-6",
+      "title": "Chemists Process Wood Into Strong, Flexible, Transparent Material - Gizmodo",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/chemists-discovered-a-way-to-turn-wood-into-a-potential-plastic-substitute-and-its-stronger-than-nylon-2000848736",
+      "summary": "Chemists have devised a method to convert wood into a semi-translucent, flexible, plastic-like material that rivals aluminum in tensile strength. The process promises a more environmentally sustainable alternative to traditional metal and plastic components.",
+      "whyItMatters": "For software developers and the tech industry, this breakthrough could reduce the carbon footprint of hardware infrastructure, leading to greener data centers and potentially lower operational costs.",
+      "category": "Cloud",
+      "publishedAt": "2026-12-03T18:45:33Z"
+    },
+    {
+      "id": "art-1796442211907-7",
+      "title": "GameStop is auctioning a vault of 14,000 gaming collectibles. For $100 million, it could be yours. - CBS News",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
+      "summary": "GameStop is auctioning a vault of 14,000 gaming collectibles, including vintage games, consoles, statues, and memorabilia, for a potential $100 million. The sale highlights the growing market for rare gaming artifacts and the company's shift toward monetizing its physical inventory.",
+      "whyItMatters": "It underscores the importance of digital asset management and preservation for developers, as the value of gaming heritage drives demand for secure, traceable storage solutions.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-03T18:23:43Z"
+    },
+    {
+      "id": "art-1796442212434-8",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets - The Hacker News",
+      "source": "Internet",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "summary": "A critical flaw in the Linux Netfilter subsystem, identified as CVE-2026-139281, allows remote attackers to bypass stateful firewall rules by sending specially crafted IPv6 fragments. The vulnerability, which has existed for 21 years, could enable attackers to compromise systems without detection.",
+      "whyItMatters": "Software developers must patch affected kernels promptly to prevent attackers from evading network security controls and potentially gaining unauthorized access.",
+      "category": "Security",
+      "publishedAt": "2026-12-03T18:23:00Z"
+    },
+    {
+      "id": "art-1796442213070-9",
+      "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/",
+      "summary": "Rockstar confirmed that GTA 6 originally had a third protagonist, a detail that fans have been uncovering through clues in the game's early development. This revelation shows the game's complex narrative design and the evolving scope of Rockstar's development process.",
+      "whyItMatters": "It highlights the importance of flexible architecture and modular design in game development, enabling teams to add or remove major characters without disrupting the overall pipeline.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-03T18:06:53Z"
     }
   ]
 }
