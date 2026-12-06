@@ -1,105 +1,95 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "articles": [
     {
-      "id": "art-1796442207622-0",
-      "title": "Fujifilm Manager Talks X-T6 Autofocus Development, Future Firmware, the Future of White Pixels and New AF Motors - Fuji Rumors",
-      "source": "Fujirumors.com",
-      "url": "https://www.fujirumors.com/fujifilm-manager-talks-x-t6-autofocus-development-future-firmware-the-future-of-white-pixels-and-new-af-motors/",
-      "summary": "Fujifilm’s manager Jun Watanabe discussed the X‑T6’s autofocus improvements, upcoming firmware updates, the role of white pixels, and new AF motors. The interview highlights how the camera’s hardware and software are evolving to deliver sharper, faster focus and better image quality.",
-      "whyItMatters": "The advances in autofocus and firmware signal a shift toward more AI‑driven image processing, offering developers new opportunities to optimize camera software and improve user experience.",
-      "category": "AI",
-      "publishedAt": "2026-12-04T00:47:05Z"
-    },
-    {
-      "id": "art-1796442208527-1",
-      "title": "'We've Never Done Something Like This Before' — Larian Studios Promises Divinity Will Be Even Bigger and More Interactive Than Baldur's Gate 3 - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
-      "summary": "Larian Studios announced that their upcoming Divinity title will surpass Baldur's Gate 3 in scale and interactivity, promising a more expansive and immersive experience. While no release date has been set, the studio highlighted several new features and design ambitions that hint at a significant evolution in their game engine and storytelling approach.",
-      "whyItMatters": "The announcement signals a push toward more complex, AI-driven game worlds, encouraging developers to adopt advanced procedural generation and real-time interaction techniques to meet player expectations.",
-      "category": "AI",
-      "publishedAt": "2026-12-03T22:33:46Z"
-    },
-    {
-      "id": "art-1796442208967-2",
-      "title": "Crime in one city has been cut in half since ‘Grand Theft Auto 6’ release: cops - New York Post",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/03/entertainment/crime-in-one-city-has-been-cut-in-half-since-grand-theft-auto-6-release-cops/",
-      "summary": "Police in a North Carolina city report crime has dropped by half since the release of Grand Theft Auto 6, citing that gamers have swapped crowbars for controllers. The local authorities claim the game's popularity has diverted potential offenders away from real-world criminal activity.",
-      "whyItMatters": "It shows that entertainment software can have measurable social effects, urging developers to consider the broader impact of their products and the importance of responsible content design.",
-      "category": "Security",
-      "publishedAt": "2026-12-03T21:15:00Z"
-    },
-    {
-      "id": "art-1796442209574-3",
-      "title": "Alien Trilogy: Definitive Edition announced for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC - Gematsu",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/alien-trilogy-definitive-edition-announced-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
-      "summary": "Atari and Nightdive Studios have announced the release of Alien Trilogy: Definitive Edition across a wide range of platforms, including PlayStation 5, Xbox Series, Switch 2, PlayStation 4, Xbox One, Switch, and PC. The edition promises updated graphics, performance improvements, and new features for both legacy and next‑gen consoles.",
-      "whyItMatters": "The multi‑platform launch showcases the growing importance of cross‑platform development pipelines and the need for robust DevOps practices to manage simultaneous releases.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-03T20:16:28Z"
-    },
-    {
-      "id": "art-1796442210150-4",
-      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at - The Verge",
+      "id": "art-1796527317886-1",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI - The Verge",
       "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-      "summary": "Sony is now accepting preorders for refurbished PlayStation 5 consoles, offering a more affordable option for gamers ahead of the holiday season. The move aims to boost sales and address supply shortages while giving players a chance to get a PS5 before new releases like GTA VI launch.",
-      "whyItMatters": "It gives developers a larger, more cost‑effective user base for testing and marketing, and signals Sony’s willingness to support the ecosystem with refurbished hardware.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-03T20:13:23Z"
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain, the maker of garage door openers, is attempting to secure a perpetual license to users' data, including usage logs and possibly personal information, to train its AI systems. This move raises concerns about data ownership and privacy for consumers and developers relying on third‑party IoT platforms.",
+      "whyItMatters": "Developers building on Chamberlain’s MyQ platform must now consider how their users’ data could be used for AI training, potentially affecting compliance and trust.",
+      "category": "AI",
+      "publishedAt": "2026-12-04T23:32:35Z"
     },
     {
-      "id": "art-1796442210755-5",
-      "title": "Cyber Week iPhone Deals: Get an iPhone Duo at No Cost for the Holidays - MacRumors",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/03/cyber-week-iphone-deals/",
-      "summary": "T-Mobile is offering a range of Black Friday and Cyber Week promotions, including a free iPhone Duo bundle and discounts on the latest iPhone 18 Pro and Pro Max models. These deals aim to boost holiday sales and attract new customers to the carrier’s network.",
-      "whyItMatters": "The availability of discounted iPhone models can influence app developers’ target device demographics and encourage the adoption of newer hardware features in upcoming releases.",
+      "id": "art-1796527318525-2",
+      "title": "The unspoken social rules of LA life revealed – including the ultimate faux pas that judgy locals won’t forgive - New York Post",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/04/lifestyle/viral-essay-breaks-down-los-angeles-unspoken-social-rules/",
+      "summary": "The article uncovers the hidden social norms of Los Angeles, detailing the ultimate faux pas that locals will not forgive and offering guidance for newcomers to navigate the city’s judgmental culture. It highlights how even minor missteps can lead to social exclusion in a city known for its high expectations and competitive atmosphere.",
+      "whyItMatters": "For software developers moving to LA, grasping these unwritten rules is essential for building professional relationships and maintaining a positive reputation in the competitive tech ecosystem.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-04T23:14:00Z"
+    },
+    {
+      "id": "art-1796527319028-3",
+      "title": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
+      "summary": "The game director of Crusader Kings 3 employed AI to generate content for the Silk and Silver DLC, but the resulting events were criticized for poor writing quality. The company acknowledged that some events fell below their quality standards, highlighting challenges in using AI for creative tasks.",
+      "whyItMatters": "It shows that developers must carefully evaluate AI-generated creative content to maintain quality, as poor output can damage user experience and brand reputation.",
+      "category": "AI",
+      "publishedAt": "2026-12-04T23:00:21Z"
+    },
+    {
+      "id": "art-1796527319612-4",
+      "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery] - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
+      "summary": "Google has released the first beta of Android 18 for Pixel phones, featuring upgrades to lock screen shortcuts and notification badges. While the changes are minimal by default, they signal upcoming enhancements to the OS's user interface.",
+      "whyItMatters": "Developers can leverage the new lock screen shortcuts and notification badges to create more engaging and interactive app experiences, potentially increasing user engagement.",
       "category": "Mobile",
-      "publishedAt": "2026-12-03T19:14:33Z"
+      "publishedAt": "2026-12-04T22:55:00Z"
     },
     {
-      "id": "art-1796442211291-6",
-      "title": "Chemists Process Wood Into Strong, Flexible, Transparent Material - Gizmodo",
-      "source": "Gizmodo.com",
-      "url": "https://gizmodo.com/chemists-discovered-a-way-to-turn-wood-into-a-potential-plastic-substitute-and-its-stronger-than-nylon-2000848736",
-      "summary": "Chemists have devised a method to convert wood into a semi-translucent, flexible, plastic-like material that rivals aluminum in tensile strength. The process promises a more environmentally sustainable alternative to traditional metal and plastic components.",
-      "whyItMatters": "For software developers and the tech industry, this breakthrough could reduce the carbon footprint of hardware infrastructure, leading to greener data centers and potentially lower operational costs.",
-      "category": "Cloud",
-      "publishedAt": "2026-12-03T18:45:33Z"
+      "id": "art-1796527319967-5",
+      "title": "Yo is back to remind us of a time when the internet was fun - TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "summary": "Yo, the one-word messenger that went viral in 2014, has returned with a modern update featuring end-to-end encryption, widgets, and additional functionality. The reboot aims to revive the app’s playful spirit while addressing contemporary privacy concerns and offering developers new integration options.",
+      "whyItMatters": "The addition of end‑to‑end encryption and widget support gives mobile developers a lightweight, secure messaging platform to embed in apps, potentially boosting user engagement and privacy compliance.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-04T22:22:13Z"
     },
     {
-      "id": "art-1796442211907-7",
-      "title": "GameStop is auctioning a vault of 14,000 gaming collectibles. For $100 million, it could be yours. - CBS News",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
-      "summary": "GameStop is auctioning a vault of 14,000 gaming collectibles, including vintage games, consoles, statues, and memorabilia, for a potential $100 million. The sale highlights the growing market for rare gaming artifacts and the company's shift toward monetizing its physical inventory.",
-      "whyItMatters": "It underscores the importance of digital asset management and preservation for developers, as the value of gaming heritage drives demand for secure, traceable storage solutions.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-03T18:23:43Z"
+      "id": "art-1796527320419-6",
+      "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
+      "summary": "Google has begun rolling out version 5.14 of its Health app, adding a new search function and refreshed Today dashboard features. The update also introduces improved data visualization and streamlined navigation for users tracking fitness and health metrics.",
+      "whyItMatters": "Developers building health or fitness apps on Android will need to adapt to the new API changes and updated UI components to maintain compatibility and leverage the enhanced search capabilities.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-04T21:40:00Z"
     },
     {
-      "id": "art-1796442212434-8",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets - The Hacker News",
-      "source": "Internet",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "summary": "A critical flaw in the Linux Netfilter subsystem, identified as CVE-2026-139281, allows remote attackers to bypass stateful firewall rules by sending specially crafted IPv6 fragments. The vulnerability, which has existed for 21 years, could enable attackers to compromise systems without detection.",
-      "whyItMatters": "Software developers must patch affected kernels promptly to prevent attackers from evading network security controls and potentially gaining unauthorized access.",
-      "category": "Security",
-      "publishedAt": "2026-12-03T18:23:00Z"
+      "id": "art-1796527321050-7",
+      "title": "‘Human Barbie’ reveals all after undergoing $35K designer vagina procedure — and her wild plans for future surgeries - New York Post",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/04/lifestyle/socal-human-barbie-reveals-all-after-designer-vagina-procedure/",
+      "summary": "Marcela Iglesias, self-proclaimed \"Queen of Hollywood,\" announced her plans to undergo a $35K designer vagina procedure, sparking headlines. She also revealed ambitious future surgeries, positioning herself as a controversial figure in cosmetic medicine.",
+      "whyItMatters": "The story underscores the increasing role of AI and data-driven personalization in medical procedures, prompting developers to consider privacy, ethical AI use, and integration of healthcare tech.",
+      "category": "AI",
+      "publishedAt": "2026-12-04T21:25:00Z"
     },
     {
-      "id": "art-1796442213070-9",
-      "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues - Polygon.com",
+      "id": "art-1796527321654-8",
+      "title": "Former Sen Ben Sasse shares candid update after brutal pancreatic cancer radiation - Fox News",
+      "source": "Fox News",
+      "url": "https://www.foxnews.com/health/former-sen-ben-sasse-shares-candid-update-brutal-pancreatic-cancer-radiation",
+      "summary": "Former Senator Ben Sasse reports that after five days of stereotactic body radiation therapy (SBRT) at MD Anderson, more of his pancreatic tumors have died, and he humorously says he now \"glows in the dark\" despite fatigue. The update highlights the aggressive use of targeted radiation techniques in treating pancreatic cancer.",
+      "whyItMatters": "The advancement of precision radiation therapy, often guided by AI-driven imaging and planning, underscores the growing intersection of healthcare and software, prompting developers to consider AI integration for medical diagnostics and treatment optimization.",
+      "category": "AI",
+      "publishedAt": "2026-12-04T20:35:52Z"
+    },
+    {
+      "id": "art-1796527322710-9",
+      "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation - Polygon.com",
       "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/",
-      "summary": "Rockstar confirmed that GTA 6 originally had a third protagonist, a detail that fans have been uncovering through clues in the game's early development. This revelation shows the game's complex narrative design and the evolving scope of Rockstar's development process.",
-      "whyItMatters": "It highlights the importance of flexible architecture and modular design in game development, enabling teams to add or remove major characters without disrupting the overall pipeline.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-03T18:06:53Z"
+      "url": "https://www.polygon.com/gta-6-locked-casino-reason/",
+      "summary": "GTA 6 fans are frustrated by locked in‑game casinos, but Rockstar has explained that the restriction is a design choice to encourage other gameplay elements. The company claims the feature will be unlocked later, aiming to balance player experience and maintain game integrity.",
+      "whyItMatters": "Game developers must consider how in‑game monetization and feature gating affect player engagement and retention, influencing design decisions across the industry.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-04T20:00:18Z"
     }
   ]
 }
