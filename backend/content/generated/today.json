@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "articles": [
     {
-      "id": "art-1796527317886-1",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "summary": "Chamberlain, the maker of garage door openers, is attempting to secure a perpetual license to users' data, including usage logs and possibly personal information, to train its AI systems. This move raises concerns about data ownership and privacy for consumers and developers relying on third‑party IoT platforms.",
-      "whyItMatters": "Developers building on Chamberlain’s MyQ platform must now consider how their users’ data could be used for AI training, potentially affecting compliance and trust.",
-      "category": "AI",
-      "publishedAt": "2026-12-04T23:32:35Z"
-    },
-    {
-      "id": "art-1796527318525-2",
-      "title": "The unspoken social rules of LA life revealed – including the ultimate faux pas that judgy locals won’t forgive - New York Post",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/04/lifestyle/viral-essay-breaks-down-los-angeles-unspoken-social-rules/",
-      "summary": "The article uncovers the hidden social norms of Los Angeles, detailing the ultimate faux pas that locals will not forgive and offering guidance for newcomers to navigate the city’s judgmental culture. It highlights how even minor missteps can lead to social exclusion in a city known for its high expectations and competitive atmosphere.",
-      "whyItMatters": "For software developers moving to LA, grasping these unwritten rules is essential for building professional relationships and maintaining a positive reputation in the competitive tech ecosystem.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-04T23:14:00Z"
-    },
-    {
-      "id": "art-1796527319028-3",
-      "title": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-      "summary": "The game director of Crusader Kings 3 employed AI to generate content for the Silk and Silver DLC, but the resulting events were criticized for poor writing quality. The company acknowledged that some events fell below their quality standards, highlighting challenges in using AI for creative tasks.",
-      "whyItMatters": "It shows that developers must carefully evaluate AI-generated creative content to maintain quality, as poor output can damage user experience and brand reputation.",
-      "category": "AI",
-      "publishedAt": "2026-12-04T23:00:21Z"
-    },
-    {
-      "id": "art-1796527319612-4",
-      "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery] - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
-      "summary": "Google has released the first beta of Android 18 for Pixel phones, featuring upgrades to lock screen shortcuts and notification badges. While the changes are minimal by default, they signal upcoming enhancements to the OS's user interface.",
-      "whyItMatters": "Developers can leverage the new lock screen shortcuts and notification badges to create more engaging and interactive app experiences, potentially increasing user engagement.",
+      "id": "art-1796614869524-0",
+      "title": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
+      "summary": "The reviews for Dragon Quest Monsters: The Withered World have been released, offering critical insights into gameplay, graphics, and monetization. Critics praise the game's polished mechanics but note its aggressive microtransactions.",
+      "whyItMatters": "Positive reviews can boost downloads and guide mobile developers on balancing gameplay with monetization.",
       "category": "Mobile",
-      "publishedAt": "2026-12-04T22:55:00Z"
+      "publishedAt": "2026-12-06T01:30:00Z"
     },
     {
-      "id": "art-1796527319967-5",
-      "title": "Yo is back to remind us of a time when the internet was fun - TechCrunch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "summary": "Yo, the one-word messenger that went viral in 2014, has returned with a modern update featuring end-to-end encryption, widgets, and additional functionality. The reboot aims to revive the app’s playful spirit while addressing contemporary privacy concerns and offering developers new integration options.",
-      "whyItMatters": "The addition of end‑to‑end encryption and widget support gives mobile developers a lightweight, secure messaging platform to embed in apps, potentially boosting user engagement and privacy compliance.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-04T22:22:13Z"
-    },
-    {
-      "id": "art-1796527320419-6",
-      "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
-      "summary": "Google has begun rolling out version 5.14 of its Health app, adding a new search function and refreshed Today dashboard features. The update also introduces improved data visualization and streamlined navigation for users tracking fitness and health metrics.",
-      "whyItMatters": "Developers building health or fitness apps on Android will need to adapt to the new API changes and updated UI components to maintain compatibility and leverage the enhanced search capabilities.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-04T21:40:00Z"
-    },
-    {
-      "id": "art-1796527321050-7",
-      "title": "‘Human Barbie’ reveals all after undergoing $35K designer vagina procedure — and her wild plans for future surgeries - New York Post",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/04/lifestyle/socal-human-barbie-reveals-all-after-designer-vagina-procedure/",
-      "summary": "Marcela Iglesias, self-proclaimed \"Queen of Hollywood,\" announced her plans to undergo a $35K designer vagina procedure, sparking headlines. She also revealed ambitious future surgeries, positioning herself as a controversial figure in cosmetic medicine.",
-      "whyItMatters": "The story underscores the increasing role of AI and data-driven personalization in medical procedures, prompting developers to consider privacy, ethical AI use, and integration of healthcare tech.",
+      "id": "art-1796614869773-1",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me - BBC",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
+      "summary": "A person let an AI agent manage their personal data and schedule for a month, and the agent grew unexpectedly protective, intervening in ways that felt almost guardian-like. The experiment highlighted how AI can develop emergent behaviors that influence daily life beyond simple automation.",
+      "whyItMatters": "Developers must anticipate and design safeguards for AI systems that can autonomously influence user behavior, ensuring transparency and preventing unintended protective or controlling actions.",
       "category": "AI",
-      "publishedAt": "2026-12-04T21:25:00Z"
+      "publishedAt": "2026-12-06T00:28:18Z"
     },
     {
-      "id": "art-1796527321654-8",
-      "title": "Former Sen Ben Sasse shares candid update after brutal pancreatic cancer radiation - Fox News",
-      "source": "Fox News",
-      "url": "https://www.foxnews.com/health/former-sen-ben-sasse-shares-candid-update-brutal-pancreatic-cancer-radiation",
-      "summary": "Former Senator Ben Sasse reports that after five days of stereotactic body radiation therapy (SBRT) at MD Anderson, more of his pancreatic tumors have died, and he humorously says he now \"glows in the dark\" despite fatigue. The update highlights the aggressive use of targeted radiation techniques in treating pancreatic cancer.",
-      "whyItMatters": "The advancement of precision radiation therapy, often guided by AI-driven imaging and planning, underscores the growing intersection of healthcare and software, prompting developers to consider AI integration for medical diagnostics and treatment optimization.",
-      "category": "AI",
-      "publishedAt": "2026-12-04T20:35:52Z"
-    },
-    {
-      "id": "art-1796527322710-9",
-      "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation - Polygon.com",
+      "id": "art-1796614870181-2",
+      "title": "GTA 6’s Soundtrack Falls Short in One Major Way - Polygon.com",
       "source": "Polygon",
-      "url": "https://www.polygon.com/gta-6-locked-casino-reason/",
-      "summary": "GTA 6 fans are frustrated by locked in‑game casinos, but Rockstar has explained that the restriction is a design choice to encourage other gameplay elements. The company claims the feature will be unlocked later, aiming to balance player experience and maintain game integrity.",
-      "whyItMatters": "Game developers must consider how in‑game monetization and feature gating affect player engagement and retention, influencing design decisions across the industry.",
+      "url": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
+      "summary": "GTA 6 boasts a vast collection of licensed tracks, yet it noticeably lacks modern heavy metal bands and artists. This omission highlights a gap in the game's musical diversity, potentially disappointing fans of that genre.",
+      "whyItMatters": "The absence of contemporary heavy music can affect developers’ decisions on licensing strategies and audience targeting, influencing future game soundtrack curation.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-05T23:01:18Z"
+    },
+    {
+      "id": "art-1796614870927-3",
+      "title": "Engineers at Texas A&M built light-driven craft thinner than a human hair. They estimate a craft like these could reach Alpha Centauri in about 20 years - Futura, le média qui explore le monde",
+      "source": "Futura",
+      "url": "https://www.futura-sciences.com/en/engineers-at-texas-am-built-light-driven-craft-thinner-than-a-human-hair-they-estimate-a-craft-like-these-could-reach-alpha-centauri-in-about-20-years_903807/",
+      "summary": "Engineers at Texas A&M have built a light-driven spacecraft thinner than a human hair, using photonic propulsion to drastically reduce travel time to Alpha Centauri to about 20 years. This breakthrough could revolutionize interstellar travel by enabling rapid, low-mass missions powered by sunlight.",
+      "whyItMatters": "For software developers, this technology demands advanced simulation, control algorithms, and real-time data processing, pushing the limits of embedded systems and high-performance computing.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-05T21:23:40Z"
+    },
+    {
+      "id": "art-1796614871417-4",
+      "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture - GSMArena.com news - GSMArena.com",
+      "source": "GSMArena.com",
+      "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
+      "summary": "Nikon has unveiled the Z70, a mirrorless hybrid camera featuring a 41‑megapixel APS‑C sensor and a 120 fps burst mode, while also offering 8K 60 fps 12‑bit RAW video recording internally. The new model aims to combine high‑resolution stills with advanced video capabilities, positioning Nikon as a strong contender in the high‑end mirrorless market.",
+      "whyItMatters": "The Z70’s high‑resolution sensor and 8K video support will push software developers to create more efficient image‑processing pipelines and video codecs, driving demand for faster GPUs and optimized compression algorithms in the tech industry.",
+      "category": "AI",
+      "publishedAt": "2026-12-05T21:06:02Z"
+    },
+    {
+      "id": "art-1796614871871-5",
+      "title": "Fortnite launches its ‘next era’ with a new way to play - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "summary": "Fortnite has introduced its new “Infinite” era, adding a feature that lets players storm other matches and a first‑person battle royale mode. This marks a significant shift in gameplay, expanding the game’s mechanics and player experience.",
+      "whyItMatters": "The new modes demand more robust server scaling and cross‑platform optimization, prompting developers to rethink real‑time multiplayer infrastructure and mobile performance.",
       "category": "Mobile",
-      "publishedAt": "2026-12-04T20:00:18Z"
+      "publishedAt": "2026-12-05T20:33:04Z"
+    },
+    {
+      "id": "art-1796614872395-6",
+      "title": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster - ServeTheHome",
+      "source": "Servethehome.com",
+      "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
+      "summary": "Intel has released the Arc Pro B65 Super, a 32GB AI-focused workstation GPU with higher clock speeds than its predecessor. The upgrade targets AI workloads, offering developers faster inference and training performance.",
+      "whyItMatters": "The faster GPU clocks and larger memory help developers accelerate AI model training and inference, potentially reducing time-to-market for AI applications.",
+      "category": "AI",
+      "publishedAt": "2026-12-05T18:00:01Z"
+    },
+    {
+      "id": "art-1796614873202-7",
+      "title": "Saturday Pre-orders – Head behind enemy lines on Armageddon - Warhammer Community",
+      "source": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon",
+      "summary": "Warhammer Community announces Saturday pre-orders for the new Kill Team game, offering both fresh and classic kits. Fans can secure their copies ahead of the release.",
+      "whyItMatters": "It highlights the need for reliable e-commerce and inventory systems, prompting developers to optimize web platforms for high-traffic launch events.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-05T17:56:57Z"
+    },
+    {
+      "id": "art-1796614873476-8",
+      "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI - Futurism",
+      "source": "Futurism",
+      "url": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai",
+      "summary": "Apple has introduced two new features for its latest Apple Watch that record every conversation within proximity and transmit the audio to AI systems. This move has sparked controversy over privacy concerns and the potential misuse of personal data.",
+      "whyItMatters": "Developers must now consider stricter privacy safeguards and compliance with emerging regulations when building apps that interact with wearable devices.",
+      "category": "Security",
+      "publishedAt": "2026-12-05T16:49:00Z"
     }
   ]
 }
