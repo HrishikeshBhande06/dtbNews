@@ -1,75 +1,85 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "articles": [
     {
-      "id": "art-1796716078585-1",
-      "title": "Grasshopper Manufacture trademarks Remote Control Dandy in Japan - Gematsu",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/grasshopper-manufacture-trademarks-remote-control-dandy-in-japan",
-      "summary": "Grasshopper Manufacture has filed a trademark for the title \"Remote Control Dandy\" in Japan, with the filing date of November 26 and the public announcement made today. The move signals the studio’s intent to protect its brand and intellectual property as it prepares to develop and release the new game.",
-      "whyItMatters": "The trademark protects the developer’s IP, allowing them to secure licensing, marketing, and distribution rights for the upcoming title, which can influence future collaborations and revenue streams in the gaming industry.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-07T02:58:08Z"
-    },
-    {
-      "id": "art-1796716079149-2",
-      "title": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16 - Gematsu",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16",
-      "summary": "Fire Emblem: Fortune’s Weave will add a new DLC called Expansion Pass Wave 2: Godly Aid, launching on December 16. The update expands the game’s storyline and offers new characters and challenges for players.",
-      "whyItMatters": "The staggered DLC release underscores the growing trend of episodic content in mobile gaming, prompting developers to design modular updates and revenue streams.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-07T00:57:58Z"
-    },
-    {
-      "id": "art-1796716079987-3",
-      "title": "Geoff Keighley Focuses on 'Family and Love' with His Annual The Game Awards Hype Trailer - Push Square",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/geoff-keighley-focuses-on-family-and-love-with-his-annual-the-game-awards-hype-trailer",
-      "summary": "Geoff Keighley’s latest hype trailer for The Game Awards emphasizes themes of family and love, steering away from the usual hype-driven narrative. The trailer showcases a more personal, community-focused angle, aiming to resonate with gamers worldwide.",
-      "whyItMatters": "By highlighting family and love, Keighley encourages developers to prioritize emotional storytelling and community engagement, potentially shaping future game design and marketing strategies.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-07T00:30:00Z"
-    },
-    {
-      "id": "art-1796716080636-4",
-      "title": "GTA 6 Alternative Officially Releases in 2027 - Polygon.com",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/next-gta-6-free-2027-ananta/",
-      "summary": "A new alternative to GTA 6 has been officially released in 2027, offering a fresh gaming experience that eliminates the 13-year wait for the next official title. The release demonstrates rapid development and deployment capabilities that could influence future game production timelines.",
-      "whyItMatters": "It highlights the potential for accelerated release cycles and continuous delivery practices in game development, encouraging developers to adopt DevOps methodologies.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-07T00:00:00Z"
-    },
-    {
-      "id": "art-1796716081206-5",
-      "title": "Crusader Kings 3 Director Makes Extraordinary Statement Trying To Excuse His Reckless Use Of AI In The Game's Latest Expansion - Aftermath",
-      "source": "Aftermath.site",
-      "url": "https://aftermath.site/crusader-kings-3-iii-ai-developer/",
-      "summary": "The director of Crusader Kings 3 has defended the use of AI-generated content in the Aftermath expansion, citing creative freedom. Critics argue that the resulting events fall below the game's established quality standards, raising concerns about AI's role in creative media.",
-      "whyItMatters": "It highlights the growing tension between rapid AI deployment and maintaining quality control, prompting developers to re-evaluate content pipelines and ethical guidelines.",
-      "category": "AI",
-      "publishedAt": "2026-12-06T22:54:20Z"
-    },
-    {
-      "id": "art-1796716081760-6",
-      "title": "Video games may prevent violence now: North Carolina police discloses steep crime rate drop since GTA 6’s release - Yahoo",
-      "source": "Destructoid",
-      "url": "https://www.destructoid.com/gta-6-seems-to-have-lowered-crime-in-north-carolina/",
-      "summary": "North Carolina police report a significant drop in crime rates following the release of GTA 6, suggesting video games may have a deterrent effect on violence. The findings challenge long-held beliefs linking violent gaming to real-world aggression.",
-      "whyItMatters": "Software developers may need to consider how game content and community engagement can influence societal behavior, potentially opening new avenues for responsible design and public policy collaboration.",
+      "id": "art-1796799296690-0",
+      "title": "Ken Jeong, Former Reddit CEO Donate Thousands to NYC Subway Attack Victim's Family - TMZ",
+      "source": "TMZ",
+      "url": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
+      "summary": "Ken Jeong, former Reddit CEO, along with other prominent tech figures, pledged substantial donations—some as high as $20,000—to the family of Jacky, a victim of a recent NYC subway attack. The collective contribution underscores the philanthropic reach of the tech community in response to a tragic public safety incident.",
+      "whyItMatters": "It reminds software developers and tech leaders that their influence extends beyond code, emphasizing the importance of community support and heightened security awareness in public infrastructure.",
       "category": "Security",
-      "publishedAt": "2026-12-06T21:00:14Z"
+      "publishedAt": "2026-12-08T01:45:47Z"
     },
     {
-      "id": "art-1796716082314-7",
-      "title": "Intel Core 7 2700 and Core 5 2650K lead new Raptor Lake Next desktop lineup with DDR4 support - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/intel-core-7-2700-and-core-5-2650k-lead-new-raptor-lake-next-desktop-lineup-with-ddr4-support",
-      "summary": "Intel has leaked details of its new Raptor Lake Next desktop CPUs, including the Core 7 2700 and Core 5 2650K, which support DDR4 memory and feature up to 20 cores and 5.5 GHz boost clocks. The lineup omits a Core 9 SKU, focusing on high‑performance, power‑efficient designs for mainstream and enthusiast users.",
-      "whyItMatters": "The higher core counts and clock speeds will enable developers to run more demanding workloads and improve performance for compute‑heavy applications, benefiting cloud and AI workloads.",
-      "category": "Cloud",
-      "publishedAt": "2026-12-06T20:31:21Z"
+      "id": "art-1796799297163-1",
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "summary": "Lego is now shipping sets that include tiny, fully functional 3D‑printed mechanisms such as a clock, piano, and train engine. The company’s new production line uses on‑site 3D printing to create complex gearboxes that were previously impossible to manufacture with traditional molding.",
+      "whyItMatters": "For software developers, this signals a shift toward integrating digital design, simulation, and on‑demand manufacturing pipelines, opening opportunities for tools that manage end‑to‑end product creation.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-08T00:40:00Z"
+    },
+    {
+      "id": "art-1796799297803-3",
+      "title": "EA Says New Iron Man Game ‘May’ Have Been Created With AI, Unsays It, Says It Again - Aftermath",
+      "source": "Aftermath.site",
+      "url": "https://aftermath.site/ea-iron-man-ai-disclosure-steam/",
+      "summary": "Electronic Arts announced that its upcoming Iron Man game, titled 'May', may have been developed using AI, but later retracted the claim before reaffirming it again. The back-and-forth has sparked debate over transparency and the role of AI in game development.",
+      "whyItMatters": "The uncertainty over AI usage highlights the need for clear disclosure practices, influencing how developers and publishers communicate AI involvement in software projects.",
+      "category": "AI",
+      "publishedAt": "2026-12-08T00:09:27Z"
+    },
+    {
+      "id": "art-1796799298375-4",
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers - BBC",
+      "source": "BBC News",
+      "url": "https://www.bbc.com/news/articles/cwp837n1v3yvo",
+      "summary": "The BBC feature explores how a 'seesaw marriage'—where partners alternate between focusing on their careers and supporting each other—has helped a couple earn $290,000 together. It highlights the strategic partnership and flexibility that can boost career growth and financial success.",
+      "whyItMatters": "For software developers, adopting a seesaw approach can enable one partner to pursue demanding projects or promotions while the other maintains stability, reducing burnout and fostering long-term career resilience.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-08T00:00:20Z"
+    },
+    {
+      "id": "art-1796799298818-6",
+      "title": "iOS 27.3 has four exciting new features for iPhone Duo - 9to5Mac",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
+      "summary": "Apple’s iOS 27.3 introduces four new features for iPhone users, including a redesigned Health app and an upgraded Siri AI that offers more natural interactions. The update also brings additional enhancements that improve overall device usability and performance.",
+      "whyItMatters": "Developers will need to adapt their apps to leverage the updated Health APIs and integrate with the new Siri AI capabilities, potentially opening up richer user experiences and new monetization opportunities.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-07T22:36:00Z"
+    },
+    {
+      "id": "art-1796799299306-7",
+      "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero - Eurogamer.net",
+      "source": "Eurogamer.net",
+      "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+      "summary": "Overwatch’s Season 6, \"Chasing Shadows,\" will feature a Fallout collaboration, introducing a new robot detective hero. The partnership brings Bethesda’s iconic universe into Overwatch’s roster of unexpected cross‑franchise content.",
+      "whyItMatters": "It highlights the growing trend of IP cross‑pollination in game development, encouraging developers to explore licensing and collaborative content strategies to boost player engagement and revenue streams.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-07T20:18:10Z"
+    },
+    {
+      "id": "art-1796799299751-8",
+      "title": "Intel Stock (NASDAQ:INTC) Slides as it Beats Nvidia to the Naming Punch - TipRanks",
+      "source": "Tipranks.com",
+      "url": "https://www.tipranks.com/news/intel-stock-nasdaqintc-slides-as-it-beats-nvidia-to-the-naming-punch",
+      "summary": "Intel’s stock slipped after the company unveiled the Intel Arc Pro B65 Super graphics card, a move that surprised investors by overtaking Nvidia in the naming race. The announcement highlighted Intel’s push into high-performance GPU territory, signaling a shift in the competitive landscape for graphics hardware.",
+      "whyItMatters": "The Arc Pro B65’s entry into the market offers developers a new, potentially cost‑effective GPU option for AI and compute workloads, potentially reshaping supply chains and pricing dynamics in the tech industry.",
+      "category": "AI",
+      "publishedAt": "2026-12-07T19:41:10Z"
+    },
+    {
+      "id": "art-1796799300297-9",
+      "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio - Eurogamer.net",
+      "source": "Eurogamer.net",
+      "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
+      "summary": "Halo co‑creator Marcus Lehto has expressed interest in speaking with Activision’s newly formed studio after the company’s acquisition of Methodical Games to develop the next Halo title. The move signals a potential collaboration that could shape the future direction of the iconic franchise.",
+      "whyItMatters": "It highlights how studio acquisitions and high‑profile collaborations can influence the development pipeline and innovation strategies for major game franchises, offering insights for software developers on navigating corporate partnerships.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-07T19:31:30Z"
     }
   ]
 }
