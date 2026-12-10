@@ -1,85 +1,105 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "articles": [
     {
-      "id": "art-1796799296690-0",
-      "title": "Ken Jeong, Former Reddit CEO Donate Thousands to NYC Subway Attack Victim's Family - TMZ",
-      "source": "TMZ",
-      "url": "https://www.tmz.com/2026/12/07/celebrities-donate-to-subway-attack-victim-jacky-gofundme/",
-      "summary": "Ken Jeong, former Reddit CEO, along with other prominent tech figures, pledged substantial donations—some as high as $20,000—to the family of Jacky, a victim of a recent NYC subway attack. The collective contribution underscores the philanthropic reach of the tech community in response to a tragic public safety incident.",
-      "whyItMatters": "It reminds software developers and tech leaders that their influence extends beyond code, emphasizing the importance of community support and heightened security awareness in public infrastructure.",
+      "id": "art-1796898931956-0",
+      "title": "Update to the Warhammer 40,000 rules site - Warhammer Community",
+      "source": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site",
+      "summary": "The Warhammer 40,000 rules site is updating its Munitorum Field Manual, changing how users access and interact with the content. This update reflects a shift in the site’s content management and user interface design.",
+      "whyItMatters": "Developers can learn from the update how to manage dynamic content changes while preserving backward compatibility for user-facing rule databases.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-09T10:32:16Z"
+    },
+    {
+      "id": "art-1796898932545-1",
+      "title": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2 - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
+      "summary": "Minecraft's latest 'Deep Freeze' update for Switch 2 introduces Mouse Mode and expands world data storage, enhancing gameplay and user experience. These additions improve player control and allow larger, more complex worlds, making the game more engaging.",
+      "whyItMatters": "The update demonstrates how platform-specific optimizations and storage scaling can improve user engagement, guiding developers to prioritize performance and data management in console releases.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-09T06:55:00Z"
+    },
+    {
+      "id": "art-1796898932833-2",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them - The Hacker News",
+      "source": "Internet",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "summary": "Microsoft has released a patch for a record 1,329 security vulnerabilities, including two that were actively exploited in Azure API Management and Exchange Server. The update addresses critical flaws that could allow attackers to compromise cloud services and email infrastructure.",
+      "whyItMatters": "Developers must apply these patches promptly to secure their applications and prevent exploitation of widely used Microsoft services.",
       "category": "Security",
-      "publishedAt": "2026-12-08T01:45:47Z"
+      "publishedAt": "2026-12-09T06:22:00Z"
     },
     {
-      "id": "art-1796799297163-1",
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-      "summary": "Lego is now shipping sets that include tiny, fully functional 3D‑printed mechanisms such as a clock, piano, and train engine. The company’s new production line uses on‑site 3D printing to create complex gearboxes that were previously impossible to manufacture with traditional molding.",
-      "whyItMatters": "For software developers, this signals a shift toward integrating digital design, simulation, and on‑demand manufacturing pipelines, opening opportunities for tools that manage end‑to‑end product creation.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-08T00:40:00Z"
+      "id": "art-1796898933601-3",
+      "title": "Wordle today: The answer and hints for December 9, 2026 - Mashable",
+      "source": "Mashable",
+      "url": "https://mashable.com/entertainment/wordle-today-answer-december-9-2026",
+      "summary": "The article provides the answer and hints for Wordle puzzle #1999, released on December 9, 2026. It offers strategies to help players solve the daily word challenge efficiently.",
+      "whyItMatters": "Wordle's popularity drives traffic to web platforms, influencing how developers optimize front‑end performance and user engagement.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-09T06:00:00Z"
     },
     {
-      "id": "art-1796799297803-3",
-      "title": "EA Says New Iron Man Game ‘May’ Have Been Created With AI, Unsays It, Says It Again - Aftermath",
-      "source": "Aftermath.site",
-      "url": "https://aftermath.site/ea-iron-man-ai-disclosure-steam/",
-      "summary": "Electronic Arts announced that its upcoming Iron Man game, titled 'May', may have been developed using AI, but later retracted the claim before reaffirming it again. The back-and-forth has sparked debate over transparency and the role of AI in game development.",
-      "whyItMatters": "The uncertainty over AI usage highlights the need for clear disclosure practices, influencing how developers and publishers communicate AI involvement in software projects.",
-      "category": "AI",
-      "publishedAt": "2026-12-08T00:09:27Z"
-    },
-    {
-      "id": "art-1796799298375-4",
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers - BBC",
-      "source": "BBC News",
-      "url": "https://www.bbc.com/news/articles/cwp837n1v3yvo",
-      "summary": "The BBC feature explores how a 'seesaw marriage'—where partners alternate between focusing on their careers and supporting each other—has helped a couple earn $290,000 together. It highlights the strategic partnership and flexibility that can boost career growth and financial success.",
-      "whyItMatters": "For software developers, adopting a seesaw approach can enable one partner to pursue demanding projects or promotions while the other maintains stability, reducing burnout and fostering long-term career resilience.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-08T00:00:20Z"
-    },
-    {
-      "id": "art-1796799298818-6",
-      "title": "iOS 27.3 has four exciting new features for iPhone Duo - 9to5Mac",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
-      "summary": "Apple’s iOS 27.3 introduces four new features for iPhone users, including a redesigned Health app and an upgraded Siri AI that offers more natural interactions. The update also brings additional enhancements that improve overall device usability and performance.",
-      "whyItMatters": "Developers will need to adapt their apps to leverage the updated Health APIs and integrate with the new Siri AI capabilities, potentially opening up richer user experiences and new monetization opportunities.",
+      "id": "art-1796898934172-4",
+      "title": "Pokémon Pokopia Updated To Version 3.0.0, Here Are The Full Patch Notes - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes",
+      "summary": "Pokémon Pokopia has released version 3.0.0, a free update that introduces new graphics quality settings, additional DLC, and various gameplay improvements. The patch notes detail expanded features, bug fixes, and performance optimizations for the mobile title.",
+      "whyItMatters": "The update demonstrates how mobile game developers can maintain player engagement through free content releases, enhanced graphics options, and streamlined patch management, setting a benchmark for post-launch support.",
       "category": "Mobile",
-      "publishedAt": "2026-12-07T22:36:00Z"
+      "publishedAt": "2026-12-09T02:14:35Z"
     },
     {
-      "id": "art-1796799299306-7",
-      "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero - Eurogamer.net",
-      "source": "Eurogamer.net",
-      "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-      "summary": "Overwatch’s Season 6, \"Chasing Shadows,\" will feature a Fallout collaboration, introducing a new robot detective hero. The partnership brings Bethesda’s iconic universe into Overwatch’s roster of unexpected cross‑franchise content.",
-      "whyItMatters": "It highlights the growing trend of IP cross‑pollination in game development, encouraging developers to explore licensing and collaborative content strategies to boost player engagement and revenue streams.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-07T20:18:10Z"
-    },
-    {
-      "id": "art-1796799299751-8",
-      "title": "Intel Stock (NASDAQ:INTC) Slides as it Beats Nvidia to the Naming Punch - TipRanks",
-      "source": "Tipranks.com",
-      "url": "https://www.tipranks.com/news/intel-stock-nasdaqintc-slides-as-it-beats-nvidia-to-the-naming-punch",
-      "summary": "Intel’s stock slipped after the company unveiled the Intel Arc Pro B65 Super graphics card, a move that surprised investors by overtaking Nvidia in the naming race. The announcement highlighted Intel’s push into high-performance GPU territory, signaling a shift in the competitive landscape for graphics hardware.",
-      "whyItMatters": "The Arc Pro B65’s entry into the market offers developers a new, potentially cost‑effective GPU option for AI and compute workloads, potentially reshaping supply chains and pricing dynamics in the tech industry.",
+      "id": "art-1796898934768-5",
+      "title": "Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs - TechPowerUp",
+      "source": "Techpowerup.com",
+      "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs",
+      "summary": "Intel’s upcoming 28‑core Core Ultra 9 4950K has begun appearing in Geekbench benchmarks, with early runs showing mixed performance across its cores. The results suggest the chip may deliver strong single‑threaded speed but variable multi‑threaded efficiency, especially for AI workloads.",
+      "whyItMatters": "Developers and enterprises must evaluate the 4950K’s inconsistent performance when optimizing AI and high‑performance computing workloads, as it could affect cost‑efficiency and scaling decisions.",
       "category": "AI",
-      "publishedAt": "2026-12-07T19:41:10Z"
+      "publishedAt": "2026-12-09T01:49:53Z"
     },
     {
-      "id": "art-1796799300297-9",
-      "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio - Eurogamer.net",
-      "source": "Eurogamer.net",
-      "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
-      "summary": "Halo co‑creator Marcus Lehto has expressed interest in speaking with Activision’s newly formed studio after the company’s acquisition of Methodical Games to develop the next Halo title. The move signals a potential collaboration that could shape the future direction of the iconic franchise.",
-      "whyItMatters": "It highlights how studio acquisitions and high‑profile collaborations can influence the development pipeline and innovation strategies for major game franchises, offering insights for software developers on navigating corporate partnerships.",
+      "id": "art-1796898935360-6",
+      "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more [U] - 9to5Mac",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
+      "summary": "Apple’s System Status page reports an ongoing outage that is impacting several services, including Apple TV, Apple Music, and the App Store, though the company notes that not all users are affected. The outage has been confirmed by Apple and is being monitored for resolution.",
+      "whyItMatters": "The downtime of the App Store hampers developers’ ability to release updates, manage subscriptions, and generate revenue, highlighting the critical need for robust monitoring and incident response in mobile ecosystems.",
       "category": "DevOps",
-      "publishedAt": "2026-12-07T19:31:30Z"
+      "publishedAt": "2026-12-09T01:11:00Z"
+    },
+    {
+      "id": "art-1796898935880-7",
+      "title": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes",
+      "summary": "Nintendo released the 1.5.0 patch for The Legend of Zelda: Tears of the Kingdom, adding new features and bug fixes. The update is modest but improves gameplay stability and player experience.",
+      "whyItMatters": "It demonstrates how continuous integration and deployment practices can be applied to large-scale game releases, offering a case study for DevOps teams in the gaming industry.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-09T00:55:00Z"
+    },
+    {
+      "id": "art-1796898936462-8",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet - Ars Technica",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "summary": "Microsoft is allowing IT administrators to control when Outlook classic users are migrated to the new interface, effectively postponing the forced migration to 2027. This gives organizations the flexibility to plan and execute the transition at a time that minimizes disruption to users and workflows.",
+      "whyItMatters": "It lets developers and IT teams schedule migrations around their release cycles, reducing the risk of unexpected downtime or compatibility issues.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-08T23:09:00Z"
+    },
+    {
+      "id": "art-1796898937058-9",
+      "title": "NemesIIS — the first real and impactful AI assisted security vulnerability - DoublePulsar",
+      "source": "Doublepulsar.com",
+      "url": "https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380",
+      "summary": "NemesIIS is an AI-assisted vulnerability that exploits the DoublePulsar backdoor to achieve remote code execution on every IIS webserver. This demonstrates how AI can accelerate the discovery and exploitation of critical security flaws, posing a widespread threat to web infrastructure.",
+      "whyItMatters": "Software developers must now consider AI-driven attack vectors when hardening web servers, as traditional patching may not keep pace with automated vulnerability discovery.",
+      "category": "Security",
+      "publishedAt": "2026-12-08T21:57:59Z"
     }
   ]
 }
