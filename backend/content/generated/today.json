@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "articles": [
     {
-      "id": "art-1796898931956-0",
-      "title": "Update to the Warhammer 40,000 rules site - Warhammer Community",
-      "source": "Warhammer-community.com",
-      "url": "https://www.warhammer-community.com/articles/hinyh1uu/update-to-the-warhammer-40000-rules-site",
-      "summary": "The Warhammer 40,000 rules site is updating its Munitorum Field Manual, changing how users access and interact with the content. This update reflects a shift in the site’s content management and user interface design.",
-      "whyItMatters": "Developers can learn from the update how to manage dynamic content changes while preserving backward compatibility for user-facing rule databases.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-09T10:32:16Z"
-    },
-    {
-      "id": "art-1796898932545-1",
-      "title": "Minecraft's 'Deep Freeze' Content Drop Adds Two Welcome Updates On Switch 2 - Nintendo Life",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/minecrafts-deep-freeze-content-drop-adds-two-welcome-updates-on-switch-2",
-      "summary": "Minecraft's latest 'Deep Freeze' update for Switch 2 introduces Mouse Mode and expands world data storage, enhancing gameplay and user experience. These additions improve player control and allow larger, more complex worlds, making the game more engaging.",
-      "whyItMatters": "The update demonstrates how platform-specific optimizations and storage scaling can improve user engagement, guiding developers to prioritize performance and data management in console releases.",
+      "id": "art-1796989153026-0",
+      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+      "summary": "Nvidia has released Reflex 2, a new feature that reduces input latency on all GeForce RTX GPUs. The feature is initially available only in The Finals at launch.",
+      "whyItMatters": "It gives game developers a new tool to improve player experience by lowering latency, potentially influencing competitive gaming and eSports.",
       "category": "DevOps",
-      "publishedAt": "2026-12-09T06:55:00Z"
+      "publishedAt": "2026-12-10T10:00:39Z"
     },
     {
-      "id": "art-1796898932833-2",
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them - The Hacker News",
-      "source": "Internet",
-      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "summary": "Microsoft has released a patch for a record 1,329 security vulnerabilities, including two that were actively exploited in Azure API Management and Exchange Server. The update addresses critical flaws that could allow attackers to compromise cloud services and email infrastructure.",
-      "whyItMatters": "Developers must apply these patches promptly to secure their applications and prevent exploitation of widely used Microsoft services.",
+      "id": "art-1796989153727-1",
+      "title": "Windows 11 update saves RAM and brightens your screen to recognize you - PCWorld",
+      "source": "PCWorld",
+      "url": "https://www.pcworld.com/article/3310006/windows-11-major-december-update-brings-new-features-and-saves-valuable-ram-html.html",
+      "summary": "Microsoft’s latest Windows 11 update introduces several enhancements, including a more efficient Windows Search, a streamlined Run dialog, and a brighter, face‑recognition‑enabled Windows Hello. These changes aim to improve performance, reduce memory usage, and provide a smoother, more secure user experience.",
+      "whyItMatters": "Developers can leverage the updated Windows Hello APIs to build more secure authentication flows, while the reduced memory footprint allows applications to run more efficiently on lower‑end hardware.",
       "category": "Security",
-      "publishedAt": "2026-12-09T06:22:00Z"
+      "publishedAt": "2026-12-10T09:30:27Z"
     },
     {
-      "id": "art-1796898933601-3",
-      "title": "Wordle today: The answer and hints for December 9, 2026 - Mashable",
+      "id": "art-1796989154337-2",
+      "title": "Wordle today: The answer and hints for December 10, 2026 - Mashable",
       "source": "Mashable",
-      "url": "https://mashable.com/entertainment/wordle-today-answer-december-9-2026",
-      "summary": "The article provides the answer and hints for Wordle puzzle #1999, released on December 9, 2026. It offers strategies to help players solve the daily word challenge efficiently.",
-      "whyItMatters": "Wordle's popularity drives traffic to web platforms, influencing how developers optimize front‑end performance and user engagement.",
+      "url": "https://mashable.com/entertainment/wordle-today-answer-december-10-2026",
+      "summary": "The article provides the answer and hints for Wordle #2000, offering tips to help players solve the puzzle. It highlights the ongoing popularity of the game as it reaches its 2000th iteration.",
+      "whyItMatters": "For developers, Wordle's continued engagement demonstrates the power of simple, interactive web experiences to sustain user interest over time.",
       "category": "Web Dev",
-      "publishedAt": "2026-12-09T06:00:00Z"
+      "publishedAt": "2026-12-10T09:27:18Z"
     },
     {
-      "id": "art-1796898934172-4",
-      "title": "Pokémon Pokopia Updated To Version 3.0.0, Here Are The Full Patch Notes - Nintendo Life",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes",
-      "summary": "Pokémon Pokopia has released version 3.0.0, a free update that introduces new graphics quality settings, additional DLC, and various gameplay improvements. The patch notes detail expanded features, bug fixes, and performance optimizations for the mobile title.",
-      "whyItMatters": "The update demonstrates how mobile game developers can maintain player engagement through free content releases, enhanced graphics options, and streamlined patch management, setting a benchmark for post-launch support.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-09T02:14:35Z"
-    },
-    {
-      "id": "art-1796898934768-5",
-      "title": "Intel Core Ultra 9 4950K Shows Mixed Performance in Early Geekbench Runs - TechPowerUp",
-      "source": "Techpowerup.com",
-      "url": "https://www.techpowerup.com/355611/intel-core-ultra-9-4950k-shows-mixed-performance-in-early-geekbench-runs",
-      "summary": "Intel’s upcoming 28‑core Core Ultra 9 4950K has begun appearing in Geekbench benchmarks, with early runs showing mixed performance across its cores. The results suggest the chip may deliver strong single‑threaded speed but variable multi‑threaded efficiency, especially for AI workloads.",
-      "whyItMatters": "Developers and enterprises must evaluate the 4950K’s inconsistent performance when optimizing AI and high‑performance computing workloads, as it could affect cost‑efficiency and scaling decisions.",
-      "category": "AI",
-      "publishedAt": "2026-12-09T01:49:53Z"
-    },
-    {
-      "id": "art-1796898935360-6",
-      "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more [U] - 9to5Mac",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
-      "summary": "Apple’s System Status page reports an ongoing outage that is impacting several services, including Apple TV, Apple Music, and the App Store, though the company notes that not all users are affected. The outage has been confirmed by Apple and is being monitored for resolution.",
-      "whyItMatters": "The downtime of the App Store hampers developers’ ability to release updates, manage subscriptions, and generate revenue, highlighting the critical need for robust monitoring and incident response in mobile ecosystems.",
+      "id": "art-1796989154682-3",
+      "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026 - Gematsu",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026",
+      "summary": "Disney has registered several game trailers based on its owned intellectual property in the Entertainment ID Registry ahead of The Game Awards 2026, signaling a coordinated push into the gaming market. The move highlights Disney’s intent to streamline media asset tracking and licensing for upcoming releases.",
+      "whyItMatters": "Software developers and studios must monitor EIDR registrations to ensure proper IP clearance and avoid licensing conflicts when integrating Disney IP into their games.",
       "category": "DevOps",
-      "publishedAt": "2026-12-09T01:11:00Z"
+      "publishedAt": "2026-12-10T05:02:23Z"
     },
     {
-      "id": "art-1796898935880-7",
-      "title": "Zelda: Tears Of The Kingdom Update Now Live (Version 1.5.0), Here Are The Patch Notes - Nintendo Life",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes",
-      "summary": "Nintendo released the 1.5.0 patch for The Legend of Zelda: Tears of the Kingdom, adding new features and bug fixes. The update is modest but improves gameplay stability and player experience.",
-      "whyItMatters": "It demonstrates how continuous integration and deployment practices can be applied to large-scale game releases, offering a case study for DevOps teams in the gaming industry.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-09T00:55:00Z"
-    },
-    {
-      "id": "art-1796898936462-8",
-      "title": "Outlook classic users will dodge a 2027 forced migration bullet - Ars Technica",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-      "summary": "Microsoft is allowing IT administrators to control when Outlook classic users are migrated to the new interface, effectively postponing the forced migration to 2027. This gives organizations the flexibility to plan and execute the transition at a time that minimizes disruption to users and workflows.",
-      "whyItMatters": "It lets developers and IT teams schedule migrations around their release cycles, reducing the risk of unexpected downtime or compatibility issues.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-08T23:09:00Z"
-    },
-    {
-      "id": "art-1796898937058-9",
-      "title": "NemesIIS — the first real and impactful AI assisted security vulnerability - DoublePulsar",
-      "source": "Doublepulsar.com",
-      "url": "https://doublepulsar.com/nemesiis-the-first-real-and-impactful-ai-assisted-security-vulnerability-d9ba7ec8c380",
-      "summary": "NemesIIS is an AI-assisted vulnerability that exploits the DoublePulsar backdoor to achieve remote code execution on every IIS webserver. This demonstrates how AI can accelerate the discovery and exploitation of critical security flaws, posing a widespread threat to web infrastructure.",
-      "whyItMatters": "Software developers must now consider AI-driven attack vectors when hardening web servers, as traditional patching may not keep pace with automated vulnerability discovery.",
+      "id": "art-1796989155234-4",
+      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+      "summary": "Baseus has released a solar-powered dash cam that now features three wide-angle cameras, allowing it to record incidents both inside and outside a vehicle for up to two weeks. The device uses solar panels to recharge its battery, enabling continuous monitoring without external power.",
+      "whyItMatters": "For developers, the extended recording window and solar power integration highlight the need for efficient edge storage, battery management, and privacy‑compliant data handling in IoT devices.",
       "category": "Security",
-      "publishedAt": "2026-12-08T21:57:59Z"
+      "publishedAt": "2026-12-10T05:00:00Z"
+    },
+    {
+      "id": "art-1796989155621-5",
+      "title": "Nintendo Switch 2 and Switch update 23.6.0 out now, patch notes - Nintendo Everything",
+      "source": "Nintendoeverything.com",
+      "url": "https://nintendoeverything.com/nintendo-switch-2-and-switch-update-23-6-0-out-now-patch-notes/",
+      "summary": "Nintendo released firmware update 23.6.0 for both Switch 1 and Switch 2, bringing bug fixes, performance improvements, and new features. The patch notes detail changes to system stability, user interface tweaks, and compatibility updates for developers.",
+      "whyItMatters": "The update ensures developers can test and optimize their games against the latest system behavior, reducing potential release delays.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-10T04:32:34Z"
+    },
+    {
+      "id": "art-1796989156216-6",
+      "title": "VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsung SF2P - SemiAnalysis",
+      "source": "Semianalysis.com",
+      "url": "https://newsletter.semianalysis.com/p/vlsi2026",
+      "summary": "Intel's 18A-P process promises over 18% lower power consumption compared to its 18A counterpart, while TSMC's A16 introduces direct backside contacts, CFETs, high‑NA stitching, and a 1000‑layer NAND stack. These advancements signal a push toward more efficient, high‑density memory and processor technologies.",
+      "whyItMatters": "Lower power and higher density chips enable faster, more energy‑efficient cloud services and reduce operational costs for data centers.",
+      "category": "Cloud",
+      "publishedAt": "2026-12-10T02:40:53Z"
+    },
+    {
+      "id": "art-1796989156807-7",
+      "title": "Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated - TechPowerUp",
+      "source": "Techpowerup.com",
+      "url": "https://www.techpowerup.com/355650/rockstar-updates-suggest-gta-6-steam-launch-could-be-sooner-than-anticipated",
+      "summary": "Rockstar Games has hinted that Grand Theft Auto VI may launch on Steam sooner than expected, despite not announcing an official release date. The company has also been actively removing community attempts to reverse-engineer or repack the game for unofficial PC deployment.",
+      "whyItMatters": "This signals a shift in Rockstar’s approach to PC distribution, potentially influencing how developers handle platform exclusivity and anti-piracy measures.",
+      "category": "Security",
+      "publishedAt": "2026-12-10T00:49:12Z"
+    },
+    {
+      "id": "art-1796989157152-8",
+      "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/09/gemini-lab-best-buy/",
+      "summary": "Best Buy is opening dedicated in‑store ‘Gemini Lab’ spaces to showcase hardware powered by Google Gemini, featuring devices such as Pixel phones, Samsung gear, and Googlebook. The move aims to give shoppers hands‑on experience with AI‑enhanced products and highlight Gemini’s growing ecosystem.",
+      "whyItMatters": "By integrating Gemini into mainstream retail hardware, developers gain a broader platform for deploying AI features, accelerating adoption and innovation across consumer devices.",
+      "category": "AI",
+      "publishedAt": "2026-12-10T00:35:00Z"
+    },
+    {
+      "id": "art-1796989157546-9",
+      "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
+      "summary": "Google has launched a pilot that allows AI Ultra subscribers to access Gemini 4 models directly within eligible third‑party coding tools and agents. This integration gives developers a more powerful AI assistant embedded in their preferred development environments.",
+      "whyItMatters": "It enables developers to leverage advanced AI capabilities without leaving their coding workflow, potentially accelerating productivity and innovation.",
+      "category": "AI",
+      "publishedAt": "2026-12-09T22:56:00Z"
     }
   ]
 }
