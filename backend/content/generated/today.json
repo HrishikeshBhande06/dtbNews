@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "articles": [
     {
-      "id": "art-1796989153026-0",
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "summary": "Nvidia has released Reflex 2, a new feature that reduces input latency on all GeForce RTX GPUs. The feature is initially available only in The Finals at launch.",
-      "whyItMatters": "It gives game developers a new tool to improve player experience by lowering latency, potentially influencing competitive gaming and eSports.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-10T10:00:39Z"
+      "id": "art-1797076477735-0",
+      "title": "Here's Every Announcement From The Game Awards 2026, From BioShock Memento Mori To New Armored Core And More - Game Informer",
+      "source": "Gameinformer.com",
+      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock",
+      "summary": "The Game Awards 2026 showcased a slew of new titles, including BioShock Memento Mori and a fresh Armored Core release, alongside numerous other announcements. These highlights signal a vibrant year ahead for the gaming industry, with fresh IPs and updates poised to excite fans and developers alike.",
+      "whyItMatters": "The announcements reveal upcoming game releases that will drive demand for new development tools, engines, and distribution platforms, influencing software developers to adapt their workflows and technology stacks.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-11T06:35:00Z"
     },
     {
-      "id": "art-1796989153727-1",
-      "title": "Windows 11 update saves RAM and brightens your screen to recognize you - PCWorld",
-      "source": "PCWorld",
-      "url": "https://www.pcworld.com/article/3310006/windows-11-major-december-update-brings-new-features-and-saves-valuable-ram-html.html",
-      "summary": "Microsoft’s latest Windows 11 update introduces several enhancements, including a more efficient Windows Search, a streamlined Run dialog, and a brighter, face‑recognition‑enabled Windows Hello. These changes aim to improve performance, reduce memory usage, and provide a smoother, more secure user experience.",
-      "whyItMatters": "Developers can leverage the updated Windows Hello APIs to build more secure authentication flows, while the reduced memory footprint allows applications to run more efficiently on lower‑end hardware.",
+      "id": "art-1797076478353-1",
+      "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ - Variety",
+      "source": "Variety",
+      "url": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
+      "summary": "Microsoft has publicly responded to a boycott call from the developer of indie game ‘Big Walk’ following the developer’s ‘Free Palestine’ remarks during the Game Awards acceptance speech. The company emphasized that it takes human rights seriously and reiterated its commitment to inclusive and respectful community standards.",
+      "whyItMatters": "The incident highlights how corporate platforms must navigate political activism and developer relations, influencing trust and engagement within the broader software ecosystem.",
       "category": "Security",
-      "publishedAt": "2026-12-10T09:30:27Z"
+      "publishedAt": "2026-12-11T05:53:00Z"
     },
     {
-      "id": "art-1796989154337-2",
-      "title": "Wordle today: The answer and hints for December 10, 2026 - Mashable",
-      "source": "Mashable",
-      "url": "https://mashable.com/entertainment/wordle-today-answer-december-10-2026",
-      "summary": "The article provides the answer and hints for Wordle #2000, offering tips to help players solve the puzzle. It highlights the ongoing popularity of the game as it reaches its 2000th iteration.",
-      "whyItMatters": "For developers, Wordle's continued engagement demonstrates the power of simple, interactive web experiences to sustain user interest over time.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-10T09:27:18Z"
-    },
-    {
-      "id": "art-1796989154682-3",
-      "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026 - Gematsu",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026",
-      "summary": "Disney has registered several game trailers based on its owned intellectual property in the Entertainment ID Registry ahead of The Game Awards 2026, signaling a coordinated push into the gaming market. The move highlights Disney’s intent to streamline media asset tracking and licensing for upcoming releases.",
-      "whyItMatters": "Software developers and studios must monitor EIDR registrations to ensure proper IP clearance and avoid licensing conflicts when integrating Disney IP into their games.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-10T05:02:23Z"
-    },
-    {
-      "id": "art-1796989155234-4",
-      "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-      "summary": "Baseus has released a solar-powered dash cam that now features three wide-angle cameras, allowing it to record incidents both inside and outside a vehicle for up to two weeks. The device uses solar panels to recharge its battery, enabling continuous monitoring without external power.",
-      "whyItMatters": "For developers, the extended recording window and solar power integration highlight the need for efficient edge storage, battery management, and privacy‑compliant data handling in IoT devices.",
+      "id": "art-1797076478708-2",
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability - The Hacker News",
+      "source": "Internet",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "summary": "Microsoft has released an emergency patch for the actively exploited IIS vulnerability CVE-2026-105519. The flaw could enable remote code execution in specific configurations, posing a significant risk to affected servers.",
+      "whyItMatters": "Developers must update IIS promptly to prevent potential remote code execution attacks that could compromise their web infrastructure.",
       "category": "Security",
-      "publishedAt": "2026-12-10T05:00:00Z"
+      "publishedAt": "2026-12-11T05:03:00Z"
     },
     {
-      "id": "art-1796989155621-5",
-      "title": "Nintendo Switch 2 and Switch update 23.6.0 out now, patch notes - Nintendo Everything",
-      "source": "Nintendoeverything.com",
-      "url": "https://nintendoeverything.com/nintendo-switch-2-and-switch-update-23-6-0-out-now-patch-notes/",
-      "summary": "Nintendo released firmware update 23.6.0 for both Switch 1 and Switch 2, bringing bug fixes, performance improvements, and new features. The patch notes detail changes to system stability, user interface tweaks, and compatibility updates for developers.",
-      "whyItMatters": "The update ensures developers can test and optimize their games against the latest system behavior, reducing potential release delays.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-10T04:32:34Z"
-    },
-    {
-      "id": "art-1796989156216-6",
-      "title": "VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsung SF2P - SemiAnalysis",
-      "source": "Semianalysis.com",
-      "url": "https://newsletter.semianalysis.com/p/vlsi2026",
-      "summary": "Intel's 18A-P process promises over 18% lower power consumption compared to its 18A counterpart, while TSMC's A16 introduces direct backside contacts, CFETs, high‑NA stitching, and a 1000‑layer NAND stack. These advancements signal a push toward more efficient, high‑density memory and processor technologies.",
-      "whyItMatters": "Lower power and higher density chips enable faster, more energy‑efficient cloud services and reduce operational costs for data centers.",
+      "id": "art-1797076479243-3",
+      "title": "Resident Evil Fragments Announced, a New Animated Anthology Featuring Every Mainline Game From Zero to Village - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/capcom-announces-resident-evil-fragments-a-new-animated-anthology-series",
+      "summary": "Capcom has announced Resident Evil Fragments, an animated anthology that will retell every mainline game from the series’ inception to Village. The teaser, released after the Requiem DLC trailer at The Game Awards, promises a new way to experience the franchise’s story across multiple formats.",
+      "whyItMatters": "The project highlights the growing trend of cross‑media storytelling, encouraging developers to integrate narrative assets into streaming platforms and leverage cloud‑based distribution pipelines.",
       "category": "Cloud",
-      "publishedAt": "2026-12-10T02:40:53Z"
+      "publishedAt": "2026-12-11T04:45:00Z"
     },
     {
-      "id": "art-1796989156807-7",
-      "title": "Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated - TechPowerUp",
-      "source": "Techpowerup.com",
-      "url": "https://www.techpowerup.com/355650/rockstar-updates-suggest-gta-6-steam-launch-could-be-sooner-than-anticipated",
-      "summary": "Rockstar Games has hinted that Grand Theft Auto VI may launch on Steam sooner than expected, despite not announcing an official release date. The company has also been actively removing community attempts to reverse-engineer or repack the game for unofficial PC deployment.",
-      "whyItMatters": "This signals a shift in Rockstar’s approach to PC distribution, potentially influencing how developers handle platform exclusivity and anti-piracy measures.",
-      "category": "Security",
-      "publishedAt": "2026-12-10T00:49:12Z"
+      "id": "art-1797076479733-4",
+      "title": "Forza Horizon 6: Racers Paradise Coming January 21 - Forza.net",
+      "source": "Forza.net",
+      "url": "https://forza.net/news/forza-horizon-6-racers-paradise",
+      "summary": "Forza Horizon 6 will launch on January 21, featuring the tropical island of Okinawa as a new racing environment. The game promises vibrant visuals and high-speed gameplay, celebrating light and speed in a fresh setting.",
+      "whyItMatters": "The release showcases advanced game engine optimizations and continuous integration pipelines that can inform developers on efficient asset streaming and real-time rendering techniques.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-11T04:18:56Z"
     },
     {
-      "id": "art-1796989157152-8",
-      "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/09/gemini-lab-best-buy/",
-      "summary": "Best Buy is opening dedicated in‑store ‘Gemini Lab’ spaces to showcase hardware powered by Google Gemini, featuring devices such as Pixel phones, Samsung gear, and Googlebook. The move aims to give shoppers hands‑on experience with AI‑enhanced products and highlight Gemini’s growing ecosystem.",
-      "whyItMatters": "By integrating Gemini into mainstream retail hardware, developers gain a broader platform for deploying AI features, accelerating adoption and innovation across consumer devices.",
-      "category": "AI",
-      "publishedAt": "2026-12-10T00:35:00Z"
+      "id": "art-1797076480501-5",
+      "title": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman - Variety",
+      "source": "Variety",
+      "url": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226/",
+      "summary": "DC’s upcoming Injustice 3 game, slated for release on April 27, 2027, expands its roster with new fighters such as Static Shock, Constantine, Beast Boy, Plastic Man, and Batwoman. The announcement highlights a broader appeal to fans of the DC universe and signals a significant expansion of the franchise’s character lineup.",
+      "whyItMatters": "The addition of diverse DC characters may influence game engine optimization and cross‑platform development strategies for software developers targeting large, fan‑driven IPs.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-11T04:10:00Z"
     },
     {
-      "id": "art-1796989157546-9",
-      "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
-      "summary": "Google has launched a pilot that allows AI Ultra subscribers to access Gemini 4 models directly within eligible third‑party coding tools and agents. This integration gives developers a more powerful AI assistant embedded in their preferred development environments.",
-      "whyItMatters": "It enables developers to leverage advanced AI capabilities without leaving their coding workflow, potentially accelerating productivity and innovation.",
-      "category": "AI",
-      "publishedAt": "2026-12-09T22:56:00Z"
+      "id": "art-1797076481343-6",
+      "title": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview - StarWars.com",
+      "source": "Star Wars",
+      "url": "https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer",
+      "summary": "Saber Interactive and Lucasfilm Games unveil the remake of the classic RPG Star Wars: Knights of the Old Republic at the 2026 Game Awards, featuring updated graphics and gameplay. The first trailer showcases a modernized version of the beloved story, aiming to attract both nostalgic fans and new players.",
+      "whyItMatters": "The release highlights the growing trend of reviving legacy titles with modern development pipelines, encouraging developers to adopt modular, reusable codebases and continuous integration practices.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-11T04:05:05Z"
+    },
+    {
+      "id": "art-1797076481839-7",
+      "title": "Ace Attorney: Next Chapter announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
+      "summary": "Capcom announced Ace Attorney: Next Chapter will launch on PlayStation 5, Xbox Series, Switch 2, and PC via Steam, though no release date has been set. The multi‑platform release expands the franchise’s reach across current‑generation consoles and PC gamers.",
+      "whyItMatters": "This demonstrates the growing importance of cross‑platform development pipelines and the need for robust DevOps practices to support simultaneous releases on diverse hardware ecosystems.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-11T04:04:51Z"
+    },
+    {
+      "id": "art-1797076482268-8",
+      "title": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
+      "source": "Gematsu",
+      "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
+      "summary": "Electronic Arts and Hazelight announced the sequel to It Takes Two, titled It Takes Another Two, which will launch in 2028 on PlayStation 5, Xbox Series, Switch 2, and PC via Steam. The release expands the game’s multi-platform presence and continues the partnership between EA and Hazelight.",
+      "whyItMatters": "The multi-platform launch demonstrates the growing importance of cross-platform development pipelines and distribution strategies for game studios.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-11T02:39:53Z"
+    },
+    {
+      "id": "art-1797076483087-9",
+      "title": "God of War Laufey Trailer Features More Kratos, New Characters, and Colorful Combat - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/god-of-war-laufey-trailer-features-more-kratos-new-characters-and-colorful-combat",
+      "summary": "Sony's Santa Monica Studio showcased a new story trailer for God of War Laufey at The Game Awards 2026, highlighting Kratos, new characters, and vibrant combat. The trailer hints at a fresh narrative direction and expanded gameplay elements for the franchise.",
+      "whyItMatters": "The release signals continued investment in high‑profile IPs, encouraging developers to innovate in storytelling and visual design to meet audience expectations.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-11T02:31:00Z"
     }
   ]
 }
