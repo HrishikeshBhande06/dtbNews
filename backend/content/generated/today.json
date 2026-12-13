@@ -1,105 +1,95 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "articles": [
     {
-      "id": "art-1797076477735-0",
-      "title": "Here's Every Announcement From The Game Awards 2026, From BioShock Memento Mori To New Armored Core And More - Game Informer",
+      "id": "art-1797155014313-0",
+      "title": "[1.0] Chayula Trapper League Start - Mobalytics",
+      "source": "Mobalytics.gg",
+      "url": "https://mobalytics.gg/poe-2/builds/xthefarmerx-arbiter-infiltrator-trapper",
+      "summary": "The article introduces the [1.0] Chayula Trapper League Start build for Path of Exile's Monk class, detailing equipment, skill gems, passive tree, gameplay, and mechanics. It serves as a comprehensive guide for players aiming to optimize their performance in the League.",
+      "whyItMatters": "It demonstrates how detailed game design and optimization can inform software developers about performance tuning, resource allocation, and user experience design in complex systems.",
+      "category": "AI",
+      "publishedAt": "2026-12-12T03:53:10Z"
+    },
+    {
+      "id": "art-1797155014784-1",
+      "title": "Path of Exile 2 Steam player count set to top 578K record after 1.0 release date - Notebookcheck",
+      "source": "Notebookcheck.net",
+      "url": "https://www.notebookcheck.net/Path-of-Exile-2-Steam-player-count-set-to-top-578K-record-after-1-0-release-date.1475268.0.html",
+      "summary": "Path of Exile 2 has surpassed 578,000 concurrent Steam players, setting a new record following its 1.0 release. The free‑to‑play launch and new content options have attracted both existing fans and newcomers to the hack‑and‑slash RPG.",
+      "whyItMatters": "The record‑breaking concurrent player count demonstrates the importance of scalable infrastructure and efficient deployment pipelines for game developers, highlighting the need for robust DevOps practices to handle sudden traffic spikes.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-12T00:16:00Z"
+    },
+    {
+      "id": "art-1797155015248-2",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now - The Verge",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Google has upgraded its SynthID Detector to scan images, video, and audio for C2PA content credentials, which can reveal whether media was created or altered with AI tools. This enhancement expands the tool’s reach beyond text, enabling broader detection of AI-generated or edited media across multiple formats.",
+      "whyItMatters": "By providing a way to verify the authenticity of multimedia content, developers and platforms can better guard against misinformation and protect user trust in digital media.",
+      "category": "AI",
+      "publishedAt": "2026-12-11T23:13:05Z"
+    },
+    {
+      "id": "art-1797155015583-3",
+      "title": "Major Android Auto UI Refresh Arrives (Update: More Details) - Droid Life",
+      "source": "Droid Life",
+      "url": "https://www.droid-life.com/2026/12/11/major-android-auto-ui-refresh-arrives/",
+      "summary": "Android Auto is rolling out a major UI refresh this week, introducing a redesigned interface and new widget support for broader consumption. The update marks a significant shift in the platform’s look and functionality, aiming to improve user experience and streamline app integration.",
+      "whyItMatters": "Software developers must update their Android Auto apps to align with the new UI guidelines and widget capabilities, ensuring compatibility and taking advantage of enhanced user engagement features.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-11T22:58:46Z"
+    },
+    {
+      "id": "art-1797155016034-4",
+      "title": "Discord is ditching Electron for a new Rust-based client - Ars Technica",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "summary": "Discord is replacing its Electron-based desktop client with a new Rust-based client called Phoenix, aiming to improve performance and reduce memory usage. The move promises faster load times and a smaller memory footprint for users.",
+      "whyItMatters": "By shifting to Rust, Discord demonstrates how modern systems programming can enhance desktop app efficiency, influencing developers to consider performance-focused languages for high-traffic applications.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-11T22:24:07Z"
+    },
+    {
+      "id": "art-1797155016821-5",
+      "title": "The Internet Reacts To The Game Awards 2026 - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
+      "summary": "The Game Awards 2026 was celebrated with widespread enthusiasm and minimal criticism, according to Kotaku's coverage. The event highlighted a strong lineup of new titles and industry announcements that energized the gaming community.",
+      "whyItMatters": "The positive reception signals robust market confidence, encouraging developers to invest in innovative game features and cross-platform releases.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-11T22:00:54Z"
+    },
+    {
+      "id": "art-1797155017346-6",
+      "title": "BioShock Remake Will Include Dual-Wielding, Thank Goodness, And We'll See The Game Again In August - Game Informer",
       "source": "Gameinformer.com",
-      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock",
-      "summary": "The Game Awards 2026 showcased a slew of new titles, including BioShock Memento Mori and a fresh Armored Core release, alongside numerous other announcements. These highlights signal a vibrant year ahead for the gaming industry, with fresh IPs and updates poised to excite fans and developers alike.",
-      "whyItMatters": "The announcements reveal upcoming game releases that will drive demand for new development tools, engines, and distribution platforms, influencing software developers to adapt their workflows and technology stacks.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-11T06:35:00Z"
-    },
-    {
-      "id": "art-1797076478353-1",
-      "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ - Variety",
-      "source": "Variety",
-      "url": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
-      "summary": "Microsoft has publicly responded to a boycott call from the developer of indie game ‘Big Walk’ following the developer’s ‘Free Palestine’ remarks during the Game Awards acceptance speech. The company emphasized that it takes human rights seriously and reiterated its commitment to inclusive and respectful community standards.",
-      "whyItMatters": "The incident highlights how corporate platforms must navigate political activism and developer relations, influencing trust and engagement within the broader software ecosystem.",
-      "category": "Security",
-      "publishedAt": "2026-12-11T05:53:00Z"
-    },
-    {
-      "id": "art-1797076478708-2",
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability - The Hacker News",
-      "source": "Internet",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "summary": "Microsoft has released an emergency patch for the actively exploited IIS vulnerability CVE-2026-105519. The flaw could enable remote code execution in specific configurations, posing a significant risk to affected servers.",
-      "whyItMatters": "Developers must update IIS promptly to prevent potential remote code execution attacks that could compromise their web infrastructure.",
-      "category": "Security",
-      "publishedAt": "2026-12-11T05:03:00Z"
-    },
-    {
-      "id": "art-1797076479243-3",
-      "title": "Resident Evil Fragments Announced, a New Animated Anthology Featuring Every Mainline Game From Zero to Village - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/capcom-announces-resident-evil-fragments-a-new-animated-anthology-series",
-      "summary": "Capcom has announced Resident Evil Fragments, an animated anthology that will retell every mainline game from the series’ inception to Village. The teaser, released after the Requiem DLC trailer at The Game Awards, promises a new way to experience the franchise’s story across multiple formats.",
-      "whyItMatters": "The project highlights the growing trend of cross‑media storytelling, encouraging developers to integrate narrative assets into streaming platforms and leverage cloud‑based distribution pipelines.",
-      "category": "Cloud",
-      "publishedAt": "2026-12-11T04:45:00Z"
-    },
-    {
-      "id": "art-1797076479733-4",
-      "title": "Forza Horizon 6: Racers Paradise Coming January 21 - Forza.net",
-      "source": "Forza.net",
-      "url": "https://forza.net/news/forza-horizon-6-racers-paradise",
-      "summary": "Forza Horizon 6 will launch on January 21, featuring the tropical island of Okinawa as a new racing environment. The game promises vibrant visuals and high-speed gameplay, celebrating light and speed in a fresh setting.",
-      "whyItMatters": "The release showcases advanced game engine optimizations and continuous integration pipelines that can inform developers on efficient asset streaming and real-time rendering techniques.",
+      "url": "https://gameinformer.com/2026/12/11/bioshock-remake-will-include-dual-wielding-thank-goodness-and-well-see-the-game-again-in",
+      "summary": "BioShock Remake will reintroduce dual-wielding, allowing players to use a weapon and a plasmid simultaneously—a feature absent in the original game. The update is slated for release in August, promising a refreshed gameplay experience for fans.",
+      "whyItMatters": "The addition of dual-wielding expands gameplay mechanics, influencing how developers design combat systems and balance in future titles.",
       "category": "DevOps",
-      "publishedAt": "2026-12-11T04:18:56Z"
+      "publishedAt": "2026-12-11T21:22:00Z"
     },
     {
-      "id": "art-1797076480501-5",
-      "title": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman - Variety",
-      "source": "Variety",
-      "url": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226/",
-      "summary": "DC’s upcoming Injustice 3 game, slated for release on April 27, 2027, expands its roster with new fighters such as Static Shock, Constantine, Beast Boy, Plastic Man, and Batwoman. The announcement highlights a broader appeal to fans of the DC universe and signals a significant expansion of the franchise’s character lineup.",
-      "whyItMatters": "The addition of diverse DC characters may influence game engine optimization and cross‑platform development strategies for software developers targeting large, fan‑driven IPs.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-11T04:10:00Z"
+      "id": "art-1797155017875-7",
+      "title": "UW researchers build a tiny helicopter, as light as a paper clip, that can lift 4 times its weight - GeekWire",
+      "source": "GeekWire",
+      "url": "https://www.geekwire.com/2026/uw-researchers-build-a-tiny-helicopter-as-light-as-a-paper-clip-that-can-lift-4-times-its-weight/",
+      "summary": "University of Washington researchers have built a helicopter the size of a paper clip that can lift four times its own weight, using a folded stabilizer borrowed from full‑size helicopters to maintain balance. The prototype demonstrates the feasibility of ultra‑small, high‑lift drones that could eventually carry their own battery and flight electronics.",
+      "whyItMatters": "This breakthrough opens new possibilities for embedded software developers to create lightweight, autonomous drones for applications ranging from micro‑inspection to rapid delivery, pushing the limits of firmware efficiency and real‑time control.",
+      "category": "AI",
+      "publishedAt": "2026-12-11T20:19:11Z"
     },
     {
-      "id": "art-1797076481343-6",
-      "title": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview - StarWars.com",
-      "source": "Star Wars",
-      "url": "https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer",
-      "summary": "Saber Interactive and Lucasfilm Games unveil the remake of the classic RPG Star Wars: Knights of the Old Republic at the 2026 Game Awards, featuring updated graphics and gameplay. The first trailer showcases a modernized version of the beloved story, aiming to attract both nostalgic fans and new players.",
-      "whyItMatters": "The release highlights the growing trend of reviving legacy titles with modern development pipelines, encouraging developers to adopt modular, reusable codebases and continuous integration practices.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-11T04:05:05Z"
-    },
-    {
-      "id": "art-1797076481839-7",
-      "title": "Ace Attorney: Next Chapter announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
-      "summary": "Capcom announced Ace Attorney: Next Chapter will launch on PlayStation 5, Xbox Series, Switch 2, and PC via Steam, though no release date has been set. The multi‑platform release expands the franchise’s reach across current‑generation consoles and PC gamers.",
-      "whyItMatters": "This demonstrates the growing importance of cross‑platform development pipelines and the need for robust DevOps practices to support simultaneous releases on diverse hardware ecosystems.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-11T04:04:51Z"
-    },
-    {
-      "id": "art-1797076482268-8",
-      "title": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
-      "source": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
-      "summary": "Electronic Arts and Hazelight announced the sequel to It Takes Two, titled It Takes Another Two, which will launch in 2028 on PlayStation 5, Xbox Series, Switch 2, and PC via Steam. The release expands the game’s multi-platform presence and continues the partnership between EA and Hazelight.",
-      "whyItMatters": "The multi-platform launch demonstrates the growing importance of cross-platform development pipelines and distribution strategies for game studios.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-11T02:39:53Z"
-    },
-    {
-      "id": "art-1797076483087-9",
-      "title": "God of War Laufey Trailer Features More Kratos, New Characters, and Colorful Combat - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/god-of-war-laufey-trailer-features-more-kratos-new-characters-and-colorful-combat",
-      "summary": "Sony's Santa Monica Studio showcased a new story trailer for God of War Laufey at The Game Awards 2026, highlighting Kratos, new characters, and vibrant combat. The trailer hints at a fresh narrative direction and expanded gameplay elements for the franchise.",
-      "whyItMatters": "The release signals continued investment in high‑profile IPs, encouraging developers to innovate in storytelling and visual design to meet audience expectations.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-11T02:31:00Z"
+      "id": "art-1797155018401-9",
+      "title": "Gen Z is leading the physical media sales boom — here’s how to store vinyl, CDs and DVDs - NBC News",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/select/shopping/best-physical-media-storage-rcna614089",
+      "summary": "Gen Z is driving a surge in physical media sales, prompting demand for space‑saving storage solutions for vinyl, CDs, DVDs, Blu‑ray discs and cassettes that protect collections from damage and warping. The trend highlights a niche market where consumers seek durable, organized storage to preserve their growing media libraries.",
+      "whyItMatters": "Software developers in e‑commerce and inventory management must adapt to cater to this niche, offering specialized cataloging and logistics solutions for physical media retailers.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-11T20:00:16Z"
     }
   ]
 }
