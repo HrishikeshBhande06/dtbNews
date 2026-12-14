@@ -1,95 +1,105 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "articles": [
     {
-      "id": "art-1797155014313-0",
-      "title": "[1.0] Chayula Trapper League Start - Mobalytics",
+      "id": "art-1797242718373-0",
+      "title": "[1.0] SSF Fire Spin2Win Smith of Kitava - Campaign & Endgame Build Guide - Mobalytics",
       "source": "Mobalytics.gg",
-      "url": "https://mobalytics.gg/poe-2/builds/xthefarmerx-arbiter-infiltrator-trapper",
-      "summary": "The article introduces the [1.0] Chayula Trapper League Start build for Path of Exile's Monk class, detailing equipment, skill gems, passive tree, gameplay, and mechanics. It serves as a comprehensive guide for players aiming to optimize their performance in the League.",
-      "whyItMatters": "It demonstrates how detailed game design and optimization can inform software developers about performance tuning, resource allocation, and user experience design in complex systems.",
-      "category": "AI",
-      "publishedAt": "2026-12-12T03:53:10Z"
-    },
-    {
-      "id": "art-1797155014784-1",
-      "title": "Path of Exile 2 Steam player count set to top 578K record after 1.0 release date - Notebookcheck",
-      "source": "Notebookcheck.net",
-      "url": "https://www.notebookcheck.net/Path-of-Exile-2-Steam-player-count-set-to-top-578K-record-after-1-0-release-date.1475268.0.html",
-      "summary": "Path of Exile 2 has surpassed 578,000 concurrent Steam players, setting a new record following its 1.0 release. The free‑to‑play launch and new content options have attracted both existing fans and newcomers to the hack‑and‑slash RPG.",
-      "whyItMatters": "The record‑breaking concurrent player count demonstrates the importance of scalable infrastructure and efficient deployment pipelines for game developers, highlighting the need for robust DevOps practices to handle sudden traffic spikes.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-12T00:16:00Z"
-    },
-    {
-      "id": "art-1797155015248-2",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "summary": "Google has upgraded its SynthID Detector to scan images, video, and audio for C2PA content credentials, which can reveal whether media was created or altered with AI tools. This enhancement expands the tool’s reach beyond text, enabling broader detection of AI-generated or edited media across multiple formats.",
-      "whyItMatters": "By providing a way to verify the authenticity of multimedia content, developers and platforms can better guard against misinformation and protect user trust in digital media.",
-      "category": "AI",
-      "publishedAt": "2026-12-11T23:13:05Z"
-    },
-    {
-      "id": "art-1797155015583-3",
-      "title": "Major Android Auto UI Refresh Arrives (Update: More Details) - Droid Life",
-      "source": "Droid Life",
-      "url": "https://www.droid-life.com/2026/12/11/major-android-auto-ui-refresh-arrives/",
-      "summary": "Android Auto is rolling out a major UI refresh this week, introducing a redesigned interface and new widget support for broader consumption. The update marks a significant shift in the platform’s look and functionality, aiming to improve user experience and streamline app integration.",
-      "whyItMatters": "Software developers must update their Android Auto apps to align with the new UI guidelines and widget capabilities, ensuring compatibility and taking advantage of enhanced user engagement features.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-11T22:58:46Z"
-    },
-    {
-      "id": "art-1797155016034-4",
-      "title": "Discord is ditching Electron for a new Rust-based client - Ars Technica",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "summary": "Discord is replacing its Electron-based desktop client with a new Rust-based client called Phoenix, aiming to improve performance and reduce memory usage. The move promises faster load times and a smaller memory footprint for users.",
-      "whyItMatters": "By shifting to Rust, Discord demonstrates how modern systems programming can enhance desktop app efficiency, influencing developers to consider performance-focused languages for high-traffic applications.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-11T22:24:07Z"
-    },
-    {
-      "id": "art-1797155016821-5",
-      "title": "The Internet Reacts To The Game Awards 2026 - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
-      "summary": "The Game Awards 2026 was celebrated with widespread enthusiasm and minimal criticism, according to Kotaku's coverage. The event highlighted a strong lineup of new titles and industry announcements that energized the gaming community.",
-      "whyItMatters": "The positive reception signals robust market confidence, encouraging developers to invest in innovative game features and cross-platform releases.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-11T22:00:54Z"
-    },
-    {
-      "id": "art-1797155017346-6",
-      "title": "BioShock Remake Will Include Dual-Wielding, Thank Goodness, And We'll See The Game Again In August - Game Informer",
-      "source": "Gameinformer.com",
-      "url": "https://gameinformer.com/2026/12/11/bioshock-remake-will-include-dual-wielding-thank-goodness-and-well-see-the-game-again-in",
-      "summary": "BioShock Remake will reintroduce dual-wielding, allowing players to use a weapon and a plasmid simultaneously—a feature absent in the original game. The update is slated for release in August, promising a refreshed gameplay experience for fans.",
-      "whyItMatters": "The addition of dual-wielding expands gameplay mechanics, influencing how developers design combat systems and balance in future titles.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-11T21:22:00Z"
-    },
-    {
-      "id": "art-1797155017875-7",
-      "title": "UW researchers build a tiny helicopter, as light as a paper clip, that can lift 4 times its weight - GeekWire",
-      "source": "GeekWire",
-      "url": "https://www.geekwire.com/2026/uw-researchers-build-a-tiny-helicopter-as-light-as-a-paper-clip-that-can-lift-4-times-its-weight/",
-      "summary": "University of Washington researchers have built a helicopter the size of a paper clip that can lift four times its own weight, using a folded stabilizer borrowed from full‑size helicopters to maintain balance. The prototype demonstrates the feasibility of ultra‑small, high‑lift drones that could eventually carry their own battery and flight electronics.",
-      "whyItMatters": "This breakthrough opens new possibilities for embedded software developers to create lightweight, autonomous drones for applications ranging from micro‑inspection to rapid delivery, pushing the limits of firmware efficiency and real‑time control.",
-      "category": "AI",
-      "publishedAt": "2026-12-11T20:19:11Z"
-    },
-    {
-      "id": "art-1797155018401-9",
-      "title": "Gen Z is leading the physical media sales boom — here’s how to store vinyl, CDs and DVDs - NBC News",
-      "source": "NBC News",
-      "url": "https://www.nbcnews.com/select/shopping/best-physical-media-storage-rcna614089",
-      "summary": "Gen Z is driving a surge in physical media sales, prompting demand for space‑saving storage solutions for vinyl, CDs, DVDs, Blu‑ray discs and cassettes that protect collections from damage and warping. The trend highlights a niche market where consumers seek durable, organized storage to preserve their growing media libraries.",
-      "whyItMatters": "Software developers in e‑commerce and inventory management must adapt to cater to this niche, offering specialized cataloging and logistics solutions for physical media retailers.",
+      "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava",
+      "summary": "The article presents a comprehensive build guide for the SSF Fire Spin2Win Smith of Kitava in Path of Exile, detailing equipment, skill gems, passive tree, gameplay, and mechanics. It serves as a resource for players seeking to optimize their Warrior build for both campaign and endgame content.",
+      "whyItMatters": "It demonstrates how in-depth, community-driven content can boost user engagement and retention on gaming platforms, offering insights for developers on content strategy and monetization.",
       "category": "Web Dev",
-      "publishedAt": "2026-12-11T20:00:16Z"
+      "publishedAt": "2026-12-13T09:33:12Z"
+    },
+    {
+      "id": "art-1797242719257-1",
+      "title": "[1.0] Master At Arms Maces+Swords Forge of the Molten One - PoE 2 Duelist Build Guide - Mobalytics",
+      "source": "Mobalytics.gg",
+      "url": "https://mobalytics.gg/poe-2/builds/master-at-arms-maces-swords-forge-of-the-molten-one",
+      "summary": "The article presents a comprehensive guide for the PoE 2 Duelist build titled 'Master At Arms Maces+Swords Forge of the Molten One', covering equipment, skill gems, passive tree, gameplay, and mechanics. It aims to help players optimize their build for better performance in the game.",
+      "whyItMatters": "While primarily a gaming guide, it showcases how detailed content can drive user engagement and retention on gaming platforms, influencing content strategy for developers.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-13T05:26:59Z"
+    },
+    {
+      "id": "art-1797242720006-2",
+      "title": "Wordle today: The answer and hints for December 12, 2026 - Mashable",
+      "source": "Mashable",
+      "url": "https://mashable.com/entertainment/wordle-today-answer-december-12-2026",
+      "summary": "Wordle's 2002nd puzzle for December 12, 2026 has been revealed, along with tips and tricks to help players solve it. The article offers guidance on letter placement and strategy to improve success rates.",
+      "whyItMatters": "Wordle's widespread popularity demonstrates the power of simple, engaging web interfaces, encouraging developers to adopt gamified elements to boost user retention.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-13T03:26:31Z"
+    },
+    {
+      "id": "art-1797242720702-3",
+      "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+      "summary": "Activision has confirmed that Spyro: A Realm Beyond will be released as a Game-Key Card for the upcoming Switch 2 console. This move signals a shift toward physical key-based distribution for next‑gen Nintendo hardware.",
+      "whyItMatters": "It forces developers to adapt their licensing and distribution pipelines to support physical key cards, potentially increasing manufacturing costs and altering digital storefront strategies.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-13T01:05:00Z"
+    },
+    {
+      "id": "art-1797242721386-4",
+      "title": "Kingdom Hearts Officially Drops 11 New Releases December 12 - Comic Book Resources",
+      "source": "CBR - Comic Book Resources",
+      "url": "https://www.cbr.com/kingdom-hearts-officially-drops-new-releases-december-12/",
+      "summary": "Kingdom Hearts is launching 11 new titles on December 12, expanding the Disney and Final Fantasy crossover RPG series ahead of the highly anticipated Kingdom Hearts IV. The releases span multiple platforms, adding fresh content for fans and new opportunities for developers.",
+      "whyItMatters": "The simultaneous multi-platform launch demonstrates the growing importance of cross-platform game development, encouraging developers to optimize for diverse devices and monetization strategies.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-12T23:00:11Z"
+    },
+    {
+      "id": "art-1797242721720-5",
+      "title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
+      "summary": "Apple’s new five‑part series has eclipsed Star Trek as the top space‑exploration sci‑fi show on television, according to Polygon.com. The move signals a shift in how major tech companies are investing in narrative content to engage audiences beyond traditional media.",
+      "whyItMatters": "The success of Apple’s series demonstrates the growing importance of integrated media strategies for tech firms, encouraging developers to consider cross‑platform storytelling and content‑centric product ecosystems.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-12T21:28:17Z"
+    },
+    {
+      "id": "art-1797242722549-6",
+      "title": "Firefight Winter Update: Firefight, Theater, and more - Halo Waypoint",
+      "source": "Halowaypoint.com",
+      "url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
+      "summary": "Halo's December 15 free update brings a revamped Firefight mode with tougher alien waves and new Theater features. The changes aim to keep players engaged with fresh PvE content and improved multiplayer experiences.",
+      "whyItMatters": "The update demonstrates how continuous delivery and rapid iteration can keep a game’s community active, offering developers a model for timely content releases.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-12T19:08:04Z"
+    },
+    {
+      "id": "art-1797242723006-7",
+      "title": "Windows 11 is quietly getting a Vista feature back, and it's not Gadgets, as animated versions of its new wallpapers just showed up in the Microsoft Store - Windows Latest",
+      "source": "WindowsLatest",
+      "url": "https://www.windowslatest.com/2026/12/12/windows-11-is-quietly-getting-a-vista-feature-back-and-its-not-gadgets-as-animated-versions-of-its-new-wallpapers-just-showed-up-in-the-microsoft-store/",
+      "summary": "Windows 11 now supports animated wallpapers, with four new Dreamscape wallpapers featuring moving versions and newer builds allowing themes to load MP4s, echoing Vista’s DreamScene feature.",
+      "whyItMatters": "Developers can create richer, dynamic desktop themes, but must also consider performance and battery impact on devices.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-12T16:40:17Z"
+    },
+    {
+      "id": "art-1797242723760-8",
+      "title": "First PC gamers report finishing GTA VI before official GTA VI on PC - VideoCardz.com",
+      "source": "Videocardz.com",
+      "url": "https://videocardz.com/newz/first-pc-gamers-report-finishing-gta-vi-before-official-gta-vi-on-pc",
+      "summary": "A PC gamer claims to have finished GTA VI on a GeForce RTX 5060 before its official PC release, thanks to an unofficial Vodka build. The port enables mid‑range systems to run the game ahead of the official launch.",
+      "whyItMatters": "It shows how community-driven builds can accelerate software availability, encouraging developers to support modular, cross‑platform releases.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-12T16:33:39Z"
+    },
+    {
+      "id": "art-1797242724297-9",
+      "title": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
+      "summary": "Samsung is reportedly preparing to equip future Galaxy smartphones with larger batteries, following a silicon‑carbon upgrade that promises higher energy density. Leaks suggest the company is targeting improved battery life and performance for its flagship devices.",
+      "whyItMatters": "Longer battery life will allow developers to design more power‑intensive apps and features without compromising user experience, potentially driving innovation in mobile software.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-12T16:05:00Z"
     }
   ]
 }
