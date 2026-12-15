@@ -1,105 +1,85 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "articles": [
     {
-      "id": "art-1797242718373-0",
-      "title": "[1.0] SSF Fire Spin2Win Smith of Kitava - Campaign & Endgame Build Guide - Mobalytics",
-      "source": "Mobalytics.gg",
-      "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava",
-      "summary": "The article presents a comprehensive build guide for the SSF Fire Spin2Win Smith of Kitava in Path of Exile, detailing equipment, skill gems, passive tree, gameplay, and mechanics. It serves as a resource for players seeking to optimize their Warrior build for both campaign and endgame content.",
-      "whyItMatters": "It demonstrates how in-depth, community-driven content can boost user engagement and retention on gaming platforms, offering insights for developers on content strategy and monetization.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-13T09:33:12Z"
-    },
-    {
-      "id": "art-1797242719257-1",
-      "title": "[1.0] Master At Arms Maces+Swords Forge of the Molten One - PoE 2 Duelist Build Guide - Mobalytics",
-      "source": "Mobalytics.gg",
-      "url": "https://mobalytics.gg/poe-2/builds/master-at-arms-maces-swords-forge-of-the-molten-one",
-      "summary": "The article presents a comprehensive guide for the PoE 2 Duelist build titled 'Master At Arms Maces+Swords Forge of the Molten One', covering equipment, skill gems, passive tree, gameplay, and mechanics. It aims to help players optimize their build for better performance in the game.",
-      "whyItMatters": "While primarily a gaming guide, it showcases how detailed content can drive user engagement and retention on gaming platforms, influencing content strategy for developers.",
+      "id": "art-1797350867343-0",
+      "title": "The State of Design 2026, Part 2 - Magic: The Gathering",
+      "source": "Wizards.com",
+      "url": "https://magic.wizards.com/en/news/making-magic/state-of-design-2026-part-2",
+      "summary": "Mark Rosewater’s State of Design 2026, part two, reviews the evolution of Magic: The Gathering over the past year, noting shifts in card mechanics, fan reception, and the broader implications for future releases. The piece highlights how design choices are shaping player engagement and the competitive landscape of the game.",
+      "whyItMatters": "Game designers and software developers can learn how iterative design and community feedback drive product evolution, informing agile development practices in the gaming industry.",
       "category": "Mobile",
-      "publishedAt": "2026-12-13T05:26:59Z"
+      "publishedAt": "2026-12-14T16:18:45Z"
     },
     {
-      "id": "art-1797242720006-2",
-      "title": "Wordle today: The answer and hints for December 12, 2026 - Mashable",
-      "source": "Mashable",
-      "url": "https://mashable.com/entertainment/wordle-today-answer-december-12-2026",
-      "summary": "Wordle's 2002nd puzzle for December 12, 2026 has been revealed, along with tips and tricks to help players solve it. The article offers guidance on letter placement and strategy to improve success rates.",
-      "whyItMatters": "Wordle's widespread popularity demonstrates the power of simple, engaging web interfaces, encouraging developers to adopt gamified elements to boost user retention.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-13T03:26:31Z"
-    },
-    {
-      "id": "art-1797242720702-3",
-      "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision - Nintendo Life",
-      "source": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
-      "summary": "Activision has confirmed that Spyro: A Realm Beyond will be released as a Game-Key Card for the upcoming Switch 2 console. This move signals a shift toward physical key-based distribution for next‑gen Nintendo hardware.",
-      "whyItMatters": "It forces developers to adapt their licensing and distribution pipelines to support physical key cards, potentially increasing manufacturing costs and altering digital storefront strategies.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-13T01:05:00Z"
-    },
-    {
-      "id": "art-1797242721386-4",
-      "title": "Kingdom Hearts Officially Drops 11 New Releases December 12 - Comic Book Resources",
-      "source": "CBR - Comic Book Resources",
-      "url": "https://www.cbr.com/kingdom-hearts-officially-drops-new-releases-december-12/",
-      "summary": "Kingdom Hearts is launching 11 new titles on December 12, expanding the Disney and Final Fantasy crossover RPG series ahead of the highly anticipated Kingdom Hearts IV. The releases span multiple platforms, adding fresh content for fans and new opportunities for developers.",
-      "whyItMatters": "The simultaneous multi-platform launch demonstrates the growing importance of cross-platform game development, encouraging developers to optimize for diverse devices and monetization strategies.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-12T23:00:11Z"
-    },
-    {
-      "id": "art-1797242721720-5",
-      "title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series - Polygon.com",
+      "id": "art-1797350868271-1",
+      "title": "Saros' Rahul Kohli may quit acting in video games: 'The audience already has knives out' - Polygon.com",
       "source": "Polygon",
-      "url": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
-      "summary": "Apple’s new five‑part series has eclipsed Star Trek as the top space‑exploration sci‑fi show on television, according to Polygon.com. The move signals a shift in how major tech companies are investing in narrative content to engage audiences beyond traditional media.",
-      "whyItMatters": "The success of Apple’s series demonstrates the growing importance of integrated media strategies for tech firms, encouraging developers to consider cross‑platform storytelling and content‑centric product ecosystems.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-12T21:28:17Z"
+      "url": "https://www.polygon.com/saros-rahul-kohli-done-with-video-games-troy-baker-conversation/",
+      "summary": "Rahul Kohli, a prominent voice actor for the game Saros, hinted at stepping away from game acting, citing audience hostility. The conversation with Troy Baker at Polygon highlighted the growing tension between performers and players in the gaming community.",
+      "whyItMatters": "It signals a shift in how developers may need to balance player expectations with performer well-being, potentially influencing casting and community engagement strategies.",
+      "category": "AI",
+      "publishedAt": "2026-12-14T15:17:49Z"
     },
     {
-      "id": "art-1797242722549-6",
-      "title": "Firefight Winter Update: Firefight, Theater, and more - Halo Waypoint",
-      "source": "Halowaypoint.com",
-      "url": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more",
-      "summary": "Halo's December 15 free update brings a revamped Firefight mode with tougher alien waves and new Theater features. The changes aim to keep players engaged with fresh PvE content and improved multiplayer experiences.",
-      "whyItMatters": "The update demonstrates how continuous delivery and rapid iteration can keep a game’s community active, offering developers a model for timely content releases.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-12T19:08:04Z"
+      "id": "art-1797350868913-2",
+      "title": "Nothing CEO on the Challenges of Building an AI Gadget People Might Actually Want to Use - Gizmodo",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/nothing-ear-note-ai-earbuds-carl-pei-interview-2000852247",
+      "summary": "Nothing CEO Carl Pei explains the hurdles the company faces in creating its first dedicated AI gadget, the Ear Note, and how they plan to make it useful for everyday users. He highlights design, usability, and integration challenges that could shape the future of consumer AI devices.",
+      "whyItMatters": "The discussion underscores the importance of user-centric design and seamless integration for AI products, guiding developers to prioritize real-world usability over hype.",
+      "category": "AI",
+      "publishedAt": "2026-12-14T15:10:38Z"
     },
     {
-      "id": "art-1797242723006-7",
-      "title": "Windows 11 is quietly getting a Vista feature back, and it's not Gadgets, as animated versions of its new wallpapers just showed up in the Microsoft Store - Windows Latest",
-      "source": "WindowsLatest",
-      "url": "https://www.windowslatest.com/2026/12/12/windows-11-is-quietly-getting-a-vista-feature-back-and-its-not-gadgets-as-animated-versions-of-its-new-wallpapers-just-showed-up-in-the-microsoft-store/",
-      "summary": "Windows 11 now supports animated wallpapers, with four new Dreamscape wallpapers featuring moving versions and newer builds allowing themes to load MP4s, echoing Vista’s DreamScene feature.",
-      "whyItMatters": "Developers can create richer, dynamic desktop themes, but must also consider performance and battery impact on devices.",
+      "id": "art-1797350869632-4",
+      "title": "Driving In GTA 6 - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/driving-in-gta-6-2001008502",
+      "summary": "Kotaku reports that the upcoming GTA 6 features driving sequences where vehicular destruction creates vivid, narrative moments. The game’s physics engine allows cars to crash in realistic, cinematic ways that enhance storytelling.",
+      "whyItMatters": "The advanced physics and AI-driven destruction in GTA 6 set new standards for realistic simulation, pushing game engines to adopt more sophisticated AI and physics models.",
+      "category": "AI",
+      "publishedAt": "2026-12-14T14:40:50Z"
+    },
+    {
+      "id": "art-1797350870363-6",
+      "title": "Unreleased Transformers G2 Seekers, Gobots & Laser Cycles Redecos Images - TFW2005",
+      "source": "Tfw2005.com",
+      "url": "https://news.tfw2005.com/2026/12/14/unreleased-transformers-g2-seekers-gobots-laser-cycles-redecos-images-580373",
+      "summary": "Unreleased Transformers G2 Seekers, Gobots, and Laser Cycles redecos have surfaced through a private auction group on Facebook and Twitter, featuring new prototype and color sample images. The collection showcases early design iterations and potential future releases for collectors and enthusiasts.",
+      "whyItMatters": "The images offer developers and designers a glimpse into evolving toy aesthetics, informing digital asset creation and marketing strategies in the collectibles market.",
       "category": "Web Dev",
-      "publishedAt": "2026-12-12T16:40:17Z"
+      "publishedAt": "2026-12-14T14:09:01Z"
     },
     {
-      "id": "art-1797242723760-8",
-      "title": "First PC gamers report finishing GTA VI before official GTA VI on PC - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/first-pc-gamers-report-finishing-gta-vi-before-official-gta-vi-on-pc",
-      "summary": "A PC gamer claims to have finished GTA VI on a GeForce RTX 5060 before its official PC release, thanks to an unofficial Vodka build. The port enables mid‑range systems to run the game ahead of the official launch.",
-      "whyItMatters": "It shows how community-driven builds can accelerate software availability, encouraging developers to support modular, cross‑platform releases.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-12T16:33:39Z"
-    },
-    {
-      "id": "art-1797242724297-9",
-      "title": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
-      "summary": "Samsung is reportedly preparing to equip future Galaxy smartphones with larger batteries, following a silicon‑carbon upgrade that promises higher energy density. Leaks suggest the company is targeting improved battery life and performance for its flagship devices.",
-      "whyItMatters": "Longer battery life will allow developers to design more power‑intensive apps and features without compromising user experience, potentially driving innovation in mobile software.",
+      "id": "art-1797350871010-7",
+      "title": "Star Wars: KOTOR remake ‘adding a little bit’ fans have been ‘speculating’ about for years - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/star-wars-kotor-remake-interview/",
+      "summary": "The Star Wars: Knights of the Old Republic remake will finally include the long‑awaited features fans have speculated about for years, such as updated combat mechanics and expanded story content. The directors confirm that these changes will preserve the original’s spirit while modernizing gameplay for new audiences.",
+      "whyItMatters": "Game developers can learn how to balance nostalgia with innovation, ensuring legacy titles remain relevant without alienating longtime fans.",
       "category": "Mobile",
-      "publishedAt": "2026-12-12T16:05:00Z"
+      "publishedAt": "2026-12-14T14:00:18Z"
+    },
+    {
+      "id": "art-1797350871744-8",
+      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth - Space",
+      "source": "Space.com",
+      "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth",
+      "summary": "SpaceX is decommissioning 1,000 Starlink satellites, a significant portion of its satellite internet constellation. The move reduces the number of active satellites, potentially impacting global internet coverage and the availability of low-latency connectivity for users.",
+      "whyItMatters": "For software developers, the reduction in Starlink satellites could affect the reliability and latency of cloud-based services that rely on satellite internet, prompting a need to adapt to alternative connectivity solutions.",
+      "category": "Cloud",
+      "publishedAt": "2026-12-14T14:00:00Z"
+    },
+    {
+      "id": "art-1797350872436-9",
+      "title": "Let the galaxy burn with classic Chaos Made to Order miniatures - Warhammer Community",
+      "source": "Warhammer-community.com",
+      "url": "https://www.warhammer-community.com/articles/d1bx5qb6/let-the-galaxy-burn-with-classic-chaos-made-to-order-miniatures",
+      "summary": "Warhammer 40,000 fans can now order classic Chaos miniatures through the Made to Order service, bringing beloved models back to the tabletop. The service leverages digital design files and on-demand manufacturing to deliver custom figures directly to customers.",
+      "whyItMatters": "It highlights the growing trend of integrating digital design and cloud-based manufacturing APIs, encouraging developers to build tools that streamline custom production workflows.",
+      "category": "Cloud",
+      "publishedAt": "2026-12-14T13:56:31Z"
     }
   ]
 }
