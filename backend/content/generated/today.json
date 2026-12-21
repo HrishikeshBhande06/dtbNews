@@ -1,85 +1,95 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "articles": [
     {
-      "id": "art-1797729334460-0",
-      "title": "GTA 6′ s Rubber-Banding Problem Has Ruined Racing For Me - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
-      "summary": "The article criticizes GTA 6 for its rubber-banding mechanic that distorts racing fairness, making the experience frustrating for players. Rockstar's implementation is seen as a missed opportunity to refine competitive gameplay.",
-      "whyItMatters": "Game developers must balance AI-driven difficulty adjustments to avoid undermining player agency, as poor implementation can erode user trust and brand reputation.",
-      "category": "AI",
-      "publishedAt": "2026-12-18T23:00:46Z"
-    },
-    {
-      "id": "art-1797729334967-3",
-      "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model - 9to5Mac",
-      "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-      "summary": "iOS 27.3 launches a completely redesigned Apple Health app that now requires an AI‑compatible iPhone to run. The update brings new features and a refreshed user experience, but limits access to older devices.",
-      "whyItMatters": "Developers must ensure their health‑related apps support the new hardware requirements or risk losing users on legacy iPhones, impacting app distribution and maintenance strategies.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-18T20:42:00Z"
-    },
-    {
-      "id": "art-1797729335686-4",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday - The Verge",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "summary": "Vampire Party, a new party spinoff from the creators of Vampire Survivors, lets players throw rocks at opponents and is currently free on Steam until Sunday. The game offers a quick, casual experience that builds on the original's popular mechanics.",
-      "whyItMatters": "The free availability of a new indie title demonstrates how rapid, low‑cost game releases can generate buzz and drive platform engagement, offering developers a model for quick monetization and community building.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-18T19:01:12Z"
-    },
-    {
-      "id": "art-1797729336192-5",
-      "title": "Watch Astartes II on Warhammer TV right now - Warhammer Community",
-      "source": "Warhammer-community.com",
-      "url": "https://www.warhammer-community.com/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now",
-      "summary": "Warhammer 40,000 fans can now stream the new Astartes II animation on Warhammer TV. The release showcases the community's continued investment in high‑quality digital content.",
-      "whyItMatters": "It demonstrates how media companies leverage streaming platforms to engage audiences, prompting developers to optimize web delivery and content management systems.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-18T18:57:17Z"
-    },
-    {
-      "id": "art-1797729336885-6",
-      "title": "Stranger Than Heaven's PS5 Demo Roasted, as RGG Studio Boss Is Put on Blast - Push Square",
+      "id": "art-1797816315651-0",
+      "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled - Push Square",
       "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast",
-      "summary": "Stranger Than Heaven's PS5 demo received harsh criticism, with reviewers calling it underwhelming and poorly executed. The studio's boss faced backlash on social media, highlighting the pressure developers face during tight 24-hour release cycles.",
-      "whyItMatters": "The negative reception underscores the importance of rigorous quality assurance and timely feedback loops in game development, influencing how studios manage release schedules.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-18T18:45:00Z"
-    },
-    {
-      "id": "art-1797729337289-7",
-      "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/crunchyroll-year-end-sale-2026",
-      "summary": "Crunchyroll’s year‑end sale offers ad‑free access to hundreds of anime titles for as little as $4 per month, coinciding with the launch of Winter 2027 simulcasts. The promotion aims to boost subscriber numbers and provide a more seamless viewing experience across its web and mobile platforms.",
-      "whyItMatters": "The pricing strategy highlights the growing importance of flexible, low‑cost subscription models for streaming services, influencing how developers design scalable content delivery and monetization systems.",
+      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+      "summary": "Sony is launching an enhanced shopping experience slated for 2027 in response to widespread pre‑order cancellations, including titles such as Laufey's Collector's Box and FlexStrike. The initiative aims to streamline purchasing, improve inventory visibility, and reduce the likelihood of future cancellations across its digital storefronts.",
+      "whyItMatters": "The rollout forces software developers to adapt their e‑commerce and pre‑order management systems to new APIs and UX standards, potentially reshaping how digital storefronts handle high‑volume releases.",
       "category": "Web Dev",
-      "publishedAt": "2026-12-18T18:36:37Z"
+      "publishedAt": "2026-12-20T01:00:00Z"
     },
     {
-      "id": "art-1797729337717-8",
-      "title": "GTA 6′ s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More - Kotaku",
+      "id": "art-1797816316269-1",
+      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank - Kotaku",
       "source": "Kotaku",
-      "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
-      "summary": "Unofficial PC ports of GTA 6, built from a leaked Xbox build, are already receiving mods that add features like home ownership and Star Wars vehicles. These mods demonstrate how quickly community-driven content can expand a game’s functionality even before an official release.",
-      "whyItMatters": "The rapid spread of leaked builds and community mods highlights vulnerabilities in game distribution pipelines and raises legal and security concerns for developers and publishers.",
+      "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "summary": "A newly discovered glitch in GTA 6 allows players to register a tank as a regular vehicle, enabling them to keep and customize it. The glitch was demonstrated using an SUV and a pile of tires in a viral clip.",
+      "whyItMatters": "The exploit highlights potential security gaps in game asset registration systems, prompting developers to strengthen validation checks.",
       "category": "Security",
-      "publishedAt": "2026-12-18T18:30:03Z"
+      "publishedAt": "2026-12-19T20:30:31Z"
     },
     {
-      "id": "art-1797729338323-9",
-      "title": "Samsung brings HDR10+ GAMING to GeForce NOW in first half of 2027 - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/samsung-brings-hdr10-gaming-to-geforce-now-in-first-half-of-2027",
-      "summary": "Samsung is adding HDR10+ Gaming support to NVIDIA's GeForce NOW service in the first half of 2027, enabling games to automatically adjust HDR output to match compatible displays. Ambient light sensors will also fine‑tune brightness and contrast for a more immersive experience.",
-      "whyItMatters": "This enhancement will push cloud gaming platforms to adopt advanced HDR standards, encouraging developers to optimize their titles for dynamic lighting and display compatibility.",
-      "category": "Cloud",
-      "publishedAt": "2026-12-18T18:00:27Z"
+      "id": "art-1797816316717-2",
+      "title": "James Bond Will Return In a ‘007 First Light’ Sequel - Gizmodo",
+      "source": "Gizmodo.com",
+      "url": "https://gizmodo.com/james-bond-will-return-in-a-007-first-light-sequel-2000854418",
+      "summary": "IO Interactive’s 007 First Light, launched less than a year ago, has secured a sequel, confirming the franchise’s continued success. The announcement signals strong market demand and a solid revenue trajectory for the studio.",
+      "whyItMatters": "It demonstrates that rapid, high-quality game releases can quickly secure follow‑ups, encouraging developers to adopt efficient CI/CD pipelines and iterative release strategies.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-19T19:50:50Z"
+    },
+    {
+      "id": "art-1797816317340-3",
+      "title": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ - New York Post",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/19/health/jenny-mccarthy-says-she-almost-died-after-wellness-treatment/",
+      "summary": "Actress Jenny McCarthy claimed she almost died after a wellness treatment caused severe diarrhea. The incident highlights the risks of unverified health regimens promoted by celebrities.",
+      "whyItMatters": "Software developers should be cautious about adopting unverified tools or practices, as the same lack of scrutiny can lead to costly failures in production environments.",
+      "category": "Security",
+      "publishedAt": "2026-12-19T19:30:00Z"
+    },
+    {
+      "id": "art-1797816317707-4",
+      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "summary": "The developer behind the viral indie game Megabonk has been identified as YouTuber DaniDev. This revelation connects a popular content creator with the game's creation, sparking interest among fans and industry observers.",
+      "whyItMatters": "It highlights how influencer identities can shape indie game development narratives and marketing strategies, influencing community trust and brand perception.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-19T19:28:19Z"
+    },
+    {
+      "id": "art-1797816318379-5",
+      "title": "Atlus Launches Metaphor: ReFantazio Localization Survey Seeking Feedback on Writing, Dialogue, and Character Portrayals - Noisy Pixel",
+      "source": "Noisy Pixel",
+      "url": "https://noisypixel.net/metaphor-refantazio-localization-survey-writing-dialogue-feedback/",
+      "summary": "Atlus has launched a 15‑minute survey for Metaphor: ReFantazio to gather player feedback on dialogue quality, grammar, and character portrayals across regions. The survey aims to identify unnatural writing and potentially offensive content to improve localization.",
+      "whyItMatters": "Collecting structured localization feedback helps developers iterate on content quality, reducing post‑release patches and enhancing user experience globally.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-19T19:10:55Z"
+    },
+    {
+      "id": "art-1797816319107-6",
+      "title": "This Might Be the World’s Most Primitive Racing Game - The Drive",
+      "source": "The Drive",
+      "url": "https://www.thedrive.com/news/this-might-be-the-worlds-most-primitive-racing-game",
+      "summary": "Mattel's 1970s Auto Race was a pioneering racing game that pushed the limits of early gaming technology. Today it seems primitive, but it laid groundwork for modern racing simulations.",
+      "whyItMatters": "It demonstrates how early hardware constraints drove innovative software solutions, informing current developers about optimizing performance under limited resources.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-19T19:00:00Z"
+    },
+    {
+      "id": "art-1797816319772-7",
+      "title": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day - Push Square",
+      "source": "Push Square",
+      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
+      "summary": "Sony's PlayStation 5 has been accused of a social engineering scandal in which user data may have been leaked or sold, raising concerns over the console's data protection practices. The allegations suggest that internal employees or third parties could have accessed sensitive information, potentially compromising millions of gamers.",
+      "whyItMatters": "The scandal highlights the need for stricter data governance and security protocols in gaming platforms, prompting developers to prioritize secure handling of user data.",
+      "category": "Security",
+      "publishedAt": "2026-12-19T18:30:00Z"
+    },
+    {
+      "id": "art-1797816320512-8",
+      "title": "NVIDIA may release the GeForce RTX 6090 and GeForce RTX 6080 in February 2027. - GameGPU",
+      "source": "Gamegpu.com",
+      "url": "https://en.gamegpu.com/news/zhelezo/nvidia-mozhet-vypustit-geforce-rtx-6090-i-geforce-rtx-6080-v-fevrale-2027-goda",
+      "summary": "NVIDIA is set to launch the GeForce RTX 6090 and RTX 6080 in February 2027, featuring the Rubin architecture and GR202-206 chips with up to 32 GB of GDDR7 memory. These high‑end GPUs aim to deliver significant performance gains for gaming and compute workloads.",
+      "whyItMatters": "The new GPUs will enable developers to accelerate AI training and inference workloads, boosting performance for machine learning frameworks and high‑end gaming applications.",
+      "category": "AI",
+      "publishedAt": "2026-12-19T17:56:07Z"
     }
   ]
 }
