@@ -1,95 +1,85 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "articles": [
     {
-      "id": "art-1797816315651-0",
-      "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled - Push Square",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
-      "summary": "Sony is launching an enhanced shopping experience slated for 2027 in response to widespread pre‑order cancellations, including titles such as Laufey's Collector's Box and FlexStrike. The initiative aims to streamline purchasing, improve inventory visibility, and reduce the likelihood of future cancellations across its digital storefronts.",
-      "whyItMatters": "The rollout forces software developers to adapt their e‑commerce and pre‑order management systems to new APIs and UX standards, potentially reshaping how digital storefronts handle high‑volume releases.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-20T01:00:00Z"
-    },
-    {
-      "id": "art-1797816316269-1",
-      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
-      "summary": "A newly discovered glitch in GTA 6 allows players to register a tank as a regular vehicle, enabling them to keep and customize it. The glitch was demonstrated using an SUV and a pile of tires in a viral clip.",
-      "whyItMatters": "The exploit highlights potential security gaps in game asset registration systems, prompting developers to strengthen validation checks.",
-      "category": "Security",
-      "publishedAt": "2026-12-19T20:30:31Z"
-    },
-    {
-      "id": "art-1797816316717-2",
-      "title": "James Bond Will Return In a ‘007 First Light’ Sequel - Gizmodo",
-      "source": "Gizmodo.com",
-      "url": "https://gizmodo.com/james-bond-will-return-in-a-007-first-light-sequel-2000854418",
-      "summary": "IO Interactive’s 007 First Light, launched less than a year ago, has secured a sequel, confirming the franchise’s continued success. The announcement signals strong market demand and a solid revenue trajectory for the studio.",
-      "whyItMatters": "It demonstrates that rapid, high-quality game releases can quickly secure follow‑ups, encouraging developers to adopt efficient CI/CD pipelines and iterative release strategies.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-19T19:50:50Z"
-    },
-    {
-      "id": "art-1797816317340-3",
-      "title": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ - New York Post",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/19/health/jenny-mccarthy-says-she-almost-died-after-wellness-treatment/",
-      "summary": "Actress Jenny McCarthy claimed she almost died after a wellness treatment caused severe diarrhea. The incident highlights the risks of unverified health regimens promoted by celebrities.",
-      "whyItMatters": "Software developers should be cautious about adopting unverified tools or practices, as the same lack of scrutiny can lead to costly failures in production environments.",
-      "category": "Security",
-      "publishedAt": "2026-12-19T19:30:00Z"
-    },
-    {
-      "id": "art-1797816317707-4",
-      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
-      "summary": "The developer behind the viral indie game Megabonk has been identified as YouTuber DaniDev. This revelation connects a popular content creator with the game's creation, sparking interest among fans and industry observers.",
-      "whyItMatters": "It highlights how influencer identities can shape indie game development narratives and marketing strategies, influencing community trust and brand perception.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-19T19:28:19Z"
-    },
-    {
-      "id": "art-1797816318379-5",
-      "title": "Atlus Launches Metaphor: ReFantazio Localization Survey Seeking Feedback on Writing, Dialogue, and Character Portrayals - Noisy Pixel",
-      "source": "Noisy Pixel",
-      "url": "https://noisypixel.net/metaphor-refantazio-localization-survey-writing-dialogue-feedback/",
-      "summary": "Atlus has launched a 15‑minute survey for Metaphor: ReFantazio to gather player feedback on dialogue quality, grammar, and character portrayals across regions. The survey aims to identify unnatural writing and potentially offensive content to improve localization.",
-      "whyItMatters": "Collecting structured localization feedback helps developers iterate on content quality, reducing post‑release patches and enhancing user experience globally.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-19T19:10:55Z"
-    },
-    {
-      "id": "art-1797816319107-6",
-      "title": "This Might Be the World’s Most Primitive Racing Game - The Drive",
-      "source": "The Drive",
-      "url": "https://www.thedrive.com/news/this-might-be-the-worlds-most-primitive-racing-game",
-      "summary": "Mattel's 1970s Auto Race was a pioneering racing game that pushed the limits of early gaming technology. Today it seems primitive, but it laid groundwork for modern racing simulations.",
-      "whyItMatters": "It demonstrates how early hardware constraints drove innovative software solutions, informing current developers about optimizing performance under limited resources.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-19T19:00:00Z"
-    },
-    {
-      "id": "art-1797816319772-7",
-      "title": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day - Push Square",
-      "source": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/12/this-is-an-inside-job-ps5s-social-engineering-scandal-gets-bleaker-by-the-day",
-      "summary": "Sony's PlayStation 5 has been accused of a social engineering scandal in which user data may have been leaked or sold, raising concerns over the console's data protection practices. The allegations suggest that internal employees or third parties could have accessed sensitive information, potentially compromising millions of gamers.",
-      "whyItMatters": "The scandal highlights the need for stricter data governance and security protocols in gaming platforms, prompting developers to prioritize secure handling of user data.",
-      "category": "Security",
-      "publishedAt": "2026-12-19T18:30:00Z"
-    },
-    {
-      "id": "art-1797816320512-8",
-      "title": "NVIDIA may release the GeForce RTX 6090 and GeForce RTX 6080 in February 2027. - GameGPU",
-      "source": "Gamegpu.com",
-      "url": "https://en.gamegpu.com/news/zhelezo/nvidia-mozhet-vypustit-geforce-rtx-6090-i-geforce-rtx-6080-v-fevrale-2027-goda",
-      "summary": "NVIDIA is set to launch the GeForce RTX 6090 and RTX 6080 in February 2027, featuring the Rubin architecture and GR202-206 chips with up to 32 GB of GDDR7 memory. These high‑end GPUs aim to deliver significant performance gains for gaming and compute workloads.",
-      "whyItMatters": "The new GPUs will enable developers to accelerate AI training and inference workloads, boosting performance for machine learning frameworks and high‑end gaming applications.",
+      "id": "art-1797909944554-0",
+      "title": "Caught Puji Bowled Ash - R Ashwin - For over six months, I used to sit in dark rooms and not watch cricket - Cricinfo",
+      "source": "Cricinfo.com",
+      "url": "https://www.cricinfo.com/story/r-ashwin-for-over-six-months-i-used-to-sit-in-dark-rooms-and-not-watch-cricket-1567392",
+      "summary": "Former India spinner R Ashwin and teammate Cheteshwar Pujara discuss their regrets after retiring from international cricket, reflecting on their time away from the sport. They share personal insights about the challenges of stepping away from the game and the emotional impact of retirement.",
+      "whyItMatters": "This cricket interview has no direct impact on software developers or the tech industry.",
       "category": "AI",
-      "publishedAt": "2026-12-19T17:56:07Z"
+      "publishedAt": "2026-12-21T02:33:00Z"
+    },
+    {
+      "id": "art-1797909945152-1",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI - TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "Astrology apps in India have seen a 100%+ year-over-year growth in downloads, surpassing dating apps which saw a 15% decline. The surge is attributed to AI-driven features enhancing user engagement.",
+      "whyItMatters": "Developers must prioritize AI integration in mobile apps to capture shifting user preferences and stay competitive.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-21T01:00:00Z"
+    },
+    {
+      "id": "art-1797909945844-3",
+      "title": "Wild New Theory Suggests The Universe Once Created Its Own Time Machines - ScienceAlert",
+      "source": "ScienceAlert",
+      "url": "https://www.sciencealert.com/ancient-time-machines-may-once-have-littered-the-universe-physicist-proposes",
+      "summary": "Scientists propose that the universe might have engineered its own time machines, challenging conventional physics. This theory, rooted in speculative cosmology, suggests that time manipulation could be an intrinsic property of the cosmos.",
+      "whyItMatters": "If time manipulation were possible, it could revolutionize simulation-based AI training, enabling models to learn from future data without real-time constraints.",
+      "category": "AI",
+      "publishedAt": "2026-12-20T22:00:14Z"
+    },
+    {
+      "id": "art-1797909946526-4",
+      "title": "Physical Disc Sales Are Surging All Over… Except For Gaming - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
+      "summary": "Vinyl records are experiencing a resurgence, with Best Buy pivoting back to DVDs, while the gaming industry sees a decline in physical disc sales. As players grow weary of digital storefronts, the industry must explore alternative distribution methods.",
+      "whyItMatters": "Software developers must adapt their release strategies to accommodate a growing demand for physical media and alternative distribution channels, potentially increasing costs and logistical complexity.",
+      "category": "Cloud",
+      "publishedAt": "2026-12-20T21:39:33Z"
+    },
+    {
+      "id": "art-1797909947070-5",
+      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+      "summary": "Epic Games announced it will prohibit the use of its games and assets for training AI models, even as the company embraces AI in its own products. The move signals a growing tension between AI developers and content owners over data usage rights.",
+      "whyItMatters": "Developers and AI researchers will face tighter restrictions on sourcing training data from popular game assets, potentially slowing innovation and increasing costs.",
+      "category": "AI",
+      "publishedAt": "2026-12-20T21:03:51Z"
+    },
+    {
+      "id": "art-1797909947684-6",
+      "title": "An enthusiast compared the graphics in the PengVIn version of Grand Theft Auto VI on PC with the Xbox Series X in 4K. - GameGPU",
+      "source": "Gamegpu.com",
+      "url": "https://en.gamegpu.com/news/igry/entuziast-sravnil-grafiku-v-grand-theft-auto-vi-versii-pengvin-na-pk-s-xbox-series-x-v-4k",
+      "summary": "An enthusiast compared the graphics of the PengVIn version of Grand Theft Auto VI on PC with the Xbox Series X in 4K, noting that the PC build achieved 40 FPS and sharper images thanks to FSR 4. The comparison highlighted the performance and visual fidelity differences between the two platforms, showcasing the benefits of advanced upscaling techniques on PC hardware.",
+      "whyItMatters": "The demonstration shows how spatial upscaling like FSR 4 can enable higher frame rates and improved image quality on PC, informing developers about performance optimization strategies for next‑gen games.",
+      "category": "AI",
+      "publishedAt": "2026-12-20T20:56:24Z"
+    },
+    {
+      "id": "art-1797909948115-7",
+      "title": "Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/20/health/doctors-warn-popular-sleep-supplement-is-overhyped/",
+      "summary": "Doctors warn that a popular sleep supplement is overhyped and may be completely useless for some people, despite the booming market for sleep aids. The article highlights skepticism from health professionals about the supplement’s claimed benefits.",
+      "whyItMatters": "Poor sleep can reduce developers’ focus, increase bugs, and slow deployment cycles, directly affecting productivity and reliability in software projects.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-20T20:14:00Z"
+    },
+    {
+      "id": "art-1797909948836-8",
+      "title": "5 Best Video Games Like Red Dead Redemption - SVG",
+      "source": "SVG",
+      "url": "https://www.svg.com/2351240/best-video-games-like-red-dead-redemption/",
+      "summary": "The article lists five video games that closely resemble the Red Dead Redemption experience, focusing on period settings, immersive details, and gunplay. It serves as a guide for gamers seeking similar open‑world adventures.",
+      "whyItMatters": "It signals a continued market appetite for high‑quality, narrative‑rich games, prompting developers to prioritize advanced graphics engines and engaging gameplay mechanics.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-20T19:00:00Z"
     }
   ]
 }
