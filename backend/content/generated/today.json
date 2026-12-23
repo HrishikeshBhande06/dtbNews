@@ -1,85 +1,95 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "articles": [
     {
-      "id": "art-1797909944554-0",
-      "title": "Caught Puji Bowled Ash - R Ashwin - For over six months, I used to sit in dark rooms and not watch cricket - Cricinfo",
-      "source": "Cricinfo.com",
-      "url": "https://www.cricinfo.com/story/r-ashwin-for-over-six-months-i-used-to-sit-in-dark-rooms-and-not-watch-cricket-1567392",
-      "summary": "Former India spinner R Ashwin and teammate Cheteshwar Pujara discuss their regrets after retiring from international cricket, reflecting on their time away from the sport. They share personal insights about the challenges of stepping away from the game and the emotional impact of retirement.",
-      "whyItMatters": "This cricket interview has no direct impact on software developers or the tech industry.",
-      "category": "AI",
-      "publishedAt": "2026-12-21T02:33:00Z"
-    },
-    {
-      "id": "art-1797909945152-1",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI - TechCrunch",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology apps in India have seen a 100%+ year-over-year growth in downloads, surpassing dating apps which saw a 15% decline. The surge is attributed to AI-driven features enhancing user engagement.",
-      "whyItMatters": "Developers must prioritize AI integration in mobile apps to capture shifting user preferences and stay competitive.",
+      "id": "art-1797993662796-0",
+      "title": "UPDATE: 'I'm Truly Sorry' Says RGG Studio Head In Response To Backlash At Recent Comments Regarding Female Yakuza Players - Game Informer",
+      "source": "Gameinformer.com",
+      "url": "https://gameinformer.com/2026/12/17/update-im-truly-sorry-says-rgg-studio-head-in-response-to-backlash-at-recent-comments",
+      "summary": "RGG Studio head apologizes for remarks about female Yakuza players amid backlash before the launch of Stranger Than Heaven. The apology highlights growing scrutiny over gender representation in gaming and the need for inclusive design practices.",
+      "whyItMatters": "It reminds software developers to prioritize diverse audiences and inclusive content to avoid reputational damage and market backlash.",
       "category": "Mobile",
-      "publishedAt": "2026-12-21T01:00:00Z"
+      "publishedAt": "2026-12-22T00:46:10Z"
     },
     {
-      "id": "art-1797909945844-3",
-      "title": "Wild New Theory Suggests The Universe Once Created Its Own Time Machines - ScienceAlert",
-      "source": "ScienceAlert",
-      "url": "https://www.sciencealert.com/ancient-time-machines-may-once-have-littered-the-universe-physicist-proposes",
-      "summary": "Scientists propose that the universe might have engineered its own time machines, challenging conventional physics. This theory, rooted in speculative cosmology, suggests that time manipulation could be an intrinsic property of the cosmos.",
-      "whyItMatters": "If time manipulation were possible, it could revolutionize simulation-based AI training, enabling models to learn from future data without real-time constraints.",
+      "id": "art-1797993663306-1",
+      "title": "Essay | Why Scientists Believe a Multiverse Is Possible - WSJ",
+      "source": "The Wall Street Journal",
+      "url": "https://www.wsj.com/science/physics/the-real-quantum-physics-behind-hollywoods-multiverse-obsession-fd59bc36",
+      "summary": "Scientists argue that quantum mechanics supports the existence of a multiverse, suggesting that every possible outcome of a quantum event actually occurs in a separate universe. The essay explores how this radical idea could reshape our understanding of reality and the fundamental limits of computation.",
+      "whyItMatters": "If quantum computing becomes practical, it could unlock new AI algorithms that leverage multiverse-like parallelism, dramatically accelerating machine learning and optimization tasks.",
       "category": "AI",
-      "publishedAt": "2026-12-20T22:00:14Z"
+      "publishedAt": "2026-12-21T22:31:32Z"
     },
     {
-      "id": "art-1797909946526-4",
-      "title": "Physical Disc Sales Are Surging All Over… Except For Gaming - Kotaku",
+      "id": "art-1797993664076-2",
+      "title": "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game - Kotaku",
       "source": "Kotaku",
-      "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
-      "summary": "Vinyl records are experiencing a resurgence, with Best Buy pivoting back to DVDs, while the gaming industry sees a decline in physical disc sales. As players grow weary of digital storefronts, the industry must explore alternative distribution methods.",
-      "whyItMatters": "Software developers must adapt their release strategies to accommodate a growing demand for physical media and alternative distribution channels, potentially increasing costs and logistical complexity.",
-      "category": "Cloud",
-      "publishedAt": "2026-12-20T21:39:33Z"
-    },
-    {
-      "id": "art-1797909947070-5",
-      "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist - Polygon.com",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
-      "summary": "Epic Games announced it will prohibit the use of its games and assets for training AI models, even as the company embraces AI in its own products. The move signals a growing tension between AI developers and content owners over data usage rights.",
-      "whyItMatters": "Developers and AI researchers will face tighter restrictions on sourcing training data from popular game assets, potentially slowing innovation and increasing costs.",
-      "category": "AI",
-      "publishedAt": "2026-12-20T21:03:51Z"
-    },
-    {
-      "id": "art-1797909947684-6",
-      "title": "An enthusiast compared the graphics in the PengVIn version of Grand Theft Auto VI on PC with the Xbox Series X in 4K. - GameGPU",
-      "source": "Gamegpu.com",
-      "url": "https://en.gamegpu.com/news/igry/entuziast-sravnil-grafiku-v-grand-theft-auto-vi-versii-pengvin-na-pk-s-xbox-series-x-v-4k",
-      "summary": "An enthusiast compared the graphics of the PengVIn version of Grand Theft Auto VI on PC with the Xbox Series X in 4K, noting that the PC build achieved 40 FPS and sharper images thanks to FSR 4. The comparison highlighted the performance and visual fidelity differences between the two platforms, showcasing the benefits of advanced upscaling techniques on PC hardware.",
-      "whyItMatters": "The demonstration shows how spatial upscaling like FSR 4 can enable higher frame rates and improved image quality on PC, informing developers about performance optimization strategies for next‑gen games.",
-      "category": "AI",
-      "publishedAt": "2026-12-20T20:56:24Z"
-    },
-    {
-      "id": "art-1797909948115-7",
-      "title": "Doctors warn popular sleep supplement is ‘overhyped’ — for some, it’s ‘completely useless’ - New York Post",
-      "source": "New York Post",
-      "url": "https://nypost.com/2026/12/20/health/doctors-warn-popular-sleep-supplement-is-overhyped/",
-      "summary": "Doctors warn that a popular sleep supplement is overhyped and may be completely useless for some people, despite the booming market for sleep aids. The article highlights skepticism from health professionals about the supplement’s claimed benefits.",
-      "whyItMatters": "Poor sleep can reduce developers’ focus, increase bugs, and slow deployment cycles, directly affecting productivity and reliability in software projects.",
+      "url": "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743",
+      "summary": "Final Fantasy X remains a benchmark for narrative and design in RPGs, even after 25 years. Kotaku praises its enduring quality as Square Enix's best title.",
+      "whyItMatters": "Its design principles influence modern game development, guiding developers in crafting immersive storytelling and polished gameplay.",
       "category": "DevOps",
-      "publishedAt": "2026-12-20T20:14:00Z"
+      "publishedAt": "2026-12-21T22:20:45Z"
     },
     {
-      "id": "art-1797909948836-8",
-      "title": "5 Best Video Games Like Red Dead Redemption - SVG",
-      "source": "SVG",
-      "url": "https://www.svg.com/2351240/best-video-games-like-red-dead-redemption/",
-      "summary": "The article lists five video games that closely resemble the Red Dead Redemption experience, focusing on period settings, immersive details, and gunplay. It serves as a guide for gamers seeking similar open‑world adventures.",
-      "whyItMatters": "It signals a continued market appetite for high‑quality, narrative‑rich games, prompting developers to prioritize advanced graphics engines and engaging gameplay mechanics.",
+      "id": "art-1797993664795-4",
+      "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks - MacRumors",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+      "summary": "Apple released iOS 27.3.1 and iPadOS 27.3.1 to patch a vulnerability that could have been exploited in a sophisticated attack targeting specific individuals. The update addresses a flaw that may have allowed attackers to compromise device security and privacy.",
+      "whyItMatters": "Developers must ensure their apps handle the new security updates to avoid compatibility issues and maintain user trust in the face of evolving threats.",
+      "category": "Security",
+      "publishedAt": "2026-12-21T19:54:56Z"
+    },
+    {
+      "id": "art-1797993665151-5",
+      "title": "Apple will launch 22+ new products next year, here’s what’s coming - 9to5Mac",
+      "source": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
+      "summary": "Apple is set to unveil more than 22 new products in 2027, ranging from updated iPhones and Macs to potentially new wearables and services. The company’s expansive roadmap signals a major push to refresh its ecosystem and maintain market dominance.",
+      "whyItMatters": "Developers will need to adapt to new hardware capabilities and APIs, creating opportunities for app updates, performance optimizations, and new feature integrations.",
       "category": "Mobile",
-      "publishedAt": "2026-12-20T19:00:00Z"
+      "publishedAt": "2026-12-21T19:53:00Z"
+    },
+    {
+      "id": "art-1797993665880-6",
+      "title": "Google Home update brings big Automations upgrade, Nest Cam video improvements - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/",
+      "summary": "Google Home receives a new update that significantly enhances its automation capabilities, allowing users to create more complex routines and integrate third‑party services more seamlessly. The update also improves Nest Cam video quality and adds new features such as advanced motion detection and smarter alerts.",
+      "whyItMatters": "For developers, the expanded automation framework opens new opportunities to build custom smart‑home integrations and services, while the improved Nest Cam capabilities enable richer IoT applications and data analytics.",
+      "category": "AI",
+      "publishedAt": "2026-12-21T19:15:00Z"
+    },
+    {
+      "id": "art-1797993666585-7",
+      "title": "Nintendo’s Holiday Sale Is Now Live and Full of Must-Play Hits - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/nintendo-switch-eshop-holiday-sale-2026/",
+      "summary": "Nintendo has launched its Play the Hits holiday sale on the Switch and Switch 2 eShop, offering hundreds of discounted digital games. The promotion aims to boost sales and keep players engaged during the holiday season.",
+      "whyItMatters": "The sale demonstrates the importance of digital storefronts and price promotions for driving revenue and user engagement, informing developers on effective monetization strategies.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-21T18:49:14Z"
+    },
+    {
+      "id": "art-1797993667101-8",
+      "title": "Cliff Bleszinski: “AI Is Used by Almost Everyone I Know, but Nobody Wants to Admit It”, as Epic’s Tim Sweeney Says 2027 Marks New Gaming Era - Wccftech",
+      "source": "Wccftech",
+      "url": "https://wccftech.com/cliff-bleszinski-ai-developers-tim-sweeney-2027-new-gaming-era/",
+      "summary": "Cliff Bleszinski reports that nearly every game developer he knows already incorporates AI into their workflows, while Epic Games CEO Tim Sweeney predicts that 2027 will usher in a new era dominated by AI-powered gaming. The article highlights how AI is becoming a ubiquitous tool in game development and signals a shift toward more AI-driven production pipelines.",
+      "whyItMatters": "This widespread adoption of AI in game development signals a paradigm shift that will require developers to acquire new skills and adapt to AI-driven tools, reshaping the industry’s creative and production processes.",
+      "category": "AI",
+      "publishedAt": "2026-12-21T18:10:00Z"
+    },
+    {
+      "id": "art-1797993667786-9",
+      "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/",
+      "summary": "Samsung has appointed Won‑Joon Choi as head of its mobile division, and in a letter he emphasized that the company will prioritize improving the experience for current Galaxy users before launching new hardware. Choi plans to focus on software updates, ecosystem integration, and incremental hardware upgrades to strengthen customer loyalty.",
+      "whyItMatters": "By concentrating on existing Galaxy owners, Samsung will push for more consistent software support and tighter ecosystem integration, shaping how developers target the Android platform and manage app compatibility across devices.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-21T18:05:00Z"
     }
   ]
 }
