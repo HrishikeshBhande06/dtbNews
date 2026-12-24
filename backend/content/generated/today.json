@@ -1,95 +1,65 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "articles": [
     {
-      "id": "art-1797993662796-0",
-      "title": "UPDATE: 'I'm Truly Sorry' Says RGG Studio Head In Response To Backlash At Recent Comments Regarding Female Yakuza Players - Game Informer",
-      "source": "Gameinformer.com",
-      "url": "https://gameinformer.com/2026/12/17/update-im-truly-sorry-says-rgg-studio-head-in-response-to-backlash-at-recent-comments",
-      "summary": "RGG Studio head apologizes for remarks about female Yakuza players amid backlash before the launch of Stranger Than Heaven. The apology highlights growing scrutiny over gender representation in gaming and the need for inclusive design practices.",
-      "whyItMatters": "It reminds software developers to prioritize diverse audiences and inclusive content to avoid reputational damage and market backlash.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-22T00:46:10Z"
-    },
-    {
-      "id": "art-1797993663306-1",
-      "title": "Essay | Why Scientists Believe a Multiverse Is Possible - WSJ",
-      "source": "The Wall Street Journal",
-      "url": "https://www.wsj.com/science/physics/the-real-quantum-physics-behind-hollywoods-multiverse-obsession-fd59bc36",
-      "summary": "Scientists argue that quantum mechanics supports the existence of a multiverse, suggesting that every possible outcome of a quantum event actually occurs in a separate universe. The essay explores how this radical idea could reshape our understanding of reality and the fundamental limits of computation.",
-      "whyItMatters": "If quantum computing becomes practical, it could unlock new AI algorithms that leverage multiverse-like parallelism, dramatically accelerating machine learning and optimization tasks.",
-      "category": "AI",
-      "publishedAt": "2026-12-21T22:31:32Z"
-    },
-    {
-      "id": "art-1797993664076-2",
-      "title": "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game - Kotaku",
-      "source": "Kotaku",
-      "url": "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743",
-      "summary": "Final Fantasy X remains a benchmark for narrative and design in RPGs, even after 25 years. Kotaku praises its enduring quality as Square Enix's best title.",
-      "whyItMatters": "Its design principles influence modern game development, guiding developers in crafting immersive storytelling and polished gameplay.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-21T22:20:45Z"
-    },
-    {
-      "id": "art-1797993664795-4",
-      "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks - MacRumors",
-      "source": "MacRumors",
-      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-      "summary": "Apple released iOS 27.3.1 and iPadOS 27.3.1 to patch a vulnerability that could have been exploited in a sophisticated attack targeting specific individuals. The update addresses a flaw that may have allowed attackers to compromise device security and privacy.",
-      "whyItMatters": "Developers must ensure their apps handle the new security updates to avoid compatibility issues and maintain user trust in the face of evolving threats.",
+      "id": "art-1798080630219-0",
+      "title": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities - Ars Technica",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "summary": "Dirty Wrap is a newly discovered Linux kernel vulnerability that allows attackers to gain elevated privileges. The flaw, which was first identified in December 2018, highlights ongoing weaknesses in kernel security and the need for timely patching.",
+      "whyItMatters": "Developers must prioritize kernel updates to protect systems from privilege escalation attacks that can compromise entire infrastructures.",
       "category": "Security",
-      "publishedAt": "2026-12-21T19:54:56Z"
+      "publishedAt": "2026-12-22T20:30:45Z"
     },
     {
-      "id": "art-1797993665151-5",
-      "title": "Apple will launch 22+ new products next year, here’s what’s coming - 9to5Mac",
+      "id": "art-1798080631356-1",
+      "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more - Game File | Stephen Totilo",
+      "source": "Gamefile.news",
+      "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok",
+      "summary": "Saber’s CEO shares candid insights on the upcoming Star Wars: Knights of the Old Republic remakes, a mysterious Jurassic Park title, and other projects, including a brief mention of SnowRunner’s future. The interview highlights the studio’s ambitious plans and hints at new gameplay experiences for fans.",
+      "whyItMatters": "The announcement signals fresh opportunities for developers to adopt modern game engines and production pipelines, potentially influencing industry standards for remakes and IP revitalization.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-22T19:48:46Z"
+    },
+    {
+      "id": "art-1798080631982-2",
+      "title": "60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America) - Nintendo Life",
+      "source": "Nintendo Life",
+      "url": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+      "summary": "Nintendo Life reports that over 60 top‑rated Switch games are discounted in the 'Play The Hits' sale across North America. The list features titles that the site rated 9/10 or higher, offering fans a chance to buy high‑quality games at reduced prices.",
+      "whyItMatters": "The sale boosts sales volume for developers, encouraging continued investment in high‑quality Switch titles.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-22T19:41:17Z"
+    },
+    {
+      "id": "art-1798080632604-5",
+      "title": "Adam Cole's Top 10 Games of 2026 - Giant Bomb",
+      "source": "Giantbomb.com",
+      "url": "https://giantbomb.com/articles/adam-coles-top-10-games-of-2026",
+      "summary": "Adam Cole has released his Top 10 Games of 2026 list for GiantBomb.com, highlighting the most anticipated titles for the year. The list serves as a preview for the upcoming Game of the Year extravaganza, featuring a curated guest list of industry experts.",
+      "whyItMatters": "The list informs developers and publishers about market trends and player expectations, guiding resource allocation and feature prioritization for upcoming releases.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "id": "art-1798080633207-6",
+      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more - 9to5Mac",
       "source": "9to5Mac",
-      "url": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
-      "summary": "Apple is set to unveil more than 22 new products in 2027, ranging from updated iPhones and Macs to potentially new wearables and services. The company’s expansive roadmap signals a major push to refresh its ecosystem and maintain market dominance.",
-      "whyItMatters": "Developers will need to adapt to new hardware capabilities and APIs, creating opportunities for app updates, performance optimizations, and new feature integrations.",
+      "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
+      "summary": "Apple has released a revised version of iOS 27.4 beta 1 for iPhone, addressing bugs and adding new features. The update also includes changes to system APIs and performance improvements that developers should test early.",
+      "whyItMatters": "Developers must update their apps to accommodate the new beta changes and ensure compatibility before the final release.",
       "category": "Mobile",
-      "publishedAt": "2026-12-21T19:53:00Z"
+      "publishedAt": "2026-12-22T18:44:00Z"
     },
     {
-      "id": "art-1797993665880-6",
-      "title": "Google Home update brings big Automations upgrade, Nest Cam video improvements - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/",
-      "summary": "Google Home receives a new update that significantly enhances its automation capabilities, allowing users to create more complex routines and integrate third‑party services more seamlessly. The update also improves Nest Cam video quality and adds new features such as advanced motion detection and smarter alerts.",
-      "whyItMatters": "For developers, the expanded automation framework opens new opportunities to build custom smart‑home integrations and services, while the improved Nest Cam capabilities enable richer IoT applications and data analytics.",
-      "category": "AI",
-      "publishedAt": "2026-12-21T19:15:00Z"
-    },
-    {
-      "id": "art-1797993666585-7",
-      "title": "Nintendo’s Holiday Sale Is Now Live and Full of Must-Play Hits - Polygon.com",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/nintendo-switch-eshop-holiday-sale-2026/",
-      "summary": "Nintendo has launched its Play the Hits holiday sale on the Switch and Switch 2 eShop, offering hundreds of discounted digital games. The promotion aims to boost sales and keep players engaged during the holiday season.",
-      "whyItMatters": "The sale demonstrates the importance of digital storefronts and price promotions for driving revenue and user engagement, informing developers on effective monetization strategies.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-21T18:49:14Z"
-    },
-    {
-      "id": "art-1797993667101-8",
-      "title": "Cliff Bleszinski: “AI Is Used by Almost Everyone I Know, but Nobody Wants to Admit It”, as Epic’s Tim Sweeney Says 2027 Marks New Gaming Era - Wccftech",
-      "source": "Wccftech",
-      "url": "https://wccftech.com/cliff-bleszinski-ai-developers-tim-sweeney-2027-new-gaming-era/",
-      "summary": "Cliff Bleszinski reports that nearly every game developer he knows already incorporates AI into their workflows, while Epic Games CEO Tim Sweeney predicts that 2027 will usher in a new era dominated by AI-powered gaming. The article highlights how AI is becoming a ubiquitous tool in game development and signals a shift toward more AI-driven production pipelines.",
-      "whyItMatters": "This widespread adoption of AI in game development signals a paradigm shift that will require developers to acquire new skills and adapt to AI-driven tools, reshaping the industry’s creative and production processes.",
-      "category": "AI",
-      "publishedAt": "2026-12-21T18:10:00Z"
-    },
-    {
-      "id": "art-1797993667786-9",
-      "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/",
-      "summary": "Samsung has appointed Won‑Joon Choi as head of its mobile division, and in a letter he emphasized that the company will prioritize improving the experience for current Galaxy users before launching new hardware. Choi plans to focus on software updates, ecosystem integration, and incremental hardware upgrades to strengthen customer loyalty.",
-      "whyItMatters": "By concentrating on existing Galaxy owners, Samsung will push for more consistent software support and tighter ecosystem integration, shaping how developers target the Android platform and manage app compatibility across devices.",
+      "id": "art-1798080633954-7",
+      "title": "You Probably Can't Marry Everyone In Fable (But You Can Try) - Game Informer",
+      "source": "Gameinformer.com",
+      "url": "https://gameinformer.com/exclusive/2026/12/21/you-probably-cant-marry-everyone-in-fable-but-you-can-try",
+      "summary": "Playground Games revealed that in Fable players cannot marry every character, but the game offers a variety of romance options and allows players to have multiple children. The interview details which characters are eligible for marriage and how many offspring can be had, giving players deeper insight into the game's relationship mechanics.",
+      "whyItMatters": "Understanding character eligibility and offspring limits informs developers about player engagement strategies and narrative design, influencing future game development and monetization models.",
       "category": "Mobile",
-      "publishedAt": "2026-12-21T18:05:00Z"
+      "publishedAt": "2026-12-22T18:15:00Z"
     }
   ]
 }
