@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "articles": [
     {
-      "id": "art-1798252172088-0",
-      "title": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs - GSMArena.com news - GSMArena.com",
-      "source": "GSMArena.com",
-      "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
-      "summary": "A leak confirms the specifications for Samsung’s upcoming Galaxy S27 lineup, including the S27, S27+, S27 Pro, and S27 Ultra, and notes that one model will drop a feature present in its predecessor. The devices are expected to launch around the end of January or the beginning of February.",
-      "whyItMatters": "Developers must adjust their apps and drivers to accommodate the new hardware specs and the missing feature, which could affect performance and compatibility on the affected model.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-24T22:42:02Z"
-    },
-    {
-      "id": "art-1798252173047-1",
-      "title": "Saying Goodbye To Two Automotive Legends - Jalopnik",
-      "source": "Jalopnik",
-      "url": "https://www.jalopnik.com/2355120/saying-goodbye-two-automotive-legends-lexus-lc500-volvo-v60/",
-      "summary": "The article reflects on the retirement of two iconic automotive models, highlighting how the industry has moved beyond traditional wagons and gas-hungry convertibles. It underscores a nostalgic farewell while pointing to the broader shift toward more efficient, technology-driven vehicles.",
-      "whyItMatters": "For software developers, the decline of legacy vehicle platforms signals a growing demand for new software solutions in electric and autonomous vehicle ecosystems, reshaping development priorities.",
-      "category": "AI",
-      "publishedAt": "2026-12-24T21:25:00Z"
-    },
-    {
-      "id": "art-1798252173621-3",
-      "title": "Crimson Desert dev explains why they're bringing the game to Switch 2, details challenges - GoNintendo",
-      "source": "GoNintendo",
-      "url": "https://gonintendo.com/contents/68520-crimson-desert-dev-explains-why-they-re-bringing-the-game-to-switch-2-details",
-      "summary": "Crimson Desert developers revealed their decision to port the game to Nintendo Switch 2, citing hardware improvements and a desire to reach a broader audience. They confirmed the release will still aim for the first half of 2027, despite challenges such as performance optimization and platform certification.",
-      "whyItMatters": "The move highlights the growing importance of multi-platform support and the need for developers to adapt to evolving console hardware, influencing future game development pipelines.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-24T19:29:05Z"
-    },
-    {
-      "id": "art-1798252174015-4",
-      "title": "Watch part 2 of Astartes II right now - Warhammer Community",
-      "source": "Warhammer-community.com",
-      "url": "https://www.warhammer-community.com/articles/gfpguv7w/watch-part-2-of-astartes-ii-right-now",
-      "summary": "Warhammer Community releases the second part of the Astartes II animation, delivering an epic conclusion to the storyline. Fans can now watch the full sequence online, adding a new visual experience to the franchise.",
-      "whyItMatters": "The release demonstrates how media content can drive traffic and engagement on community platforms, encouraging developers to optimize streaming and content delivery for better user retention.",
+      "id": "art-1798335916932-1",
+      "title": "Poll: What Was Your Favourite Game of Christmas 2006? - Time Extension",
+      "source": "Timeextension.com",
+      "url": "https://www.timeextension.com/news/2026/12/poll-what-was-your-favourite-game-of-christmas-2006",
+      "summary": "Time Extension ran a poll asking readers to name their favorite Christmas 2006 game, featuring options like Zelda, Gears, and Final Fantasy. The results offer insight into nostalgic preferences and highlight which franchises resonated most during that holiday season.",
+      "whyItMatters": "Understanding which games captured consumer attention can inform developers and publishers on nostalgic marketing strategies and potential remaster or re‑release opportunities.",
       "category": "Web Dev",
-      "publishedAt": "2026-12-24T18:56:49Z"
+      "publishedAt": "2026-12-25T18:00:00Z"
     },
     {
-      "id": "art-1798252174486-5",
-      "title": "Passkeys fix the worst modern password trend, so why do I refuse to use them? - Android Police",
-      "source": "Android Police",
-      "url": "https://www.androidpolice.com/passkeys-fix-the-worst-modern-trend-but-i-still-refuse-to-use-them/",
-      "summary": "The article argues that while passkeys promise to eliminate weak passwords, the author remains skeptical and prefers traditional passwords. It highlights the tension between security improvements and user resistance to new authentication methods.",
-      "whyItMatters": "Developers must balance the push for passkey adoption with legacy password support to avoid alienating users and maintain seamless authentication flows.",
+      "id": "art-1798335917353-2",
+      "title": "These 5 Paid iPad Apps Are Worth Every Penny - BGR",
+      "source": "BGR",
+      "url": "https://www.bgr.com/2348748/paid-ipad-apps-worth-every-penny/",
+      "summary": "The article highlights five paid iPad applications that offer high value for their price, challenging the prevailing preference for free apps. It provides users with curated recommendations that balance cost and functionality, encouraging thoughtful investment in mobile software.",
+      "whyItMatters": "By showcasing well-priced paid apps, the piece encourages developers to focus on delivering premium experiences that justify purchase, potentially shifting the mobile app economy toward higher quality, monetized offerings.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-25T17:32:00Z"
+    },
+    {
+      "id": "art-1798335917815-3",
+      "title": "PlayStation Portal shown streaming Steam as developer claims jailbreak for latest firmware - Notebookcheck",
+      "source": "Notebookcheck.net",
+      "url": "https://www.notebookcheck.net/PlayStation-Portal-shown-streaming-Steam-as-developer-claims-jailbreak-for-latest-firmware.1488531.0.html",
+      "summary": "A photo shows Steam's interface on Sony's PlayStation Portal, indicating the device can stream PC games. The same developer claims root access on firmware 8.0.0, with a public jailbreak code already available for a newer firmware.",
+      "whyItMatters": "The ability to jailbreak the Portal expands developers' control over the device, potentially enabling new software and customizations but also raising security concerns.",
       "category": "Security",
-      "publishedAt": "2026-12-24T18:45:10Z"
+      "publishedAt": "2026-12-25T17:12:00Z"
     },
     {
-      "id": "art-1798252175080-6",
-      "title": "In Fable, Divorce Is So Expensive That Trying to Marry All the NPCs Is a Huge Financial Risk - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
-      "summary": "Fable introduces a costly divorce mechanic where NPCs take half your money upon separation, making marriage a risky financial decision. Players can still marry anyone, but divorcing an NPC can drain half of their in-game wealth.",
-      "whyItMatters": "Game developers must balance monetization and player experience, as costly divorce mechanics can influence player engagement and revenue models.",
+      "id": "art-1798335918452-4",
+      "title": "Zelda producer says Nintendo Switch 2 \"has a lot of untapped potential,\" thinking about leveraging its capabilities for future games - Nintendo Everything",
+      "source": "Nintendoeverything.com",
+      "url": "https://nintendoeverything.com/zelda-producer-says-nintendo-switch-2-has-a-lot-of-untapped-potential-future-games/",
+      "summary": "Zelda producer Eiji Aonuma says Nintendo Switch 2 has a lot of untapped potential and could be leveraged for future games. He discussed how the new console could enhance the Legend of Zelda series.",
+      "whyItMatters": "It signals that developers can expect more powerful hardware and new gameplay possibilities, encouraging them to plan for higher fidelity and innovative features.",
       "category": "Mobile",
-      "publishedAt": "2026-12-24T18:26:14Z"
+      "publishedAt": "2026-12-25T16:03:01Z"
     },
     {
-      "id": "art-1798252175690-7",
-      "title": "Dan Amrich's Top 10 Games That He Played in 2026 Primarily Because They Worked Well During His Train Commute - Giant Bomb",
-      "source": "Giantbomb.com",
-      "url": "https://giantbomb.com/articles/dan-amrichs-top-10-games-that-he-played-in-2026-primarily-because-they-worked-well-during-his-train-commute",
-      "summary": "Dan Amrich, a veteran game journalist, shares his top 10 games from 2026 that were particularly suited for train commutes due to their engaging gameplay and low resource demands. The list highlights titles that balance immersive experience with minimal battery and data usage, offering a practical guide for commuters seeking entertainment on the go.",
-      "whyItMatters": "The article underscores the importance of optimizing game performance for mobile and low‑bandwidth environments, guiding developers to prioritize efficient resource usage and offline capabilities.",
+      "id": "art-1798335918982-5",
+      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery] - 9to5Google",
+      "source": "9to5google.com",
+      "url": "http://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
+      "summary": "Google has released a set of wallpapers that reveal the internal components of every Google Pixel phone to date, offering a visual tour of the hardware inside each device. The gallery showcases the evolution of Pixel hardware across generations, from early models to the latest releases.",
+      "whyItMatters": "For mobile developers, the visual insight into Pixel internals can inform hardware-aware optimization and debugging, while also highlighting Google's design trends and potential future hardware capabilities.",
       "category": "Mobile",
-      "publishedAt": "2026-12-24T17:00:00Z"
+      "publishedAt": "2026-12-25T15:40:00Z"
     },
     {
-      "id": "art-1798252176028-8",
-      "title": "Editors' Picks: Our Favorite Watches Of 2026 - Hodinkee",
-      "source": "HODINKEE",
-      "url": "https://www.hodinkee.com/articles/our-favorite-watches-of-2026",
-      "summary": "Editors at Hodinkee review the standout watches of 2026, highlighting design, technology, and craftsmanship that defined the year. The article showcases how innovations in materials, movement, and smart features set new industry benchmarks.",
-      "whyItMatters": "The integration of advanced sensors and connectivity in these watches informs software developers about emerging standards for wearable app ecosystems and data handling.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-24T16:00:00Z"
+      "id": "art-1798335919520-6",
+      "title": "25+ More Of The Best Discounted Games From Xbox's Countdown Sale 2026 - Pure Xbox",
+      "source": "Pure Xbox",
+      "url": "https://www.purexbox.com/features/25plus-more-of-the-best-discounted-games-from-xboxs-countdown-sale-2026",
+      "summary": "Xbox's 2026 Countdown Sale offers over 25 discounted titles, giving gamers a chance to snag popular games at lower prices. The promotion highlights the platform's continued focus on driving user engagement during the holiday season.",
+      "whyItMatters": "For developers, the sale provides a high-visibility opportunity to boost sales and reach new players, potentially influencing future publishing strategies.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-25T15:35:17Z"
     },
     {
-      "id": "art-1798252176466-9",
-      "title": "Pokémon Winds and Waves Could Be the Start of a Very Special Generation… if They Work Properly - IGN",
-      "source": "IGN",
-      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027",
-      "summary": "Pokémon Winds and Waves introduces hundreds of new Pokémon and innovative battle mechanics that could redefine the 10th generation. The update promises greater flexibility in evolution and combat, potentially boosting player engagement and game longevity.",
-      "whyItMatters": "For software developers, the expanded mechanics highlight the importance of scalable game design and real-time data handling, influencing future mobile game development strategies.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-24T16:00:00Z"
+      "id": "art-1798335920097-7",
+      "title": "Microsoft is bringing its faster NVMe driver from Windows Server to Windows 11 - TechSpot",
+      "source": "TechSpot",
+      "url": "https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html",
+      "summary": "Microsoft has ported its faster NVMe driver from Windows Server to Windows 11, allowing the OS to communicate directly with NVMe drives instead of converting every read and write into a SCSI command. This change boosts raw storage performance, reducing latency and increasing throughput for Windows 11 users.\n\n",
+      "whyItMatters": "Developers and IT professionals will see noticeably faster I/O for storage‑intensive workloads, improving application performance and lowering resource usage in both local and cloud environments.\n\n",
+      "category": "DevOps",
+      "publishedAt": "2026-12-25T15:32:29Z"
+    },
+    {
+      "id": "art-1798335920648-8",
+      "title": "Sonic Team was told the Sonic series should be discontinued during Sonic Frontiers' development, director reveals Switch 2 porting process - GoNintendo",
+      "source": "GoNintendo",
+      "url": "https://gonintendo.com/contents/68534-sonic-team-was-told-the-sonic-series-should-be-discontinued-during-sonic-frontiers",
+      "summary": "During the development of Sonic Frontiers, Sonic Team was instructed to discontinue the Sonic series, a decision that surprised the team. The director also detailed the challenges of porting the game to the Switch 2, highlighting the complexities of adapting to new hardware.",
+      "whyItMatters": "The porting insights reveal how console developers must adapt build pipelines and testing strategies, informing best practices for cross-platform releases.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-25T15:23:42Z"
+    },
+    {
+      "id": "art-1798335920988-9",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux - BleepingComputer",
+      "source": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "summary": "Google security researchers uncovered a year-old backdoor in Debian’s Anacron packages that could allow threat actors with limited system access to elevate privileges to root. The flaw, present in Debian, Ubuntu, and Kali Linux, highlights the risk of compromised package repositories and the need for vigilant dependency management.",
+      "whyItMatters": "Software developers must rigorously audit third‑party packages and implement strict integrity checks to prevent privilege‑escalation vulnerabilities that can compromise entire systems.",
+      "category": "Security",
+      "publishedAt": "2026-12-25T15:21:32Z"
     }
   ]
 }
