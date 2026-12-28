@@ -1,95 +1,95 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "articles": [
     {
-      "id": "art-1798335916932-1",
-      "title": "Poll: What Was Your Favourite Game of Christmas 2006? - Time Extension",
-      "source": "Timeextension.com",
-      "url": "https://www.timeextension.com/news/2026/12/poll-what-was-your-favourite-game-of-christmas-2006",
-      "summary": "Time Extension ran a poll asking readers to name their favorite Christmas 2006 game, featuring options like Zelda, Gears, and Final Fantasy. The results offer insight into nostalgic preferences and highlight which franchises resonated most during that holiday season.",
-      "whyItMatters": "Understanding which games captured consumer attention can inform developers and publishers on nostalgic marketing strategies and potential remaster or re‑release opportunities.",
-      "category": "Web Dev",
-      "publishedAt": "2026-12-25T18:00:00Z"
-    },
-    {
-      "id": "art-1798335917353-2",
-      "title": "These 5 Paid iPad Apps Are Worth Every Penny - BGR",
-      "source": "BGR",
-      "url": "https://www.bgr.com/2348748/paid-ipad-apps-worth-every-penny/",
-      "summary": "The article highlights five paid iPad applications that offer high value for their price, challenging the prevailing preference for free apps. It provides users with curated recommendations that balance cost and functionality, encouraging thoughtful investment in mobile software.",
-      "whyItMatters": "By showcasing well-priced paid apps, the piece encourages developers to focus on delivering premium experiences that justify purchase, potentially shifting the mobile app economy toward higher quality, monetized offerings.",
+      "id": "art-1798424170446-0",
+      "title": "Steam Deck Sales Down an Estimated 76% in 2026 - TechPowerUp",
+      "source": "Techpowerup.com",
+      "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
+      "summary": "Steam Deck sales fell by an estimated 76% in 2026, with Valve moving only about 270,000 units compared to 1.13 million in 2025. This sharp decline marks a significant downturn for the handheld gaming market and signals shifting consumer preferences.",
+      "whyItMatters": "Software developers may need to pivot toward cloud or mobile gaming platforms to capture the audience that is moving away from traditional handheld hardware.",
       "category": "Mobile",
-      "publishedAt": "2026-12-25T17:32:00Z"
+      "publishedAt": "2026-12-26T22:01:41Z"
     },
     {
-      "id": "art-1798335917815-3",
-      "title": "PlayStation Portal shown streaming Steam as developer claims jailbreak for latest firmware - Notebookcheck",
-      "source": "Notebookcheck.net",
-      "url": "https://www.notebookcheck.net/PlayStation-Portal-shown-streaming-Steam-as-developer-claims-jailbreak-for-latest-firmware.1488531.0.html",
-      "summary": "A photo shows Steam's interface on Sony's PlayStation Portal, indicating the device can stream PC games. The same developer claims root access on firmware 8.0.0, with a public jailbreak code already available for a newer firmware.",
-      "whyItMatters": "The ability to jailbreak the Portal expands developers' control over the device, potentially enabling new software and customizations but also raising security concerns.",
-      "category": "Security",
-      "publishedAt": "2026-12-25T17:12:00Z"
+      "id": "art-1798424171031-1",
+      "title": "Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance - VideoCardz.com",
+      "source": "Videocardz.com",
+      "url": "https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance",
+      "summary": "Moore Threads plans to launch a new gaming GPU next week, boasting a 50x improvement in ray tracing performance. The company previously announced a fourfold memory increase for its Lushan line, though final memory specs remain unconfirmed.",
+      "whyItMatters": "The leap in ray tracing speed could enable more realistic graphics in games and accelerate AI workloads that rely on GPU acceleration.",
+      "category": "AI",
+      "publishedAt": "2026-12-26T17:15:31Z"
     },
     {
-      "id": "art-1798335918452-4",
-      "title": "Zelda producer says Nintendo Switch 2 \"has a lot of untapped potential,\" thinking about leveraging its capabilities for future games - Nintendo Everything",
-      "source": "Nintendoeverything.com",
-      "url": "https://nintendoeverything.com/zelda-producer-says-nintendo-switch-2-has-a-lot-of-untapped-potential-future-games/",
-      "summary": "Zelda producer Eiji Aonuma says Nintendo Switch 2 has a lot of untapped potential and could be leveraged for future games. He discussed how the new console could enhance the Legend of Zelda series.",
-      "whyItMatters": "It signals that developers can expect more powerful hardware and new gameplay possibilities, encouraging them to plan for higher fidelity and innovative features.",
-      "category": "Mobile",
-      "publishedAt": "2026-12-25T16:03:01Z"
-    },
-    {
-      "id": "art-1798335918982-5",
-      "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery] - 9to5Google",
+      "id": "art-1798424171463-2",
+      "title": "You should 100% change these Android settings right now [Video] - 9to5Google",
       "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
-      "summary": "Google has released a set of wallpapers that reveal the internal components of every Google Pixel phone to date, offering a visual tour of the hardware inside each device. The gallery showcases the evolution of Pixel hardware across generations, from early models to the latest releases.",
-      "whyItMatters": "For mobile developers, the visual insight into Pixel internals can inform hardware-aware optimization and debugging, while also highlighting Google's design trends and potential future hardware capabilities.",
+      "url": "http://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
+      "summary": "9to5Google highlights a set of Android settings that are disabled by default but can improve device performance and user experience. The article provides a video guide on how to enable these settings for better functionality.",
+      "whyItMatters": "Enabling these hidden settings can help developers optimize app performance and reduce battery drain, leading to smoother user experiences.",
       "category": "Mobile",
-      "publishedAt": "2026-12-25T15:40:00Z"
+      "publishedAt": "2026-12-26T17:00:00Z"
     },
     {
-      "id": "art-1798335919520-6",
-      "title": "25+ More Of The Best Discounted Games From Xbox's Countdown Sale 2026 - Pure Xbox",
-      "source": "Pure Xbox",
-      "url": "https://www.purexbox.com/features/25plus-more-of-the-best-discounted-games-from-xboxs-countdown-sale-2026",
-      "summary": "Xbox's 2026 Countdown Sale offers over 25 discounted titles, giving gamers a chance to snag popular games at lower prices. The promotion highlights the platform's continued focus on driving user engagement during the holiday season.",
-      "whyItMatters": "For developers, the sale provides a high-visibility opportunity to boost sales and reach new players, potentially influencing future publishing strategies.",
+      "id": "art-1798424172026-3",
+      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/007-first-light-development-overhaul/",
+      "summary": "IO Interactive overhauled the social gameplay sections of 007 First Light after receiving disappointing feedback. The changes were made late in development to address player concerns before launch.",
+      "whyItMatters": "It highlights how iterative feedback loops and late-stage refactoring can be critical for game studios to meet player expectations, informing developers about the importance of flexible architecture and rapid iteration.",
       "category": "DevOps",
-      "publishedAt": "2026-12-25T15:35:17Z"
+      "publishedAt": "2026-12-26T16:36:33Z"
     },
     {
-      "id": "art-1798335920097-7",
-      "title": "Microsoft is bringing its faster NVMe driver from Windows Server to Windows 11 - TechSpot",
-      "source": "TechSpot",
-      "url": "https://www.techspot.com/news/115113-microsoft-bringing-faster-nvme-driver-windows-server-windows.html",
-      "summary": "Microsoft has ported its faster NVMe driver from Windows Server to Windows 11, allowing the OS to communicate directly with NVMe drives instead of converting every read and write into a SCSI command. This change boosts raw storage performance, reducing latency and increasing throughput for Windows 11 users.\n\n",
-      "whyItMatters": "Developers and IT professionals will see noticeably faster I/O for storage‑intensive workloads, improving application performance and lowering resource usage in both local and cloud environments.\n\n",
+      "id": "art-1798424172668-4",
+      "title": "One UI 9.5 is Samsung's next big update: Here are 3 of its best features - SamMobile",
+      "source": "SamMobile",
+      "url": "https://www.sammobile.com/news/one-ui-9-5-samsung-next-big-update-3-best-features/",
+      "summary": "Samsung has released One UI 9.5, adding a more robust app lock feature and motion‑responsive wallpapers that react to device tilt. These enhancements aim to improve security and user experience on Samsung devices.",
+      "whyItMatters": "The update pushes mobile OS developers to adopt more granular app‑level security controls and encourages creative use of sensor data for UI effects, setting new expectations for user engagement.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-26T16:08:00Z"
+    },
+    {
+      "id": "art-1798424173311-5",
+      "title": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years - VideoCardz.com",
+      "source": "Videocardz.com",
+      "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
+      "summary": "An eBay buyer discovered blue protective film on the VRM thermal pads of a seven-year-old AMD Radeon VII, suggesting the card had never been used. The card still bore its original warranty sticker, raising questions about AMD's manufacturing and shipping practices.",
+      "whyItMatters": "It highlights potential quality control issues that could affect GPU reliability and driver support, prompting developers to consider hardware longevity in performance tuning.",
       "category": "DevOps",
-      "publishedAt": "2026-12-25T15:32:29Z"
+      "publishedAt": "2026-12-26T16:07:06Z"
     },
     {
-      "id": "art-1798335920648-8",
-      "title": "Sonic Team was told the Sonic series should be discontinued during Sonic Frontiers' development, director reveals Switch 2 porting process - GoNintendo",
-      "source": "GoNintendo",
-      "url": "https://gonintendo.com/contents/68534-sonic-team-was-told-the-sonic-series-should-be-discontinued-during-sonic-frontiers",
-      "summary": "During the development of Sonic Frontiers, Sonic Team was instructed to discontinue the Sonic series, a decision that surprised the team. The director also detailed the challenges of porting the game to the Switch 2, highlighting the complexities of adapting to new hardware.",
-      "whyItMatters": "The porting insights reveal how console developers must adapt build pipelines and testing strategies, informing best practices for cross-platform releases.",
+      "id": "art-1798424174009-6",
+      "title": "Rockstar's latest trademark confirms GTA 6 Online is launching with a colossal new feature - GAMINGbible",
+      "source": "Gamingbible.com",
+      "url": "https://www.gamingbible.com/news/rockstar-trademark-gta-6-online-role-play-709250-20261226",
+      "summary": "Rockstar confirms that GTA 6 Online will launch with a major feature that previously took a decade to implement in GTA 5. The announcement highlights a significant leap in the game's online capabilities and development timeline.",
+      "whyItMatters": "It underscores the importance of long-term planning, iterative development, and robust release pipelines for large-scale software projects, influencing how developers approach feature rollouts and maintenance.",
       "category": "DevOps",
-      "publishedAt": "2026-12-25T15:23:42Z"
+      "publishedAt": "2026-12-26T16:00:02Z"
     },
     {
-      "id": "art-1798335920988-9",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux - BleepingComputer",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "summary": "Google security researchers uncovered a year-old backdoor in Debian’s Anacron packages that could allow threat actors with limited system access to elevate privileges to root. The flaw, present in Debian, Ubuntu, and Kali Linux, highlights the risk of compromised package repositories and the need for vigilant dependency management.",
-      "whyItMatters": "Software developers must rigorously audit third‑party packages and implement strict integrity checks to prevent privilege‑escalation vulnerabilities that can compromise entire systems.",
-      "category": "Security",
-      "publishedAt": "2026-12-25T15:21:32Z"
+      "id": "art-1798424174847-7",
+      "title": "The RPS Selection Box: Callum's bonus games of the year 2026 - Rock Paper Shotgun",
+      "source": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+      "summary": "Callum highlights a curated list of 2026 PC games that were omitted from the RPS Advent Calendar, offering insights into overlooked titles. The piece showcases unique gameplay experiences and design choices that may inspire developers and gamers alike.",
+      "whyItMatters": "By spotlighting these niche titles, developers gain fresh ideas for game mechanics and marketing strategies, potentially influencing future indie releases.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-26T16:00:00Z"
+    },
+    {
+      "id": "art-1798424175350-8",
+      "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think - Polygon.com",
+      "source": "Polygon",
+      "url": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
+      "summary": "Polygon's article examines how FromSoftware crafted Elden Ring's near-perfect open world, revealing that the game's success hinges on meticulous level design, player agency, and dynamic environmental storytelling rather than sheer scale. The piece highlights the importance of iterative prototyping, modular architecture, and player feedback loops in creating immersive, scalable game worlds.",
+      "whyItMatters": "Understanding these design principles helps software developers build complex, user‑centric systems that balance flexibility with performance, informing best practices in modular architecture and iterative development.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-26T15:30:17Z"
     }
   ]
 }
