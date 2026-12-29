@@ -1,95 +1,105 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "articles": [
     {
-      "id": "art-1798424170446-0",
-      "title": "Steam Deck Sales Down an Estimated 76% in 2026 - TechPowerUp",
-      "source": "Techpowerup.com",
-      "url": "https://www.techpowerup.com/356139/steam-deck-sales-down-an-estimated-76-in-2026",
-      "summary": "Steam Deck sales fell by an estimated 76% in 2026, with Valve moving only about 270,000 units compared to 1.13 million in 2025. This sharp decline marks a significant downturn for the handheld gaming market and signals shifting consumer preferences.",
-      "whyItMatters": "Software developers may need to pivot toward cloud or mobile gaming platforms to capture the audience that is moving away from traditional handheld hardware.",
+      "id": "art-1798517913583-0",
+      "title": "'This Is Not a Game' — American College of Emergency Physicians Calls on Rockstar to Remove Violent Hospital Missions From GTA 6 in Public Letter - IGN",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+      "summary": "The American College of Emergency Physicians (ACEP) has urged Rockstar Games to remove violent missions involving healthcare workers from GTA 6 and to designate hospitals in Vice City as protected environments. The letter highlights concerns over the portrayal of medical professionals in violent gameplay and calls for safer, more respectful content.",
+      "whyItMatters": "This pressure forces game developers to consider realistic portrayals of healthcare settings, potentially influencing content guidelines and moderation practices across the industry.",
+      "category": "Security",
+      "publishedAt": "2026-12-27T23:29:48Z"
+    },
+    {
+      "id": "art-1798517914057-1",
+      "title": "Is Tekken 8 the last Tekken? The FGC is worried after Naoya Yasuda interview - EventHubs",
+      "source": "EventHubs",
+      "url": "https://www.eventhubs.com/news/2026/dec/27/tekken-8-last-naoya-yasuda/",
+      "summary": "Producer Naoya Yasuda’s interview has sparked concern in the fighting game community about whether Tekken 8 will be the final entry in the series, with speculation that developers might shift focus to Soul Calibur instead. The discussion highlights uncertainty over the future of a flagship franchise and the allocation of development resources.",
+      "whyItMatters": "It signals a potential shift in resource allocation that could affect game developers’ project planning, talent distribution, and long‑term support for established IPs.",
+      "category": "DevOps",
+      "publishedAt": "2026-12-27T22:26:52Z"
+    },
+    {
+      "id": "art-1798517914555-2",
+      "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’ - Kotaku",
+      "source": "Kotaku",
+      "url": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+      "summary": "Rockstar Games instructed actor Bobby Moynihan to delete a motion‑capture selfie, highlighting the company’s strict secrecy policies during the long development of Grand Theft Auto VI. The incident underscores how even personal media from cast members is tightly controlled to protect intellectual property and maintain competitive advantage.",
+      "whyItMatters": "It illustrates the heightened emphasis on data confidentiality and IP protection in large-scale software projects, reminding developers to enforce strict access controls and secure handling of all media assets.",
+      "category": "Security",
+      "publishedAt": "2026-12-27T22:01:21Z"
+    },
+    {
+      "id": "art-1798517915235-3",
+      "title": "Gmail to Lose Two Features in January - MacRumors",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
+      "summary": "Google will discontinue two Gmail features in January 2027 that let users receive and organize messages from other email providers. This change will affect users who rely on Gmail as a unified inbox for multiple accounts.",
+      "whyItMatters": "Developers building email integration tools or third‑party services that rely on Gmail's cross‑provider features will need to adjust their APIs or migrate users to alternative solutions.",
+      "category": "Web Dev",
+      "publishedAt": "2026-12-27T22:00:00Z"
+    },
+    {
+      "id": "art-1798517915769-4",
+      "title": "Tired of doomscrolling? Try these apps instead - TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "summary": "TechCrunch highlights a list of apps designed to curb doomscrolling by promoting engaging and productive content. These tools aim to help users shift their attention from negative news to more meaningful digital experiences.",
+      "whyItMatters": "For software developers, these apps represent a growing market for wellness-focused mobile solutions, encouraging the creation of features that balance user engagement with mental health.",
       "category": "Mobile",
-      "publishedAt": "2026-12-26T22:01:41Z"
+      "publishedAt": "2026-12-27T22:00:00Z"
     },
     {
-      "id": "art-1798424171031-1",
-      "title": "Moore Threads to unveil new gaming GPU next week with claimed 50x ray tracing performance - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/moore-threads-to-unveil-new-gaming-gpu-next-week-with-claimed-50x-ray-tracing-performance",
-      "summary": "Moore Threads plans to launch a new gaming GPU next week, boasting a 50x improvement in ray tracing performance. The company previously announced a fourfold memory increase for its Lushan line, though final memory specs remain unconfirmed.",
-      "whyItMatters": "The leap in ray tracing speed could enable more realistic graphics in games and accelerate AI workloads that rely on GPU acceleration.",
-      "category": "AI",
-      "publishedAt": "2026-12-26T17:15:31Z"
-    },
-    {
-      "id": "art-1798424171463-2",
-      "title": "You should 100% change these Android settings right now [Video] - 9to5Google",
-      "source": "9to5google.com",
-      "url": "http://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
-      "summary": "9to5Google highlights a set of Android settings that are disabled by default but can improve device performance and user experience. The article provides a video guide on how to enable these settings for better functionality.",
-      "whyItMatters": "Enabling these hidden settings can help developers optimize app performance and reduce battery drain, leading to smoother user experiences.",
+      "id": "art-1798517916015-5",
+      "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries - MacRumors",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
+      "summary": "Apple’s upcoming iPhone 20 Pro and iPhone 20 Pro Max are rumored to be slightly wider than previous models and will feature larger batteries. The design changes aim to improve battery life while maintaining a sleek form factor.",
+      "whyItMatters": "Developers will need to account for the increased device width in UI layouts and may benefit from longer battery life for power-hungry apps.",
       "category": "Mobile",
-      "publishedAt": "2026-12-26T17:00:00Z"
+      "publishedAt": "2026-12-27T21:24:00Z"
     },
     {
-      "id": "art-1798424172026-3",
-      "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback - Polygon.com",
+      "id": "art-1798517916415-6",
+      "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes' - MacRumors",
+      "source": "MacRumors",
+      "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/",
+      "summary": "Apple will launch limited‑edition AirTag cases in Japan on January 2, selling them in blind boxes that randomly contain one of six designs. The move expands Apple’s accessory lineup and offers a new collectible experience for users.",
+      "whyItMatters": "This strategy encourages user engagement and opens a new revenue stream for accessory developers, while also highlighting Apple’s focus on ecosystem expansion.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-27T20:45:25Z"
+    },
+    {
+      "id": "art-1798517917499-7",
+      "title": "11 Best Single-Player Games Released Since 2020, Ranked - Polygon.com",
       "source": "Polygon",
-      "url": "https://www.polygon.com/007-first-light-development-overhaul/",
-      "summary": "IO Interactive overhauled the social gameplay sections of 007 First Light after receiving disappointing feedback. The changes were made late in development to address player concerns before launch.",
-      "whyItMatters": "It highlights how iterative feedback loops and late-stage refactoring can be critical for game studios to meet player expectations, informing developers about the importance of flexible architecture and rapid iteration.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-26T16:36:33Z"
-    },
-    {
-      "id": "art-1798424172668-4",
-      "title": "One UI 9.5 is Samsung's next big update: Here are 3 of its best features - SamMobile",
-      "source": "SamMobile",
-      "url": "https://www.sammobile.com/news/one-ui-9-5-samsung-next-big-update-3-best-features/",
-      "summary": "Samsung has released One UI 9.5, adding a more robust app lock feature and motion‑responsive wallpapers that react to device tilt. These enhancements aim to improve security and user experience on Samsung devices.",
-      "whyItMatters": "The update pushes mobile OS developers to adopt more granular app‑level security controls and encourages creative use of sensor data for UI effects, setting new expectations for user engagement.",
+      "url": "https://www.polygon.com/best-single-player-games-2020s/",
+      "summary": "Polygon.com ranks the top 11 single-player games released since 2020, from The Last of Us Part 2 to Clair Obscur, highlighting the decade's standout titles. The list showcases a mix of narrative depth, gameplay innovation, and artistic achievement across platforms.",
+      "whyItMatters": "The ranking informs developers about current player preferences and industry trends, guiding future game design and marketing strategies.",
       "category": "Mobile",
-      "publishedAt": "2026-12-26T16:08:00Z"
+      "publishedAt": "2026-12-27T20:00:18Z"
     },
     {
-      "id": "art-1798424173311-5",
-      "title": "AMD Radeon VII owner finds protective film still on VRM thermal pads after seven years - VideoCardz.com",
-      "source": "Videocardz.com",
-      "url": "https://videocardz.com/newz/amd-radeon-vii-owner-finds-protective-film-still-on-vrm-thermal-pads-after-seven-years",
-      "summary": "An eBay buyer discovered blue protective film on the VRM thermal pads of a seven-year-old AMD Radeon VII, suggesting the card had never been used. The card still bore its original warranty sticker, raising questions about AMD's manufacturing and shipping practices.",
-      "whyItMatters": "It highlights potential quality control issues that could affect GPU reliability and driver support, prompting developers to consider hardware longevity in performance tuning.",
+      "id": "art-1798517918170-8",
+      "title": "Car Dealer Lists an Iconic Pontiac With Only 7,900 Original Miles, One-Owner Car - autoevolution",
+      "source": "autoevolution",
+      "url": "https://www.autoevolution.com/news/car-dealer-lists-an-iconic-pontiac-with-only-7900-original-miles-one-owner-car-280457.html",
+      "summary": "A 1979 Pontiac Trans Am with only 7,900 miles and one owner is listed by a dealer, fully original except one exception. The car has been stored in a climate-controlled facility, making it a rare collectible.",
+      "whyItMatters": "It highlights the importance of meticulous asset tracking and preservation, which parallels best practices in software asset management for developers.",
       "category": "DevOps",
-      "publishedAt": "2026-12-26T16:07:06Z"
+      "publishedAt": "2026-12-27T19:44:25Z"
     },
     {
-      "id": "art-1798424174009-6",
-      "title": "Rockstar's latest trademark confirms GTA 6 Online is launching with a colossal new feature - GAMINGbible",
-      "source": "Gamingbible.com",
-      "url": "https://www.gamingbible.com/news/rockstar-trademark-gta-6-online-role-play-709250-20261226",
-      "summary": "Rockstar confirms that GTA 6 Online will launch with a major feature that previously took a decade to implement in GTA 5. The announcement highlights a significant leap in the game's online capabilities and development timeline.",
-      "whyItMatters": "It underscores the importance of long-term planning, iterative development, and robust release pipelines for large-scale software projects, influencing how developers approach feature rollouts and maintenance.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-26T16:00:02Z"
-    },
-    {
-      "id": "art-1798424174847-7",
-      "title": "The RPS Selection Box: Callum's bonus games of the year 2026 - Rock Paper Shotgun",
-      "source": "Rock Paper Shotgun",
-      "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
-      "summary": "Callum highlights a curated list of 2026 PC games that were omitted from the RPS Advent Calendar, offering insights into overlooked titles. The piece showcases unique gameplay experiences and design choices that may inspire developers and gamers alike.",
-      "whyItMatters": "By spotlighting these niche titles, developers gain fresh ideas for game mechanics and marketing strategies, potentially influencing future indie releases.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-26T16:00:00Z"
-    },
-    {
-      "id": "art-1798424175350-8",
-      "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think - Polygon.com",
-      "source": "Polygon",
-      "url": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
-      "summary": "Polygon's article examines how FromSoftware crafted Elden Ring's near-perfect open world, revealing that the game's success hinges on meticulous level design, player agency, and dynamic environmental storytelling rather than sheer scale. The piece highlights the importance of iterative prototyping, modular architecture, and player feedback loops in creating immersive, scalable game worlds.",
-      "whyItMatters": "Understanding these design principles helps software developers build complex, user‑centric systems that balance flexibility with performance, informing best practices in modular architecture and iterative development.",
-      "category": "DevOps",
-      "publishedAt": "2026-12-26T15:30:17Z"
+      "id": "art-1798517918615-9",
+      "title": "This Nintendo Switch 2 third-party publisher is convincing companies to avoid game-key cards - Nintendo Everything",
+      "source": "Nintendoeverything.com",
+      "url": "https://nintendoeverything.com/this-nintendo-switch-2-third-party-publisher-is-convincing-companies-to-avoid-game-key-cards/",
+      "summary": "PM Studios is leading the push for full Nintendo Switch 2 physical releases, actively discouraging the use of game-key cards. The publisher has supported the console since launch with fully boxed versions of games, setting a new standard for third‑party releases.",
+      "whyItMatters": "By favoring physical boxed releases over digital key cards, PM Studios is influencing how developers package and distribute games, potentially increasing production costs and changing consumer expectations.",
+      "category": "Mobile",
+      "publishedAt": "2026-12-27T19:09:03Z"
     }
   ]
 }
